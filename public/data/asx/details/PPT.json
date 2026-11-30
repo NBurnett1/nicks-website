@@ -1,9 +1,9 @@
 {
   "ticker": "PPT",
   "name": "PERPETUAL FPO [PPT]",
-  "price": 18.5,
-  "valuationScore": -0.9,
-  "marketCap": "2.2B",
+  "price": 18.35,
+  "valuationScore": -1.0,
+  "marketCap": "2.1B",
   "sector": "Financial Services",
   "domain": "perpetual.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 18.5
+      "price": 18.35
     }
   ],
   "testsPassed": 3,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 36.27,
-      "threshold": 21.81,
-      "label": "36.3x vs 21.8x sector"
+      "value": 35.98,
+      "threshold": 21.68,
+      "label": "36.0x vs 21.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.37,
+      "value": 1.36,
       "threshold": 1.5,
-      "label": "1.37x vs 1.5x"
+      "label": "1.36x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.03,
+      "value": 9.02,
       "threshold": 10.0,
       "label": "9.0x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.38,
+      "value": 3.41,
       "threshold": 5.0,
       "label": "3.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.12,
-      "threshold": 36.27,
-      "label": "Fwd 13.1x vs Trail 36.3x"
+      "value": 13.02,
+      "threshold": 35.98,
+      "label": "Fwd 13.0x vs Trail 36.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 36.27,
-    "sectorPe": 25.66,
-    "pb": 1.37,
-    "ps": 1.86,
-    "evEbitda": 9.03,
-    "fcfYield": 3.38,
-    "forwardPe": 13.12,
+    "pe": 35.98,
+    "sectorPe": 25.51,
+    "pb": 1.36,
+    "ps": 1.85,
+    "evEbitda": 9.02,
+    "fcfYield": 3.41,
+    "forwardPe": 13.02,
     "dividendYield": 6.86,
     "revenueGrowth": null,
     "profitMargin": 7.69,

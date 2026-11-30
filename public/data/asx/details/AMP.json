@@ -1,8 +1,8 @@
 {
   "ticker": "AMP",
   "name": "AMP FPO [AMP]",
-  "price": 2.1,
-  "valuationScore": 3.6,
+  "price": 2.09,
+  "valuationScore": 3.4,
   "marketCap": "5.0B",
   "sector": "Financials",
   "domain": "amp.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 2.1
+      "price": 2.09
     }
   ],
   "testsPassed": 3,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 26.25,
-      "threshold": 15.91,
-      "label": "26.2x vs 15.9x sector"
+      "value": 26.12,
+      "threshold": 15.85,
+      "label": "26.1x vs 15.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.38,
+      "value": 1.37,
       "threshold": 1.5,
-      "label": "1.38x vs 1.5x"
+      "label": "1.37x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 18.19,
+      "value": 18.2,
       "threshold": 10.0,
       "label": "18.2x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.51,
+      "value": 4.53,
       "threshold": 5.0,
       "label": "4.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.21,
-      "threshold": 26.25,
-      "label": "Fwd 14.2x vs Trail 26.2x"
+      "value": 14.15,
+      "threshold": 26.12,
+      "label": "Fwd 14.2x vs Trail 26.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.63,
+      "value": 0.62,
       "threshold": 0.5,
-      "label": "P/S 1.8x ÷ Growth 2.8% = 0.63"
+      "label": "P/S 1.7x ÷ Growth 2.8% = 0.62"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 26.25,
-    "sectorPe": 18.71,
-    "pb": 1.38,
-    "ps": 1.76,
-    "evEbitda": 18.19,
-    "fcfYield": 4.51,
-    "forwardPe": 14.21,
+    "pe": 26.12,
+    "sectorPe": 18.65,
+    "pb": 1.37,
+    "ps": 1.75,
+    "evEbitda": 18.2,
+    "fcfYield": 4.53,
+    "forwardPe": 14.15,
     "dividendYield": 2.4,
     "revenueGrowth": 2.8,
     "profitMargin": 6.67,
