@@ -1,16 +1,12 @@
 {
   "ticker": "NWH",
   "name": "NRWHOLDLTD FPO [NWH]",
-  "price": 6.43,
+  "price": 6.49,
   "valuationScore": -2.2,
   "marketCap": "3.0B",
   "sector": "Industrials",
   "domain": "nrw.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 5.33
-    },
     {
       "date": "2025-12-07",
       "price": 5.23
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 6.43
+    },
+    {
+      "date": "2026-12-06",
+      "price": 6.49
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 19.48,
-      "threshold": 18.42,
-      "label": "19.5x vs 18.4x sector"
+      "value": 19.65,
+      "threshold": 18.22,
+      "label": "19.7x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.28,
+      "value": 4.32,
       "threshold": 1.5,
-      "label": "4.28x vs 1.5x"
+      "label": "4.32x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.11,
+      "value": 7.05,
       "threshold": 5.0,
-      "label": "7.1% vs 5%"
+      "label": "7.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.36,
-      "threshold": 19.48,
-      "label": "Fwd 13.4x vs Trail 19.5x"
+      "value": 13.48,
+      "threshold": 19.65,
+      "label": "Fwd 13.5x vs Trail 19.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 19.48,
-    "sectorPe": 21.67,
-    "pb": 4.28,
-    "ps": 0.69,
+    "pe": 19.65,
+    "sectorPe": 21.43,
+    "pb": 4.32,
+    "ps": 0.7,
     "evEbitda": 7.47,
-    "fcfYield": 7.11,
-    "forwardPe": 13.36,
+    "fcfYield": 7.05,
+    "forwardPe": 13.48,
     "dividendYield": 3.58,
     "revenueGrowth": 43.6,
     "profitMargin": 3.57,

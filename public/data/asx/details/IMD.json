@@ -1,16 +1,12 @@
 {
   "ticker": "IMD",
   "name": "IMDEX FPO [IMD]",
-  "price": 3.25,
-  "valuationScore": 0.6,
+  "price": 3.21,
+  "valuationScore": 0.4,
   "marketCap": "1.7B",
   "sector": "Industrials",
   "domain": "imdex.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 3.4
-    },
     {
       "date": "2025-12-07",
       "price": 3.26
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 3.25
+    },
+    {
+      "date": "2026-12-06",
+      "price": 3.21
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 21.67,
-      "threshold": 18.42,
-      "label": "21.7x vs 18.4x sector"
+      "value": 21.43,
+      "threshold": 18.22,
+      "label": "21.4x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.43,
+      "value": 2.41,
       "threshold": 1.5,
-      "label": "2.43x vs 1.5x"
+      "label": "2.41x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.1,
+      "value": 4.15,
       "threshold": 5.0,
-      "label": "4.1% vs 5%"
+      "label": "4.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.67,
-      "threshold": 21.67,
-      "label": "Fwd 19.7x vs Trail 21.7x"
+      "value": 19.46,
+      "threshold": 21.43,
+      "label": "Fwd 19.5x vs Trail 21.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.13,
       "threshold": 0.5,
-      "label": "P/S 3.3x ÷ Growth 24.7% = 0.13"
+      "label": "P/S 3.2x ÷ Growth 24.7% = 0.13"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 21.67,
-    "sectorPe": 21.67,
-    "pb": 2.43,
-    "ps": 3.25,
+    "pe": 21.43,
+    "sectorPe": 21.43,
+    "pb": 2.41,
+    "ps": 3.22,
     "evEbitda": 14.77,
-    "fcfYield": 4.1,
-    "forwardPe": 19.67,
+    "fcfYield": 4.15,
+    "forwardPe": 19.46,
     "dividendYield": 1.08,
     "revenueGrowth": 24.7,
     "profitMargin": 15.28,

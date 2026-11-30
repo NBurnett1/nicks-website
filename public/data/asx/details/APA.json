@@ -1,16 +1,12 @@
 {
   "ticker": "APA",
   "name": "APA GROUP STAPLED [APA]",
-  "price": 11.16,
-  "valuationScore": 18.6,
-  "marketCap": "14.9B",
+  "price": 11.06,
+  "valuationScore": 17.8,
+  "marketCap": "14.7B",
   "sector": "Utilities",
   "domain": "apa.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 8.73
-    },
     {
       "date": "2025-12-07",
       "price": 8.79
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 11.16
+    },
+    {
+      "date": "2026-12-06",
+      "price": 11.06
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 69.75,
-      "threshold": 17.25,
-      "label": "69.8x vs 17.2x sector"
+      "value": 69.13,
+      "threshold": 17.84,
+      "label": "69.1x vs 17.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 5.47,
+      "value": 5.42,
       "threshold": 1.5,
-      "label": "5.47x vs 1.5x"
+      "label": "5.42x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 0.91,
+      "value": 0.92,
       "threshold": 5.0,
       "label": "0.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 41.42,
-      "threshold": 69.75,
-      "label": "Fwd 41.4x vs Trail 69.8x"
+      "value": 41.05,
+      "threshold": 69.13,
+      "label": "Fwd 41.0x vs Trail 69.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 69.75,
-    "sectorPe": 20.29,
-    "pb": 5.47,
-    "ps": 4.95,
+    "pe": 69.13,
+    "sectorPe": 20.99,
+    "pb": 5.42,
+    "ps": 4.91,
     "evEbitda": 13.25,
-    "fcfYield": 0.91,
-    "forwardPe": 41.42,
+    "fcfYield": 0.92,
+    "forwardPe": 41.05,
     "dividendYield": 5.2,
     "revenueGrowth": -12.3,
     "profitMargin": 6.89,

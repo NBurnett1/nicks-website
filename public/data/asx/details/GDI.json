@@ -8,10 +8,6 @@
   "domain": "gdi.com.au",
   "chartData": [
     {
-      "date": "2025-11-30",
-      "price": 0.6
-    },
-    {
       "date": "2025-12-07",
       "price": 0.6
     },
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 0.63
+    },
+    {
+      "date": "2026-12-06",
+      "price": 0.63
     }
   ],
   "testsPassed": 1,
@@ -227,8 +227,8 @@
       "name": "P/E Discount",
       "passed": false,
       "value": 10.58,
-      "threshold": 9.08,
-      "label": "10.6x vs 9.1x sector"
+      "threshold": 9.23,
+      "label": "10.6x vs 9.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -282,7 +282,7 @@
   },
   "metrics": {
     "pe": 10.58,
-    "sectorPe": 10.68,
+    "sectorPe": 10.85,
     "pb": 12.7,
     "ps": 4.03,
     "evEbitda": 27.84,

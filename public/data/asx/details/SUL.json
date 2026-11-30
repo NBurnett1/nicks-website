@@ -1,16 +1,12 @@
 {
   "ticker": "SUL",
   "name": "SUPARETAIL FPO [SUL]",
-  "price": 12.75,
-  "valuationScore": -7.2,
+  "price": 12.71,
+  "valuationScore": -7.3,
   "marketCap": "2.9B",
   "sector": "Consumer Discretionary",
   "domain": "superretailgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 15.48
-    },
     {
       "date": "2025-12-07",
       "price": 15.48
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 12.75
+    },
+    {
+      "date": "2026-12-06",
+      "price": 12.71
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 14.01,
-      "threshold": 14.76,
+      "value": 13.97,
+      "threshold": 14.83,
       "label": "14.0x vs 14.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.22,
+      "value": 2.21,
       "threshold": 1.5,
-      "label": "2.22x vs 1.5x"
+      "label": "2.21x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 13.79,
+      "value": 13.84,
       "threshold": 5.0,
       "label": "13.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.28,
-      "threshold": 14.01,
-      "label": "Fwd 12.3x vs Trail 14.0x"
+      "value": 12.24,
+      "threshold": 13.97,
+      "label": "Fwd 12.2x vs Trail 14.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 14.01,
-    "sectorPe": 17.37,
-    "pb": 2.22,
-    "ps": 0.69,
+    "pe": 13.97,
+    "sectorPe": 17.45,
+    "pb": 2.21,
+    "ps": 0.68,
     "evEbitda": 9.27,
-    "fcfYield": 13.79,
-    "forwardPe": 12.28,
+    "fcfYield": 13.84,
+    "forwardPe": 12.24,
     "dividendYield": 5.1,
     "revenueGrowth": 2.1,
     "profitMargin": 4.9,

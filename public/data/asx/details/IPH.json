@@ -1,16 +1,12 @@
 {
   "ticker": "IPH",
   "name": "IPHLIMITED FPO [IPH]",
-  "price": 3.23,
-  "valuationScore": -16.1,
-  "marketCap": "829M",
+  "price": 3.2,
+  "valuationScore": -16.5,
+  "marketCap": "822M",
   "sector": "Industrials",
   "domain": "iphlimited.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 3.16
-    },
     {
       "date": "2025-12-07",
       "price": 3.12
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 3.23
+    },
+    {
+      "date": "2026-12-06",
+      "price": 3.2
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 10.42,
-      "threshold": 18.42,
-      "label": "10.4x vs 18.4x sector"
+      "value": 10.32,
+      "threshold": 18.22,
+      "label": "10.3x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.33,
+      "value": 1.32,
       "threshold": 1.5,
-      "label": "1.33x vs 1.5x"
+      "label": "1.32x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 18.64,
+      "value": 18.82,
       "threshold": 5.0,
-      "label": "18.6% vs 5%"
+      "label": "18.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 7.0,
-      "threshold": 10.42,
-      "label": "Fwd 7.0x vs Trail 10.4x"
+      "value": 6.94,
+      "threshold": 10.32,
+      "label": "Fwd 6.9x vs Trail 10.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 10.42,
-    "sectorPe": 21.67,
-    "pb": 1.33,
-    "ps": 1.17,
+    "pe": 10.32,
+    "sectorPe": 21.43,
+    "pb": 1.32,
+    "ps": 1.16,
     "evEbitda": 6.36,
-    "fcfYield": 18.64,
-    "forwardPe": 7.0,
+    "fcfYield": 18.82,
+    "forwardPe": 6.94,
     "dividendYield": 12.07,
     "revenueGrowth": -5.0,
     "profitMargin": 11.32,

@@ -1,16 +1,12 @@
 {
   "ticker": "NHF",
   "name": "NIBHOLDING FPO [NHF]",
-  "price": 6.87,
-  "valuationScore": -5.0,
+  "price": 6.93,
+  "valuationScore": -4.9,
   "marketCap": "3.4B",
   "sector": "Financial Services",
   "domain": "nib.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 6.81
-    },
     {
       "date": "2025-12-07",
       "price": 6.38
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 6.87
+    },
+    {
+      "date": "2026-12-06",
+      "price": 6.93
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 18.08,
-      "threshold": 21.71,
-      "label": "18.1x vs 21.7x sector"
+      "value": 18.24,
+      "threshold": 21.81,
+      "label": "18.2x vs 21.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.91,
+      "value": 2.94,
       "threshold": 1.5,
-      "label": "2.91x vs 1.5x"
+      "label": "2.94x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.76,
+      "value": 5.71,
       "threshold": 5.0,
-      "label": "5.8% vs 5%"
+      "label": "5.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.81,
-      "threshold": 18.08,
-      "label": "Fwd 13.8x vs Trail 18.1x"
+      "value": 13.93,
+      "threshold": 18.24,
+      "label": "Fwd 13.9x vs Trail 18.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 18.08,
-    "sectorPe": 25.54,
-    "pb": 2.91,
-    "ps": 0.88,
+    "pe": 18.24,
+    "sectorPe": 25.66,
+    "pb": 2.94,
+    "ps": 0.89,
     "evEbitda": 7.8,
-    "fcfYield": 5.76,
-    "forwardPe": 13.81,
+    "fcfYield": 5.71,
+    "forwardPe": 13.93,
     "dividendYield": 4.22,
     "revenueGrowth": 4.6,
     "profitMargin": 4.92,

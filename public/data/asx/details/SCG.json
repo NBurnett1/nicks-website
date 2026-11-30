@@ -1,16 +1,12 @@
 {
   "ticker": "SCG",
   "name": "SCENTRE STAPLED [SCG]",
-  "price": 3.59,
+  "price": 3.63,
   "valuationScore": 0.5,
-  "marketCap": "18.8B",
+  "marketCap": "19.0B",
   "sector": "Real Estate",
   "domain": "scentregroup.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 3.89
-    },
     {
       "date": "2025-12-07",
       "price": 3.9
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 3.59
+    },
+    {
+      "date": "2026-12-06",
+      "price": 3.63
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 9.45,
-      "threshold": 9.08,
-      "label": "9.4x vs 9.1x sector"
+      "value": 9.57,
+      "threshold": 9.23,
+      "label": "9.6x vs 9.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.97,
+      "value": 0.98,
       "threshold": 1.5,
-      "label": "0.97x vs 1.5x"
+      "label": "0.98x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.26,
+      "value": 3.22,
       "threshold": 5.0,
-      "label": "3.3% vs 5%"
+      "label": "3.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 14.48,
-      "threshold": 9.45,
-      "label": "Fwd 14.5x vs Trail 9.4x"
+      "value": 14.66,
+      "threshold": 9.57,
+      "label": "Fwd 14.7x vs Trail 9.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 9.45,
-    "sectorPe": 10.68,
-    "pb": 0.97,
-    "ps": 7.29,
+    "pe": 9.57,
+    "sectorPe": 10.85,
+    "pb": 0.98,
+    "ps": 7.38,
     "evEbitda": null,
-    "fcfYield": 3.26,
-    "forwardPe": 14.48,
+    "fcfYield": 3.22,
+    "forwardPe": 14.66,
     "dividendYield": 5.13,
     "revenueGrowth": -8.3,
     "profitMargin": 76.53,

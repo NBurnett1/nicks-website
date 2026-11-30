@@ -1,16 +1,12 @@
 {
   "ticker": "WTC",
   "name": "WISETECH FPO [WTC]",
-  "price": 53.87,
-  "valuationScore": 5.1,
-  "marketCap": "18.1B",
+  "price": 56.61,
+  "valuationScore": 5.5,
+  "marketCap": "19.0B",
   "sector": "Technology",
   "domain": "wisetechglobal.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 72.61
-    },
     {
       "date": "2025-12-07",
       "price": 72.91
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 53.87
+    },
+    {
+      "date": "2026-12-06",
+      "price": 56.61
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 68.19,
-      "threshold": 42.52,
-      "label": "68.2x vs 42.5x sector"
+      "value": 71.66,
+      "threshold": 44.02,
+      "label": "71.7x vs 44.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 6.5,
+      "value": 6.83,
       "threshold": 1.5,
-      "label": "6.50x vs 1.5x"
+      "label": "6.83x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 2.29,
+      "value": 2.18,
       "threshold": 5.0,
-      "label": "2.3% vs 5%"
+      "label": "2.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 29.37,
-      "threshold": 68.19,
-      "label": "Fwd 29.4x vs Trail 68.2x"
+      "value": 29.68,
+      "threshold": 71.66,
+      "label": "Fwd 29.7x vs Trail 71.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.16,
+      "value": 0.17,
       "threshold": 0.5,
-      "label": "P/S 13.0x ÷ Growth 82.0% = 0.16"
+      "label": "P/S 13.6x ÷ Growth 82.0% = 0.17"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 68.19,
-    "sectorPe": 50.03,
-    "pb": 6.5,
-    "ps": 12.98,
+    "pe": 71.66,
+    "sectorPe": 51.79,
+    "pb": 6.83,
+    "ps": 13.64,
     "evEbitda": 35.12,
-    "fcfYield": 2.29,
-    "forwardPe": 29.37,
+    "fcfYield": 2.18,
+    "forwardPe": 29.68,
     "dividendYield": 0.41,
     "revenueGrowth": 82.0,
     "profitMargin": 12.8,

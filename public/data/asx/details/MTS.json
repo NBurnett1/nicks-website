@@ -1,16 +1,12 @@
 {
   "ticker": "MTS",
   "name": "METCASHLTD FPO [MTS]",
-  "price": 3.3,
-  "valuationScore": -2.2,
+  "price": 3.33,
+  "valuationScore": -2.3,
   "marketCap": "—",
   "sector": "Consumer Defensive",
   "domain": "metcash.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 3.5
-    },
     {
       "date": "2025-12-07",
       "price": 3.19
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 3.3
+    },
+    {
+      "date": "2026-12-06",
+      "price": 3.34
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.2,
-      "threshold": 17.25,
-      "label": "13.2x vs 17.2x sector"
+      "value": 13.34,
+      "threshold": 17.84,
+      "label": "13.3x vs 17.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.13,
+      "value": 2.15,
       "threshold": 1.5,
-      "label": "2.13x vs 1.5x"
+      "label": "2.15x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.96,
-      "threshold": 13.2,
-      "label": "Fwd 13.0x vs Trail 13.2x"
+      "value": 13.09,
+      "threshold": 13.34,
+      "label": "Fwd 13.1x vs Trail 13.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 13.2,
-    "sectorPe": 20.29,
-    "pb": 2.13,
+    "pe": 13.34,
+    "sectorPe": 20.99,
+    "pb": 2.15,
     "ps": null,
     "evEbitda": 10.07,
     "fcfYield": null,
-    "forwardPe": 12.96,
+    "forwardPe": 13.09,
     "dividendYield": 5.76,
     "revenueGrowth": 0.3,
     "profitMargin": 1.61,

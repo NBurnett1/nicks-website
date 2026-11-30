@@ -1,16 +1,12 @@
 {
   "ticker": "PLS",
   "name": "PLSGROUP FPO [PLS]",
-  "price": 2.64,
-  "valuationScore": -5.3,
-  "marketCap": "8.5B",
+  "price": 2.58,
+  "valuationScore": -5.6,
+  "marketCap": "8.3B",
   "sector": "Basic Materials",
   "domain": "pls.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 4.01
-    },
     {
       "date": "2025-12-07",
       "price": 3.77
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 2.64
+    },
+    {
+      "date": "2026-12-06",
+      "price": 2.59
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 16.5,
-      "threshold": 14.54,
-      "label": "16.5x vs 14.5x sector"
+      "value": 16.16,
+      "threshold": 14.46,
+      "label": "16.2x vs 14.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.09,
+      "value": 2.04,
       "threshold": 1.5,
-      "label": "2.09x vs 1.5x"
+      "label": "2.04x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 9.39,
+      "value": 9.59,
       "threshold": 5.0,
-      "label": "9.4% vs 5%"
+      "label": "9.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.59,
-      "threshold": 16.5,
-      "label": "Fwd 14.6x vs Trail 16.5x"
+      "value": 14.29,
+      "threshold": 16.16,
+      "label": "Fwd 14.3x vs Trail 16.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.02,
       "threshold": 0.5,
-      "label": "P/S 4.4x ÷ Growth 281.7% = 0.02"
+      "label": "P/S 4.3x ÷ Growth 281.7% = 0.02"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 16.5,
-    "sectorPe": 17.11,
-    "pb": 2.09,
-    "ps": 4.41,
+    "pe": 16.16,
+    "sectorPe": 17.01,
+    "pb": 2.04,
+    "ps": 4.31,
     "evEbitda": 7.03,
-    "fcfYield": 9.39,
-    "forwardPe": 14.59,
+    "fcfYield": 9.59,
+    "forwardPe": 14.29,
     "dividendYield": 1.89,
     "revenueGrowth": 281.7,
     "profitMargin": 27.18,

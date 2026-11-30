@@ -1,16 +1,12 @@
 {
   "ticker": "BWP",
   "name": "BWPPROPGP STAPLED [BWP]",
-  "price": 3.78,
+  "price": 3.79,
   "valuationScore": -1.4,
   "marketCap": "3.0B",
   "sector": "Real Estate",
   "domain": "bwptrust.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 3.63
-    },
     {
       "date": "2025-12-07",
       "price": 3.67
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 3.78
+    },
+    {
+      "date": "2026-12-06",
+      "price": 3.79
     }
   ],
   "testsPassed": 4,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 6.75,
-      "threshold": 9.08,
-      "label": "6.8x vs 9.1x sector"
+      "value": 6.77,
+      "threshold": 9.23,
+      "label": "6.8x vs 9.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.03,
+      "value": 4.02,
       "threshold": 5.0,
       "label": "4.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 18.7,
-      "threshold": 6.75,
-      "label": "Fwd 18.7x vs Trail 6.8x"
+      "value": 18.75,
+      "threshold": 6.77,
+      "label": "Fwd 18.8x vs Trail 6.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 4.73,
+      "value": 4.74,
       "threshold": 0.5,
-      "label": "P/S 14.2x ÷ Growth 3.0% = 4.73"
+      "label": "P/S 14.2x ÷ Growth 3.0% = 4.74"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 6.75,
-    "sectorPe": 10.68,
+    "pe": 6.77,
+    "sectorPe": 10.85,
     "pb": 0.89,
-    "ps": 14.18,
+    "ps": 14.22,
     "evEbitda": null,
-    "fcfYield": 4.03,
-    "forwardPe": 18.7,
+    "fcfYield": 4.02,
+    "forwardPe": 18.75,
     "dividendYield": 5.13,
     "revenueGrowth": 3.0,
     "profitMargin": 195.1,

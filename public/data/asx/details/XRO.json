@@ -1,16 +1,12 @@
 {
   "ticker": "XRO",
   "name": "XERO FPO [XRO]",
-  "price": 75.0,
+  "price": 75.26,
   "valuationScore": 2.3,
-  "marketCap": "13.2B",
+  "marketCap": "13.3B",
   "sector": "Technology",
   "domain": "xero.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 122.25
-    },
     {
       "date": "2025-12-07",
       "price": 118.88
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 75.0
+    },
+    {
+      "date": "2026-12-06",
+      "price": 75.26
     }
   ],
   "testsPassed": 2,
@@ -233,9 +233,9 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.04,
+      "value": 3.05,
       "threshold": 1.5,
-      "label": "3.04x vs 1.5x"
+      "label": "3.05x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,14 +247,14 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 1.15,
+      "value": 1.14,
       "threshold": 5.0,
       "label": "1.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 35.89,
+      "value": 36.01,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 50.03,
-    "pb": 3.04,
-    "ps": 4.0,
+    "sectorPe": 51.79,
+    "pb": 3.05,
+    "ps": 4.01,
     "evEbitda": 36.69,
-    "fcfYield": 1.15,
-    "forwardPe": 35.89,
+    "fcfYield": 1.14,
+    "forwardPe": 36.01,
     "dividendYield": 0.0,
     "revenueGrowth": 46.1,
     "profitMargin": 1.55,

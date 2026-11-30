@@ -1,16 +1,12 @@
 {
   "ticker": "CGF",
   "name": "CHALLENGER FPO [CGF]",
-  "price": 11.7,
-  "valuationScore": 12.8,
+  "price": 11.78,
+  "valuationScore": 12.9,
   "marketCap": "7.9B",
   "sector": "Financial Services",
   "domain": "challenger.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 8.57
-    },
     {
       "date": "2025-12-07",
       "price": 8.79
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 11.7
+    },
+    {
+      "date": "2026-12-06",
+      "price": 11.78
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 20.17,
-      "threshold": 21.71,
-      "label": "20.2x vs 21.7x sector"
+      "value": 20.67,
+      "threshold": 21.81,
+      "label": "20.7x vs 21.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.95,
+      "value": 1.96,
       "threshold": 1.5,
-      "label": "1.95x vs 1.5x"
+      "label": "1.96x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -21.97,
+      "value": -21.82,
       "threshold": 5.0,
-      "label": "-22.0% vs 5%"
+      "label": "-21.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.73,
-      "threshold": 20.17,
-      "label": "Fwd 15.7x vs Trail 20.2x"
+      "value": 15.84,
+      "threshold": 20.67,
+      "label": "Fwd 15.8x vs Trail 20.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 20.17,
-    "sectorPe": 25.54,
-    "pb": 1.95,
-    "ps": 2.74,
+    "pe": 20.67,
+    "sectorPe": 25.66,
+    "pb": 1.96,
+    "ps": 2.76,
     "evEbitda": -8.89,
-    "fcfYield": -21.97,
-    "forwardPe": 15.73,
+    "fcfYield": -21.82,
+    "forwardPe": 15.84,
     "dividendYield": 2.74,
     "revenueGrowth": null,
     "profitMargin": 17.62,

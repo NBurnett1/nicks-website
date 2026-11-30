@@ -1,16 +1,12 @@
 {
   "ticker": "TLS",
   "name": "TELSTRA FPO [TLS]",
-  "price": 5.2,
-  "valuationScore": 3.0,
-  "marketCap": "57.4B",
+  "price": 5.23,
+  "valuationScore": 2.9,
+  "marketCap": "57.8B",
   "sector": "Telecom",
   "domain": "telstra.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 4.71
-    },
     {
       "date": "2025-12-07",
       "price": 4.69
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 5.2
+    },
+    {
+      "date": "2026-12-06",
+      "price": 5.23
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 26.0,
-      "threshold": 17.25,
-      "label": "26.0x vs 17.2x sector"
+      "value": 26.15,
+      "threshold": 17.84,
+      "label": "26.1x vs 17.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.6,
+      "value": 4.63,
       "threshold": 1.5,
-      "label": "4.60x vs 1.5x"
+      "label": "4.63x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.98,
+      "value": 5.95,
       "threshold": 5.0,
       "label": "6.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 22.7,
-      "threshold": 26.0,
-      "label": "Fwd 22.7x vs Trail 26.0x"
+      "value": 22.84,
+      "threshold": 26.15,
+      "label": "Fwd 22.8x vs Trail 26.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 26.0,
-    "sectorPe": 20.29,
-    "pb": 4.6,
-    "ps": 2.5,
+    "pe": 26.15,
+    "sectorPe": 20.99,
+    "pb": 4.63,
+    "ps": 2.52,
     "evEbitda": 10.95,
-    "fcfYield": 5.98,
-    "forwardPe": 22.7,
+    "fcfYield": 5.95,
+    "forwardPe": 22.84,
     "dividendYield": 4.04,
     "revenueGrowth": -2.0,
     "profitMargin": 9.77,

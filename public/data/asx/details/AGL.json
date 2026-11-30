@@ -1,16 +1,12 @@
 {
   "ticker": "AGL",
   "name": "AGL ENERGY FPO [AGL]",
-  "price": 9.05,
-  "valuationScore": -1.1,
+  "price": 9.02,
+  "valuationScore": -1.2,
   "marketCap": "6.1B",
   "sector": "Utilities",
   "domain": "agl.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 8.91
-    },
     {
       "date": "2025-12-07",
       "price": 8.9
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 9.05
+    },
+    {
+      "date": "2026-12-06",
+      "price": 9.02
     }
   ],
   "testsPassed": 5,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.08,
-      "threshold": 17.25,
-      "label": "8.1x vs 17.2x sector"
+      "value": 8.05,
+      "threshold": 17.84,
+      "label": "8.0x vs 17.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 13.23,
-      "threshold": 8.08,
-      "label": "Fwd 13.2x vs Trail 8.1x"
+      "value": 13.18,
+      "threshold": 8.05,
+      "label": "Fwd 13.2x vs Trail 8.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.08,
-    "sectorPe": 20.29,
+    "pe": 8.05,
+    "sectorPe": 20.99,
     "pb": 1.15,
     "ps": 0.44,
     "evEbitda": 7.36,
     "fcfYield": -2.22,
-    "forwardPe": 13.23,
+    "forwardPe": 13.18,
     "dividendYield": 5.75,
     "revenueGrowth": -4.7,
     "profitMargin": 5.43,

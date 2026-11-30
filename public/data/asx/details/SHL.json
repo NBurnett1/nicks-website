@@ -1,16 +1,12 @@
 {
   "ticker": "SHL",
   "name": "SONIC HLTH FPO [SHL]",
-  "price": 21.56,
-  "valuationScore": -8.8,
-  "marketCap": "10.7B",
+  "price": 21.53,
+  "valuationScore": -8.9,
+  "marketCap": "10.6B",
   "sector": "Healthcare",
   "domain": "sonichealthcare.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 22.15
-    },
     {
       "date": "2025-12-07",
       "price": 21.94
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 21.56
+    },
+    {
+      "date": "2026-12-06",
+      "price": 21.53
     }
   ],
   "testsPassed": 6,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 17.53,
-      "threshold": 25.6,
-      "label": "17.5x vs 25.6x sector"
+      "value": 17.5,
+      "threshold": 25.92,
+      "label": "17.5x vs 25.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.24,
+      "value": 7.25,
       "threshold": 5.0,
       "label": "7.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 16.48,
-      "threshold": 17.53,
+      "value": 16.46,
+      "threshold": 17.5,
       "label": "Fwd 16.5x vs Trail 17.5x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 17.53,
-    "sectorPe": 30.12,
+    "pe": 17.5,
+    "sectorPe": 30.5,
     "pb": 1.28,
     "ps": 0.98,
     "evEbitda": 11.91,
-    "fcfYield": 7.24,
-    "forwardPe": 16.48,
+    "fcfYield": 7.25,
+    "forwardPe": 16.46,
     "dividendYield": 5.01,
     "revenueGrowth": 8.9,
     "profitMargin": 5.6,

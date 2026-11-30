@@ -1,16 +1,12 @@
 {
   "ticker": "LNW",
   "name": "LIGHT & WO CDI 1:1 [LNW]",
-  "price": 120.49,
-  "valuationScore": 28.8,
-  "marketCap": "9.2B",
+  "price": 123.53,
+  "valuationScore": 29.3,
+  "marketCap": "9.4B",
   "sector": "Consumer Cyclical",
   "domain": "lnw.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 153.0
-    },
     {
       "date": "2025-12-07",
       "price": 149.72
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 120.49
+    },
+    {
+      "date": "2026-12-06",
+      "price": 123.53
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 21.55,
-      "threshold": 20.38,
-      "label": "21.6x vs 20.4x sector"
+      "value": 22.1,
+      "threshold": 20.82,
+      "label": "22.1x vs 20.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 15.28,
+      "value": 15.66,
       "threshold": 1.5,
-      "label": "15.28x vs 1.5x"
+      "label": "15.66x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.56,
+      "value": 7.38,
       "threshold": 5.0,
-      "label": "7.6% vs 5%"
+      "label": "7.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 9.55,
-      "threshold": 21.55,
-      "label": "Fwd 9.6x vs Trail 21.6x"
+      "value": 9.8,
+      "threshold": 22.1,
+      "label": "Fwd 9.8x vs Trail 22.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 21.55,
-    "sectorPe": 23.98,
-    "pb": 15.28,
-    "ps": 2.76,
+    "pe": 22.1,
+    "sectorPe": 24.5,
+    "pb": 15.66,
+    "ps": 2.83,
     "evEbitda": 11.23,
-    "fcfYield": 7.56,
-    "forwardPe": 9.55,
+    "fcfYield": 7.38,
+    "forwardPe": 9.8,
     "dividendYield": 0.0,
     "revenueGrowth": -2.0,
     "profitMargin": 8.71,

@@ -1,16 +1,12 @@
 {
   "ticker": "AIA",
   "name": "AUCK AIRPT FPO NZX [AIA]",
-  "price": 7.5,
-  "valuationScore": 12.5,
+  "price": 7.51,
+  "valuationScore": 12.6,
   "marketCap": "12.8B",
   "sector": "Industrials",
   "domain": "aucklandairport.co.nz",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 6.89
-    },
     {
       "date": "2025-12-07",
       "price": 6.85
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 7.5
+    },
+    {
+      "date": "2026-12-06",
+      "price": 7.51
     }
   ],
   "testsPassed": 3,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 44.12,
-      "threshold": 18.42,
-      "label": "44.1x vs 18.4x sector"
+      "value": 44.18,
+      "threshold": 18.22,
+      "label": "44.2x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -4.55,
+      "value": -4.54,
       "threshold": 5.0,
       "label": "-4.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 41.61,
-      "threshold": 44.12,
-      "label": "Fwd 41.6x vs Trail 44.1x"
+      "value": 41.67,
+      "threshold": 44.18,
+      "label": "Fwd 41.7x vs Trail 44.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": false,
       "value": 4.76,
       "threshold": 0.5,
-      "label": "P/S 12.8x ÷ Growth 2.7% = 4.76"
+      "label": "P/S 12.9x ÷ Growth 2.7% = 4.76"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 44.12,
-    "sectorPe": 21.67,
+    "pe": 44.18,
+    "sectorPe": 21.43,
     "pb": 1.45,
-    "ps": 12.84,
+    "ps": 12.86,
     "evEbitda": 21.84,
-    "fcfYield": -4.55,
-    "forwardPe": 41.61,
+    "fcfYield": -4.54,
+    "forwardPe": 41.67,
     "dividendYield": 1.58,
     "revenueGrowth": 2.7,
     "profitMargin": 33.63,

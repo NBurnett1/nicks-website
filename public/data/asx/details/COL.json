@@ -1,16 +1,12 @@
 {
   "ticker": "COL",
   "name": "COLESGROUP FPO [COL]",
-  "price": 21.91,
-  "valuationScore": 2.8,
-  "marketCap": "29.4B",
+  "price": 21.66,
+  "valuationScore": 2.7,
+  "marketCap": "29.1B",
   "sector": "Consumer Staples",
   "domain": "colesgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 21.55
-    },
     {
       "date": "2025-12-07",
       "price": 21.09
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 21.91
+    },
+    {
+      "date": "2026-12-06",
+      "price": 21.67
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 27.05,
-      "threshold": 22.99,
-      "label": "27.0x vs 23.0x sector"
+      "value": 26.75,
+      "threshold": 22.73,
+      "label": "26.7x vs 22.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 7.43,
+      "value": 7.35,
       "threshold": 1.5,
-      "label": "7.43x vs 1.5x"
+      "label": "7.35x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 6.01,
+      "value": 6.08,
       "threshold": 5.0,
-      "label": "6.0% vs 5%"
+      "label": "6.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 21.88,
-      "threshold": 27.05,
-      "label": "Fwd 21.9x vs Trail 27.0x"
+      "value": 21.64,
+      "threshold": 26.75,
+      "label": "Fwd 21.6x vs Trail 26.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 27.05,
-    "sectorPe": 27.05,
-    "pb": 7.43,
+    "pe": 26.75,
+    "sectorPe": 26.75,
+    "pb": 7.35,
     "ps": 0.64,
     "evEbitda": 14.61,
-    "fcfYield": 6.01,
-    "forwardPe": 21.88,
+    "fcfYield": 6.08,
+    "forwardPe": 21.64,
     "dividendYield": 3.38,
     "revenueGrowth": 3.0,
     "profitMargin": 2.38,

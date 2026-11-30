@@ -1,16 +1,12 @@
 {
   "ticker": "CAR",
   "name": "CAR GROUP FPO [CAR]",
-  "price": 25.85,
-  "valuationScore": -6.7,
+  "price": 25.92,
+  "valuationScore": -7.1,
   "marketCap": "9.8B",
   "sector": "Technology",
   "domain": "cargroup.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 33.59
-    },
     {
       "date": "2025-12-07",
       "price": 31.51
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 25.85
+    },
+    {
+      "date": "2026-12-06",
+      "price": 25.92
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 31.14,
-      "threshold": 42.52,
-      "label": "31.1x vs 42.5x sector"
+      "value": 31.23,
+      "threshold": 44.02,
+      "label": "31.2x vs 44.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.57,
+      "value": 3.58,
       "threshold": 1.5,
-      "label": "3.57x vs 1.5x"
+      "label": "3.58x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.08,
+      "value": 4.07,
       "threshold": 5.0,
       "label": "4.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.77,
-      "threshold": 31.14,
-      "label": "Fwd 19.8x vs Trail 31.1x"
+      "value": 19.82,
+      "threshold": 31.23,
+      "label": "Fwd 19.8x vs Trail 31.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 31.14,
-    "sectorPe": 50.03,
-    "pb": 3.57,
-    "ps": 7.82,
+    "pe": 31.23,
+    "sectorPe": 51.79,
+    "pb": 3.58,
+    "ps": 7.85,
     "evEbitda": 19.4,
-    "fcfYield": 4.08,
-    "forwardPe": 19.77,
+    "fcfYield": 4.07,
+    "forwardPe": 19.82,
     "dividendYield": 3.37,
     "revenueGrowth": 3.8,
     "profitMargin": 25.03,

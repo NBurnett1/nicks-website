@@ -1,16 +1,12 @@
 {
   "ticker": "NHC",
   "name": "NEW HOPE FPO [NHC]",
-  "price": 5.09,
-  "valuationScore": -0.4,
+  "price": 5.12,
+  "valuationScore": -0.5,
   "marketCap": "4.3B",
   "sector": "Materials",
   "domain": "newhopegroup.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 3.58
-    },
     {
       "date": "2025-12-07",
       "price": 3.74
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 5.09
+    },
+    {
+      "date": "2026-12-06",
+      "price": 5.11
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 26.79,
-      "threshold": 14.89,
-      "label": "26.8x vs 14.9x sector"
+      "value": 26.92,
+      "threshold": 15.05,
+      "label": "26.9x vs 15.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.64,
+      "value": 1.65,
       "threshold": 1.5,
-      "label": "1.64x vs 1.5x"
+      "label": "1.65x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.61,
+      "value": 5.58,
       "threshold": 5.0,
       "label": "5.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.19,
-      "threshold": 26.79,
-      "label": "Fwd 12.2x vs Trail 26.8x"
+      "value": 12.25,
+      "threshold": 26.92,
+      "label": "Fwd 12.3x vs Trail 26.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 26.79,
-    "sectorPe": 17.51,
-    "pb": 1.64,
-    "ps": 2.43,
+    "pe": 26.92,
+    "sectorPe": 17.7,
+    "pb": 1.65,
+    "ps": 2.44,
     "evEbitda": 7.85,
-    "fcfYield": 5.61,
-    "forwardPe": 12.19,
+    "fcfYield": 5.58,
+    "forwardPe": 12.25,
     "dividendYield": 5.89,
     "revenueGrowth": 25.9,
     "profitMargin": 9.11,

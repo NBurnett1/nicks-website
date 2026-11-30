@@ -1,16 +1,12 @@
 {
   "ticker": "RSG",
   "name": "RESOLUTE FPO [RSG]",
-  "price": 1.12,
-  "valuationScore": -7.9,
-  "marketCap": "2.4B",
+  "price": 1.15,
+  "valuationScore": -7.6,
+  "marketCap": "2.5B",
   "sector": "Basic Materials",
   "domain": "rml.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 1.13
-    },
     {
       "date": "2025-12-07",
       "price": 1.1
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 1.12
+    },
+    {
+      "date": "2026-12-06",
+      "price": 1.15
     }
   ],
   "testsPassed": 7,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.0,
-      "threshold": 14.54,
-      "label": "8.0x vs 14.5x sector"
+      "value": 8.23,
+      "threshold": 14.46,
+      "label": "8.2x vs 14.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.01,
+      "value": 2.07,
       "threshold": 1.5,
-      "label": "2.01x vs 1.5x"
+      "label": "2.07x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 8.9,
+      "value": 8.66,
       "threshold": 5.0,
-      "label": "8.9% vs 5%"
+      "label": "8.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 6.5,
-      "threshold": 8.0,
-      "label": "Fwd 6.5x vs Trail 8.0x"
+      "value": 6.69,
+      "threshold": 8.23,
+      "label": "Fwd 6.7x vs Trail 8.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.08,
       "threshold": 0.5,
-      "label": "P/S 2.4x ÷ Growth 30.7% = 0.08"
+      "label": "P/S 2.5x ÷ Growth 30.7% = 0.08"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.0,
-    "sectorPe": 17.11,
-    "pb": 2.01,
-    "ps": 2.39,
+    "pe": 8.23,
+    "sectorPe": 17.01,
+    "pb": 2.07,
+    "ps": 2.46,
     "evEbitda": 5.79,
-    "fcfYield": 8.9,
-    "forwardPe": 6.5,
+    "fcfYield": 8.66,
+    "forwardPe": 6.69,
     "dividendYield": 0.0,
     "revenueGrowth": 30.7,
     "profitMargin": 19.77,

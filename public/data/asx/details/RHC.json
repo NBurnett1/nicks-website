@@ -1,16 +1,12 @@
 {
   "ticker": "RHC",
   "name": "RAMSAY FPO [RHC]",
-  "price": 50.84,
-  "valuationScore": -3.0,
-  "marketCap": "11.7B",
+  "price": 51.75,
+  "valuationScore": -2.9,
+  "marketCap": "11.9B",
   "sector": "Healthcare",
   "domain": "ramsayhealth.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 36.12
-    },
     {
       "date": "2025-12-07",
       "price": 35.57
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 50.84
+    },
+    {
+      "date": "2026-12-06",
+      "price": 51.75
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 37.38,
-      "threshold": 25.6,
-      "label": "37.4x vs 25.6x sector"
+      "value": 38.05,
+      "threshold": 25.92,
+      "label": "38.1x vs 25.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.49,
+      "value": 2.53,
       "threshold": 1.5,
-      "label": "2.49x vs 1.5x"
+      "label": "2.53x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 6.02,
+      "value": 5.91,
       "threshold": 5.0,
-      "label": "6.0% vs 5%"
+      "label": "5.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 24.04,
-      "threshold": 37.38,
-      "label": "Fwd 24.0x vs Trail 37.4x"
+      "value": 24.47,
+      "threshold": 38.05,
+      "label": "Fwd 24.5x vs Trail 38.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.63,
+      "value": 0.64,
       "threshold": 0.5,
-      "label": "P/S 0.6x ÷ Growth 1.0% = 0.63"
+      "label": "P/S 0.6x ÷ Growth 1.0% = 0.64"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 37.38,
-    "sectorPe": 30.12,
-    "pb": 2.49,
-    "ps": 0.63,
+    "pe": 38.05,
+    "sectorPe": 30.5,
+    "pb": 2.53,
+    "ps": 0.64,
     "evEbitda": 12.81,
-    "fcfYield": 6.02,
-    "forwardPe": 24.04,
+    "fcfYield": 5.91,
+    "forwardPe": 24.47,
     "dividendYield": 1.91,
     "revenueGrowth": 1.0,
     "profitMargin": 1.76,

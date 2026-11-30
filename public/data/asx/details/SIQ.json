@@ -1,16 +1,12 @@
 {
   "ticker": "SIQ",
   "name": "SMARTGROUP FPO [SIQ]",
-  "price": 10.38,
+  "price": 10.43,
   "valuationScore": 0.9,
   "marketCap": "1.4B",
   "sector": "Industrials",
   "domain": "smartgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 8.3
-    },
     {
       "date": "2025-12-07",
       "price": 8.52
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 10.38
+    },
+    {
+      "date": "2026-12-06",
+      "price": 10.43
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 16.22,
-      "threshold": 18.42,
-      "label": "16.2x vs 18.4x sector"
+      "value": 16.3,
+      "threshold": 18.22,
+      "label": "16.3x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.78,
+      "value": 4.8,
       "threshold": 1.5,
-      "label": "4.78x vs 1.5x"
+      "label": "4.80x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.93,
+      "value": 3.91,
       "threshold": 5.0,
       "label": "3.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.97,
-      "threshold": 16.22,
-      "label": "Fwd 14.0x vs Trail 16.2x"
+      "value": 14.04,
+      "threshold": 16.3,
+      "label": "Fwd 14.0x vs Trail 16.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 16.22,
-    "sectorPe": 21.67,
-    "pb": 4.78,
-    "ps": 4.09,
+    "pe": 16.3,
+    "sectorPe": 21.43,
+    "pb": 4.8,
+    "ps": 4.11,
     "evEbitda": 10.2,
-    "fcfYield": 3.93,
-    "forwardPe": 13.97,
+    "fcfYield": 3.91,
+    "forwardPe": 14.04,
     "dividendYield": 4.14,
     "revenueGrowth": 12.8,
     "profitMargin": 23.94,

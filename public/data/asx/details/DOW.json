@@ -1,16 +1,12 @@
 {
   "ticker": "DOW",
   "name": "DOWNER EDI FPO [DOW]",
-  "price": 7.32,
-  "valuationScore": -4.5,
-  "marketCap": "4.7B",
+  "price": 7.42,
+  "valuationScore": -4.4,
+  "marketCap": "4.8B",
   "sector": "Industrials",
   "domain": "downergroup.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 7.6
-    },
     {
       "date": "2025-12-07",
       "price": 7.57
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 7.32
+    },
+    {
+      "date": "2026-12-06",
+      "price": 7.43
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 22.18,
-      "threshold": 18.42,
-      "label": "22.2x vs 18.4x sector"
+      "value": 22.5,
+      "threshold": 18.22,
+      "label": "22.5x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.46,
+      "value": 2.49,
       "threshold": 1.5,
-      "label": "2.46x vs 1.5x"
+      "label": "2.49x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 9.23,
+      "value": 9.1,
       "threshold": 5.0,
-      "label": "9.2% vs 5%"
+      "label": "9.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.36,
-      "threshold": 22.18,
-      "label": "Fwd 14.4x vs Trail 22.2x"
+      "value": 14.57,
+      "threshold": 22.5,
+      "label": "Fwd 14.6x vs Trail 22.5x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 22.18,
-    "sectorPe": 21.67,
-    "pb": 2.46,
+    "pe": 22.5,
+    "sectorPe": 21.43,
+    "pb": 2.49,
     "ps": 0.49,
     "evEbitda": 9.89,
-    "fcfYield": 9.23,
-    "forwardPe": 14.36,
+    "fcfYield": 9.1,
+    "forwardPe": 14.57,
     "dividendYield": 3.99,
     "revenueGrowth": -7.7,
     "profitMargin": 2.23,

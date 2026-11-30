@@ -1,16 +1,12 @@
 {
   "ticker": "A2M",
   "name": "A2 MILK FPO NZ [A2M]",
-  "price": 5.97,
-  "valuationScore": -2.4,
-  "marketCap": "4.3B",
+  "price": 5.99,
+  "valuationScore": -2.3,
+  "marketCap": "4.4B",
   "sector": "Consumer Staples",
   "domain": "thea2milkcompany.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 9.04
-    },
     {
       "date": "2025-12-07",
       "price": 8.7
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 5.97
+    },
+    {
+      "date": "2026-12-06",
+      "price": 5.99
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 23.88,
-      "threshold": 22.99,
-      "label": "23.9x vs 23.0x sector"
+      "value": 23.94,
+      "threshold": 22.73,
+      "label": "23.9x vs 22.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.97,
+      "value": 4.99,
       "threshold": 1.5,
-      "label": "4.97x vs 1.5x"
+      "label": "4.99x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.82,
+      "value": 7.8,
       "threshold": 5.0,
       "label": "7.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.72,
-      "threshold": 23.88,
-      "label": "Fwd 19.7x vs Trail 23.9x"
+      "value": 19.77,
+      "threshold": 23.94,
+      "label": "Fwd 19.8x vs Trail 23.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 23.88,
-    "sectorPe": 27.05,
-    "pb": 4.97,
-    "ps": 2.2,
+    "pe": 23.94,
+    "sectorPe": 26.75,
+    "pb": 4.99,
+    "ps": 2.21,
     "evEbitda": 11.8,
-    "fcfYield": 7.82,
-    "forwardPe": 19.72,
+    "fcfYield": 7.8,
+    "forwardPe": 19.77,
     "dividendYield": 2.17,
     "revenueGrowth": 6.5,
     "profitMargin": 5.76,

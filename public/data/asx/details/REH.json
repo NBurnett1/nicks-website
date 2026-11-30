@@ -1,16 +1,12 @@
 {
   "ticker": "REH",
   "name": "REECE FPO [REH]",
-  "price": 19.13,
-  "valuationScore": 6.4,
-  "marketCap": "11.8B",
+  "price": 19.38,
+  "valuationScore": 6.6,
+  "marketCap": "11.9B",
   "sector": "Industrials",
   "domain": "reece.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 12.56
-    },
     {
       "date": "2025-12-07",
       "price": 12.27
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 19.13
+    },
+    {
+      "date": "2026-12-06",
+      "price": 19.38
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 38.26,
-      "threshold": 18.42,
-      "label": "38.3x vs 18.4x sector"
+      "value": 38.76,
+      "threshold": 18.22,
+      "label": "38.8x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.14,
+      "value": 3.18,
       "threshold": 1.5,
-      "label": "3.14x vs 1.5x"
+      "label": "3.18x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.28,
+      "value": 4.23,
       "threshold": 5.0,
-      "label": "4.3% vs 5%"
+      "label": "4.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 31.22,
-      "threshold": 38.26,
-      "label": "Fwd 31.2x vs Trail 38.3x"
+      "value": 31.63,
+      "threshold": 38.76,
+      "label": "Fwd 31.6x vs Trail 38.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 38.26,
-    "sectorPe": 21.67,
-    "pb": 3.14,
-    "ps": 1.25,
+    "pe": 38.76,
+    "sectorPe": 21.43,
+    "pb": 3.18,
+    "ps": 1.27,
     "evEbitda": 19.59,
-    "fcfYield": 4.28,
-    "forwardPe": 31.22,
+    "fcfYield": 4.23,
+    "forwardPe": 31.63,
     "dividendYield": 0.98,
     "revenueGrowth": 3.4,
     "profitMargin": 3.29,

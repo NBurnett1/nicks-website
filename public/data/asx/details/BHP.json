@@ -1,16 +1,12 @@
 {
   "ticker": "BHP",
   "name": "BHP GROUP FPO [BHP]",
-  "price": 55.06,
-  "valuationScore": 4.5,
-  "marketCap": "279.9B",
+  "price": 55.6,
+  "valuationScore": 4.6,
+  "marketCap": "282.6B",
   "sector": "Materials",
   "domain": "bhp.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 40.02
-    },
     {
       "date": "2025-12-07",
       "price": 43.06
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 55.06
+    },
+    {
+      "date": "2026-12-06",
+      "price": 55.6
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 19.32,
-      "threshold": 14.89,
-      "label": "19.3x vs 14.9x sector"
+      "value": 19.51,
+      "threshold": 15.05,
+      "label": "19.5x vs 15.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.86,
+      "value": 3.9,
       "threshold": 1.5,
-      "label": "3.86x vs 1.5x"
+      "label": "3.90x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.43,
+      "value": 3.39,
       "threshold": 5.0,
       "label": "3.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.28,
-      "threshold": 19.32,
-      "label": "Fwd 15.3x vs Trail 19.3x"
+      "value": 15.14,
+      "threshold": 19.51,
+      "label": "Fwd 15.1x vs Trail 19.5x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 19.32,
-    "sectorPe": 17.51,
-    "pb": 3.86,
-    "ps": 4.76,
+    "pe": 19.51,
+    "sectorPe": 17.7,
+    "pb": 3.9,
+    "ps": 4.81,
     "evEbitda": 9.86,
-    "fcfYield": 3.43,
-    "forwardPe": 15.28,
+    "fcfYield": 3.39,
+    "forwardPe": 15.14,
     "dividendYield": 4.39,
     "revenueGrowth": 18.3,
     "profitMargin": 16.73,

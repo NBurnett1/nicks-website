@@ -1,16 +1,12 @@
 {
   "ticker": "WBC",
   "name": "WESTPAC FPO [WBC]",
-  "price": 35.74,
-  "valuationScore": -0.1,
-  "marketCap": "122.1B",
+  "price": 36.41,
+  "valuationScore": -0.2,
+  "marketCap": "124.4B",
   "sector": "Financials",
   "domain": "westpac.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 36.09
-    },
     {
       "date": "2025-12-07",
       "price": 36.57
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 35.74
+    },
+    {
+      "date": "2026-12-06",
+      "price": 36.41
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 17.96,
-      "threshold": 15.52,
-      "label": "18.0x vs 15.5x sector"
+      "value": 18.3,
+      "threshold": 15.91,
+      "label": "18.3x vs 15.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.72,
+      "value": 1.75,
       "threshold": 1.5,
-      "label": "1.72x vs 1.5x"
+      "label": "1.75x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 16.63,
-      "threshold": 17.96,
-      "label": "Fwd 16.6x vs Trail 18.0x"
+      "value": 16.95,
+      "threshold": 18.3,
+      "label": "Fwd 16.9x vs Trail 18.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 17.96,
-    "sectorPe": 18.26,
-    "pb": 1.72,
-    "ps": 5.62,
+    "pe": 18.3,
+    "sectorPe": 18.71,
+    "pb": 1.75,
+    "ps": 5.72,
     "evEbitda": null,
     "fcfYield": null,
-    "forwardPe": 16.63,
+    "forwardPe": 16.95,
     "dividendYield": 4.31,
     "revenueGrowth": -6.4,
     "profitMargin": 31.34,

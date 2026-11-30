@@ -1,16 +1,12 @@
 {
   "ticker": "COH",
   "name": "COCHLEAR FPO [COH]",
-  "price": 149.52,
-  "valuationScore": 9.6,
-  "marketCap": "9.8B",
+  "price": 147.12,
+  "valuationScore": 9.1,
+  "marketCap": "9.6B",
   "sector": "Healthcare",
   "domain": "cochlear.com",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 272.9
-    },
     {
       "date": "2025-12-07",
       "price": 263.53
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 149.52
+    },
+    {
+      "date": "2026-12-06",
+      "price": 147.12
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 66.75,
-      "threshold": 25.6,
-      "label": "66.8x vs 25.6x sector"
+      "value": 65.68,
+      "threshold": 25.92,
+      "label": "65.7x vs 25.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 5.62,
+      "value": 5.53,
       "threshold": 1.5,
-      "label": "5.62x vs 1.5x"
+      "label": "5.53x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.21,
+      "value": 3.26,
       "threshold": 5.0,
-      "label": "3.2% vs 5%"
+      "label": "3.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 26.24,
-      "threshold": 66.75,
-      "label": "Fwd 26.2x vs Trail 66.8x"
+      "value": 25.82,
+      "threshold": 65.68,
+      "label": "Fwd 25.8x vs Trail 65.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 5.21,
+      "value": 5.12,
       "threshold": 0.5,
-      "label": "P/S 4.2x ÷ Growth 0.8% = 5.21"
+      "label": "P/S 4.1x ÷ Growth 0.8% = 5.12"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 66.75,
-    "sectorPe": 30.12,
-    "pb": 5.62,
-    "ps": 4.17,
+    "pe": 65.68,
+    "sectorPe": 30.5,
+    "pb": 5.53,
+    "ps": 4.1,
     "evEbitda": 20.43,
-    "fcfYield": 3.21,
-    "forwardPe": 26.24,
+    "fcfYield": 3.26,
+    "forwardPe": 25.82,
     "dividendYield": 1.74,
     "revenueGrowth": 0.8,
     "profitMargin": 6.27,

@@ -1,16 +1,12 @@
 {
   "ticker": "MIN",
   "name": "MINERALRES FPO [MIN]",
-  "price": 40.3,
+  "price": 40.66,
   "valuationScore": -7.3,
-  "marketCap": "8.0B",
+  "marketCap": "8.1B",
   "sector": "Materials",
   "domain": "mineralresources.com.au",
   "chartData": [
-    {
-      "date": "2025-11-30",
-      "price": 48.43
-    },
     {
       "date": "2025-12-07",
       "price": 49.49
@@ -218,6 +214,10 @@
     {
       "date": "2026-11-29",
       "price": 40.3
+    },
+    {
+      "date": "2026-12-06",
+      "price": 40.66
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 7.55,
-      "threshold": 14.89,
-      "label": "7.5x vs 14.9x sector"
+      "value": 7.61,
+      "threshold": 15.05,
+      "label": "7.6x vs 15.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.83,
+      "value": 1.84,
       "threshold": 1.5,
-      "label": "1.83x vs 1.5x"
+      "label": "1.84x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 6.76,
+      "value": 6.7,
       "threshold": 5.0,
-      "label": "6.8% vs 5%"
+      "label": "6.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 13.87,
-      "threshold": 7.55,
-      "label": "Fwd 13.9x vs Trail 7.5x"
+      "value": 13.99,
+      "threshold": 7.61,
+      "label": "Fwd 14.0x vs Trail 7.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 7.55,
-    "sectorPe": 17.51,
-    "pb": 1.83,
-    "ps": 1.24,
+    "pe": 7.61,
+    "sectorPe": 17.7,
+    "pb": 1.84,
+    "ps": 1.25,
     "evEbitda": 5.18,
-    "fcfYield": 6.76,
-    "forwardPe": 13.87,
+    "fcfYield": 6.7,
+    "forwardPe": 13.99,
     "dividendYield": 2.06,
     "revenueGrowth": 56.2,
     "profitMargin": 16.42,
