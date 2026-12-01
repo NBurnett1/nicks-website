@@ -1,9 +1,9 @@
 {
   "ticker": "VCX",
   "name": "VICINITY STAPLED [VCX]",
-  "price": 2.39,
-  "valuationScore": -1.1,
-  "marketCap": "11.2B",
+  "price": 2.57,
+  "valuationScore": -0.9,
+  "marketCap": "12.0B",
   "sector": "Real Estate",
   "domain": "vicinity.com.au",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-06",
-      "price": 2.39
+      "price": 2.57
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 4,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 7.97,
-      "threshold": 9.2,
-      "label": "8.0x vs 9.2x sector"
+      "value": 8.57,
+      "threshold": 9.29,
+      "label": "8.6x vs 9.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.91,
+      "value": 0.98,
       "threshold": 1.5,
-      "label": "0.91x vs 1.5x"
+      "label": "0.98x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -246,17 +246,17 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": true,
-      "value": 5.03,
+      "passed": false,
+      "value": 4.68,
       "threshold": 5.0,
-      "label": "5.0% vs 5%"
+      "label": "4.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 14.58,
-      "threshold": 7.97,
-      "label": "Fwd 14.6x vs Trail 8.0x"
+      "value": 15.68,
+      "threshold": 8.57,
+      "label": "Fwd 15.7x vs Trail 8.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 2.2,
+      "value": 2.37,
       "threshold": 0.5,
-      "label": "P/S 7.9x ÷ Growth 3.6% = 2.20"
+      "label": "P/S 8.5x ÷ Growth 3.6% = 2.37"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 7.97,
-    "sectorPe": 10.83,
-    "pb": 0.91,
-    "ps": 7.92,
+    "pe": 8.57,
+    "sectorPe": 10.93,
+    "pb": 0.98,
+    "ps": 8.52,
     "evEbitda": 18.56,
-    "fcfYield": 5.03,
-    "forwardPe": 14.58,
-    "dividendYield": 4.96,
+    "fcfYield": 4.68,
+    "forwardPe": 15.68,
+    "dividendYield": 5.19,
     "revenueGrowth": 3.6,
     "profitMargin": 98.48,
     "operatingMargin": 60.48,

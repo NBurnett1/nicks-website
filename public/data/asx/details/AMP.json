@@ -1,9 +1,9 @@
 {
   "ticker": "AMP",
   "name": "AMP FPO [AMP]",
-  "price": 2.09,
-  "valuationScore": 3.4,
-  "marketCap": "5.0B",
+  "price": 2.07,
+  "valuationScore": 3.0,
+  "marketCap": "4.9B",
   "sector": "Financials",
   "domain": "amp.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 2.09
+      "price": 2.07
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 26.12,
-      "threshold": 15.85,
-      "label": "26.1x vs 15.8x sector"
+      "value": 25.88,
+      "threshold": 16.27,
+      "label": "25.9x vs 16.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.37,
+      "value": 1.36,
       "threshold": 1.5,
-      "label": "1.37x vs 1.5x"
+      "label": "1.36x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.53,
+      "value": 4.58,
       "threshold": 5.0,
-      "label": "4.5% vs 5%"
+      "label": "4.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.15,
-      "threshold": 26.12,
-      "label": "Fwd 14.2x vs Trail 26.1x"
+      "value": 14.21,
+      "threshold": 25.88,
+      "label": "Fwd 14.2x vs Trail 25.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 26.12,
-    "sectorPe": 18.65,
-    "pb": 1.37,
-    "ps": 1.75,
+    "pe": 25.88,
+    "sectorPe": 19.14,
+    "pb": 1.36,
+    "ps": 1.73,
     "evEbitda": 18.2,
-    "fcfYield": 4.53,
-    "forwardPe": 14.15,
-    "dividendYield": 2.4,
+    "fcfYield": 4.58,
+    "forwardPe": 14.21,
+    "dividendYield": 2.39,
     "revenueGrowth": 2.8,
     "profitMargin": 6.67,
     "operatingMargin": 60.94,

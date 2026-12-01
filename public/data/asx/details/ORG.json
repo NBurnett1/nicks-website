@@ -1,9 +1,9 @@
 {
   "ticker": "ORG",
   "name": "ORIGIN ENE FPO [ORG]",
-  "price": 12.28,
-  "valuationScore": 1.7,
-  "marketCap": "21.2B",
+  "price": 12.65,
+  "valuationScore": -6.1,
+  "marketCap": "21.8B",
   "sector": "Energy",
   "domain": "originenergy.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 12.28
+      "price": 12.65
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.49,
-      "threshold": 17.79,
-      "label": "13.5x vs 17.8x sector"
+      "value": 13.9,
+      "threshold": 18.22,
+      "label": "13.9x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.08,
+      "value": 2.14,
       "threshold": 1.5,
-      "label": "2.08x vs 1.5x"
+      "label": "2.14x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.87,
+      "value": 3.76,
       "threshold": 5.0,
-      "label": "3.9% vs 5%"
+      "label": "3.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 19.23,
-      "threshold": 13.49,
-      "label": "Fwd 19.2x vs Trail 13.5x"
+      "value": 19.96,
+      "threshold": 13.9,
+      "label": "Fwd 20.0x vs Trail 13.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 13.49,
-    "sectorPe": 20.93,
-    "pb": 2.08,
-    "ps": 1.36,
+    "pe": 13.9,
+    "sectorPe": 21.43,
+    "pb": 2.14,
+    "ps": 1.4,
     "evEbitda": 14.71,
-    "fcfYield": 3.87,
-    "forwardPe": 19.23,
-    "dividendYield": 4.85,
+    "fcfYield": 3.76,
+    "forwardPe": 19.96,
+    "dividendYield": 4.89,
     "revenueGrowth": -10.2,
     "profitMargin": 10.08,
     "operatingMargin": 8.54,
