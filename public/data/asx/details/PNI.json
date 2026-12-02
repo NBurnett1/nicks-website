@@ -1,9 +1,9 @@
 {
   "ticker": "PNI",
   "name": "PINNACLE FPO [PNI]",
-  "price": 15.41,
-  "valuationScore": 39.5,
-  "marketCap": "3.8B",
+  "price": 15.08,
+  "valuationScore": 39.2,
+  "marketCap": "3.7B",
   "sector": "Financial Services",
   "domain": "pinnacleinvestment.com",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-06",
-      "price": 15.41
+      "price": 15.08
     }
   ],
-  "testsPassed": 4,
-  "grade": "C",
+  "testsPassed": 5,
+  "grade": "B",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 19.26,
-      "threshold": 21.92,
-      "label": "19.3x vs 21.9x sector"
+      "value": 18.85,
+      "threshold": 21.86,
+      "label": "18.9x vs 21.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.11,
+      "value": 3.04,
       "threshold": 1.5,
-      "label": "3.11x vs 1.5x"
+      "label": "3.04x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 0.7,
+      "value": 0.72,
       "threshold": 5.0,
       "label": "0.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.62,
-      "threshold": 19.26,
-      "label": "Fwd 15.6x vs Trail 19.3x"
+      "value": 15.28,
+      "threshold": 18.85,
+      "label": "Fwd 15.3x vs Trail 18.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 0.5,
+      "passed": true,
+      "value": 0.49,
       "threshold": 0.5,
-      "label": "P/S 34.2x ÷ Growth 68.2% = 0.50"
+      "label": "P/S 33.5x ÷ Growth 68.2% = 0.49"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 19.26,
-    "sectorPe": 25.79,
-    "pb": 3.11,
-    "ps": 34.23,
+    "pe": 18.85,
+    "sectorPe": 25.71,
+    "pb": 3.04,
+    "ps": 33.5,
     "evEbitda": 119.15,
-    "fcfYield": 0.7,
-    "forwardPe": 15.62,
-    "dividendYield": 4.02,
+    "fcfYield": 0.72,
+    "forwardPe": 15.28,
+    "dividendYield": 3.99,
     "revenueGrowth": 68.2,
     "profitMargin": 161.1,
     "operatingMargin": 26.06,
