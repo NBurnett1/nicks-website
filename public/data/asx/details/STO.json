@@ -1,9 +1,9 @@
 {
   "ticker": "STO",
   "name": "SANTOS FPO [STO]",
-  "price": 8.98,
-  "valuationScore": 1.8,
-  "marketCap": "29.2B",
+  "price": 10.13,
+  "valuationScore": 2.8,
+  "marketCap": "—",
   "sector": "Energy",
   "domain": "santos.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 8.98
+      "price": 10.14
     }
   ],
   "testsPassed": 3,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 27.21,
-      "threshold": 18.22,
-      "label": "27.2x vs 18.2x sector"
+      "value": 30.71,
+      "threshold": 17.88,
+      "label": "30.7x vs 17.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.3,
+      "value": 1.47,
       "threshold": 1.5,
-      "label": "1.30x vs 1.5x"
+      "label": "1.47x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 12.98,
+      "value": 13.38,
       "threshold": 10.0,
-      "label": "13.0x vs 10x"
+      "label": "13.4x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": false,
-      "value": 1.05,
+      "passed": null,
+      "value": null,
       "threshold": 5.0,
-      "label": "1.1% vs 5%"
+      "label": "No FCF data"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 9.15,
-      "threshold": 27.21,
-      "label": "Fwd 9.1x vs Trail 27.2x"
+      "value": 10.32,
+      "threshold": 30.71,
+      "label": "Fwd 10.3x vs Trail 30.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 3.66,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 5.9x ÷ Growth 1.6% = 3.66"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 27.21,
-    "sectorPe": 21.43,
-    "pb": 1.3,
-    "ps": 5.86,
-    "evEbitda": 12.98,
-    "fcfYield": 1.05,
-    "forwardPe": 9.15,
-    "dividendYield": 3.56,
+    "pe": 30.71,
+    "sectorPe": 21.04,
+    "pb": 1.47,
+    "ps": null,
+    "evEbitda": 13.38,
+    "fcfYield": null,
+    "forwardPe": 10.32,
+    "dividendYield": 3.42,
     "revenueGrowth": 1.6,
     "profitMargin": 14.74,
     "operatingMargin": 18.47,

@@ -1,8 +1,8 @@
 {
   "ticker": "SUL",
   "name": "SUPARETAIL FPO [SUL]",
-  "price": 12.77,
-  "valuationScore": -7.2,
+  "price": 12.99,
+  "valuationScore": -7.1,
   "marketCap": "2.9B",
   "sector": "Consumer Discretionary",
   "domain": "superretailgroup.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 12.77
+      "price": 12.99
     }
   ],
   "testsPassed": 6,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 14.03,
-      "threshold": 14.58,
-      "label": "14.0x vs 14.6x sector"
+      "value": 14.27,
+      "threshold": 14.68,
+      "label": "14.3x vs 14.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.22,
+      "value": 2.26,
       "threshold": 1.5,
-      "label": "2.22x vs 1.5x"
+      "label": "2.26x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.19,
+      "value": 9.28,
       "threshold": 10.0,
-      "label": "9.2x vs 10x"
+      "label": "9.3x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 13.77,
+      "value": 13.54,
       "threshold": 5.0,
-      "label": "13.8% vs 5%"
+      "label": "13.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.3,
-      "threshold": 14.03,
-      "label": "Fwd 12.3x vs Trail 14.0x"
+      "value": 12.51,
+      "threshold": 14.27,
+      "label": "Fwd 12.5x vs Trail 14.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 14.03,
-    "sectorPe": 17.16,
-    "pb": 2.22,
-    "ps": 0.69,
-    "evEbitda": 9.19,
-    "fcfYield": 13.77,
-    "forwardPe": 12.3,
+    "pe": 14.27,
+    "sectorPe": 17.27,
+    "pb": 2.26,
+    "ps": 0.7,
+    "evEbitda": 9.28,
+    "fcfYield": 13.54,
+    "forwardPe": 12.51,
     "dividendYield": 5.16,
     "revenueGrowth": 2.1,
     "profitMargin": 4.9,

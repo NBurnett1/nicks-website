@@ -1,9 +1,9 @@
 {
   "ticker": "TAH",
   "name": "TABCORP FPO [TAH]",
-  "price": 0.87,
-  "valuationScore": 3.2,
-  "marketCap": "2.0B",
+  "price": 0.85,
+  "valuationScore": 2.2,
+  "marketCap": "1.9B",
   "sector": "Consumer Cyclical",
   "domain": "tabcorp.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 0.87
+      "price": 0.85
     }
   ],
   "testsPassed": 5,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 43.5,
-      "threshold": 19.05,
-      "label": "43.5x vs 19.1x sector"
+      "value": 42.35,
+      "threshold": 20.75,
+      "label": "42.4x vs 20.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.49,
+      "value": 1.46,
       "threshold": 1.5,
-      "label": "1.49x vs 1.5x"
+      "label": "1.46x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 7.84,
+      "value": 8.02,
       "threshold": 10.0,
-      "label": "7.8x vs 10x"
+      "label": "8.0x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 8.1,
+      "value": 8.32,
       "threshold": 5.0,
-      "label": "8.1% vs 5%"
+      "label": "8.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.66,
-      "threshold": 43.5,
-      "label": "Fwd 19.7x vs Trail 43.5x"
+      "value": 19.14,
+      "threshold": 42.35,
+      "label": "Fwd 19.1x vs Trail 42.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 1.51,
+      "value": 1.47,
       "threshold": 0.5,
-      "label": "P/S 0.8x ÷ Growth 0.5% = 1.51"
+      "label": "P/S 0.7x ÷ Growth 0.5% = 1.47"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 43.5,
-    "sectorPe": 22.41,
-    "pb": 1.49,
-    "ps": 0.76,
-    "evEbitda": 7.84,
-    "fcfYield": 8.1,
-    "forwardPe": 19.66,
+    "pe": 42.35,
+    "sectorPe": 24.42,
+    "pb": 1.46,
+    "ps": 0.74,
+    "evEbitda": 8.02,
+    "fcfYield": 8.32,
+    "forwardPe": 19.14,
     "dividendYield": 3.55,
     "revenueGrowth": 0.5,
     "profitMargin": 1.75,

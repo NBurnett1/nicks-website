@@ -1,9 +1,9 @@
 {
   "ticker": "WOR",
   "name": "WORLEY FPO [WOR]",
-  "price": 10.31,
-  "valuationScore": -24.5,
-  "marketCap": "5.0B",
+  "price": 10.64,
+  "valuationScore": -4.8,
+  "marketCap": "5.2B",
   "sector": "Energy",
   "domain": "worley.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 10.31
+      "price": 10.65
     }
   ],
   "testsPassed": 3,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 21.94,
-      "threshold": 18.22,
-      "label": "21.9x vs 18.2x sector"
+      "value": 22.65,
+      "threshold": 17.88,
+      "label": "22.6x vs 17.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.03,
+      "value": 1.06,
       "threshold": 1.5,
-      "label": "1.03x vs 1.5x"
+      "label": "1.06x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 11.43,
+      "value": 11.47,
       "threshold": 10.0,
-      "label": "11.4x vs 10x"
+      "label": "11.5x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 9.44,
+      "value": 9.14,
       "threshold": 5.0,
-      "label": "9.4% vs 5%"
+      "label": "9.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.66,
-      "threshold": 21.94,
-      "label": "Fwd 11.7x vs Trail 21.9x"
+      "value": 12.04,
+      "threshold": 22.65,
+      "label": "Fwd 12.0x vs Trail 22.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 21.94,
-    "sectorPe": 21.43,
-    "pb": 1.03,
-    "ps": 0.47,
-    "evEbitda": 11.43,
-    "fcfYield": 9.44,
-    "forwardPe": 11.66,
+    "pe": 22.65,
+    "sectorPe": 21.04,
+    "pb": 1.06,
+    "ps": 0.49,
+    "evEbitda": 11.47,
+    "fcfYield": 9.14,
+    "forwardPe": 12.04,
     "dividendYield": 4.87,
     "revenueGrowth": -7.9,
     "profitMargin": 2.22,
