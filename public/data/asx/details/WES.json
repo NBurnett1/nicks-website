@@ -1,9 +1,9 @@
 {
   "ticker": "WES",
   "name": "WESFARMER FPO [WES]",
-  "price": 78.39,
-  "valuationScore": 15.5,
-  "marketCap": "89.0B",
+  "price": 78.29,
+  "valuationScore": 16.0,
+  "marketCap": "88.9B",
   "sector": "Consumer Discretionary",
   "domain": "wesfarmers.com.au",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-06",
-      "price": 78.39
+      "price": 78.29
     }
   ],
-  "testsPassed": 3,
+  "testsPassed": 4,
   "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 30.98,
-      "threshold": 14.67,
-      "label": "31.0x vs 14.7x sector"
+      "value": 30.94,
+      "threshold": 14.24,
+      "label": "30.9x vs 14.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 11.16,
+      "value": 11.14,
       "threshold": 1.5,
-      "label": "11.16x vs 1.5x"
+      "label": "11.14x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 27.23,
-      "threshold": 30.98,
-      "label": "Fwd 27.2x vs Trail 31.0x"
+      "value": 27.2,
+      "threshold": 30.94,
+      "label": "Fwd 27.2x vs Trail 30.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 0.5,
+      "passed": true,
+      "value": 0.49,
       "threshold": 0.5,
-      "label": "P/S 1.9x ÷ Growth 3.8% = 0.50"
+      "label": "P/S 1.9x ÷ Growth 3.8% = 0.49"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 30.98,
-    "sectorPe": 17.26,
-    "pb": 11.16,
+    "pe": 30.94,
+    "sectorPe": 16.76,
+    "pb": 11.14,
     "ps": 1.88,
     "evEbitda": 21.04,
     "fcfYield": 4.03,
-    "forwardPe": 27.23,
-    "dividendYield": 2.81,
+    "forwardPe": 27.2,
+    "dividendYield": 2.83,
     "revenueGrowth": 3.8,
     "profitMargin": 6.08,
     "operatingMargin": 8.94,

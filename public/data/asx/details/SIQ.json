@@ -1,9 +1,9 @@
 {
   "ticker": "SIQ",
   "name": "SMARTGROUP FPO [SIQ]",
-  "price": 10.52,
-  "valuationScore": 0.5,
-  "marketCap": "1.4B",
+  "price": 10.72,
+  "valuationScore": 0.8,
+  "marketCap": "1.5B",
   "sector": "Industrials",
   "domain": "smartgroup.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 10.52
+      "price": 10.72
     }
   ],
   "testsPassed": 5,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 16.7,
-      "threshold": 18.92,
-      "label": "16.7x vs 18.9x sector"
+      "value": 16.75,
+      "threshold": 18.79,
+      "label": "16.8x vs 18.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.85,
+      "value": 4.94,
       "threshold": 1.5,
-      "label": "4.85x vs 1.5x"
+      "label": "4.94x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 10.13,
+      "value": 10.33,
       "threshold": 10.0,
-      "label": "10.1x vs 10x"
+      "label": "10.3x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.88,
+      "value": 3.81,
       "threshold": 5.0,
-      "label": "3.9% vs 5%"
+      "label": "3.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.16,
-      "threshold": 16.7,
-      "label": "Fwd 14.2x vs Trail 16.7x"
+      "value": 14.43,
+      "threshold": 16.75,
+      "label": "Fwd 14.4x vs Trail 16.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.32,
+      "value": 0.33,
       "threshold": 0.5,
-      "label": "P/S 4.1x ÷ Growth 12.8% = 0.32"
+      "label": "P/S 4.2x ÷ Growth 12.8% = 0.33"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 16.7,
-    "sectorPe": 22.26,
-    "pb": 4.85,
-    "ps": 4.14,
-    "evEbitda": 10.13,
-    "fcfYield": 3.88,
-    "forwardPe": 14.16,
-    "dividendYield": 4.17,
+    "pe": 16.75,
+    "sectorPe": 22.11,
+    "pb": 4.94,
+    "ps": 4.22,
+    "evEbitda": 10.33,
+    "fcfYield": 3.81,
+    "forwardPe": 14.43,
+    "dividendYield": 4.09,
     "revenueGrowth": 12.8,
     "profitMargin": 23.94,
     "operatingMargin": 36.08,
