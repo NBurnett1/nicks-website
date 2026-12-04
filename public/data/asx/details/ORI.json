@@ -1,9 +1,9 @@
 {
   "ticker": "ORI",
   "name": "ORICA FPO [ORI]",
-  "price": 22.03,
-  "valuationScore": 8.3,
-  "marketCap": "10.2B",
+  "price": 22.27,
+  "valuationScore": 8.7,
+  "marketCap": "10.4B",
   "sector": "Basic Materials",
   "domain": "orica.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-06",
-      "price": 22.03
+      "price": 22.27
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 39.34,
-      "threshold": 15.23,
-      "label": "39.3x vs 15.2x sector"
+      "value": 39.77,
+      "threshold": 15.1,
+      "label": "39.8x vs 15.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.71,
+      "value": 2.74,
       "threshold": 1.5,
-      "label": "2.71x vs 1.5x"
+      "label": "2.74x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.59,
+      "value": 3.55,
       "threshold": 5.0,
-      "label": "3.6% vs 5%"
+      "label": "3.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.73,
-      "threshold": 39.34,
-      "label": "Fwd 14.7x vs Trail 39.3x"
+      "value": 14.89,
+      "threshold": 39.77,
+      "label": "Fwd 14.9x vs Trail 39.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.29,
+      "value": 0.3,
       "threshold": 0.5,
-      "label": "P/S 1.2x ÷ Growth 4.2% = 0.29"
+      "label": "P/S 1.2x ÷ Growth 4.2% = 0.30"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 39.34,
-    "sectorPe": 17.92,
-    "pb": 2.71,
-    "ps": 1.24,
+    "pe": 39.77,
+    "sectorPe": 17.76,
+    "pb": 2.74,
+    "ps": 1.25,
     "evEbitda": 12.19,
-    "fcfYield": 3.59,
-    "forwardPe": 14.73,
-    "dividendYield": 2.93,
+    "fcfYield": 3.55,
+    "forwardPe": 14.89,
+    "dividendYield": 2.91,
     "revenueGrowth": 4.2,
     "profitMargin": 3.19,
     "operatingMargin": 7.83,

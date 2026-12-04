@@ -1,8 +1,8 @@
 {
   "ticker": "SUL",
   "name": "SUPARETAIL FPO [SUL]",
-  "price": 12.86,
-  "valuationScore": -6.7,
+  "price": 12.91,
+  "valuationScore": -6.5,
   "marketCap": "2.9B",
   "sector": "Consumer Discretionary",
   "domain": "superretailgroup.com.au",
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-06",
-      "price": 12.86
+      "price": 12.91
     }
   ],
-  "testsPassed": 6,
-  "grade": "A",
+  "testsPassed": 5,
+  "grade": "B",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
-      "value": 14.13,
-      "threshold": 14.48,
-      "label": "14.1x vs 14.5x sector"
+      "passed": false,
+      "value": 14.19,
+      "threshold": 13.84,
+      "label": "14.2x vs 13.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.23,
+      "value": 2.24,
       "threshold": 1.5,
-      "label": "2.23x vs 1.5x"
+      "label": "2.24x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 13.68,
+      "value": 13.62,
       "threshold": 5.0,
-      "label": "13.7% vs 5%"
+      "label": "13.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.38,
-      "threshold": 14.13,
-      "label": "Fwd 12.4x vs Trail 14.1x"
+      "value": 12.43,
+      "threshold": 14.19,
+      "label": "Fwd 12.4x vs Trail 14.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 14.13,
-    "sectorPe": 17.04,
-    "pb": 2.23,
+    "pe": 14.19,
+    "sectorPe": 16.28,
+    "pb": 2.24,
     "ps": 0.69,
     "evEbitda": 9.32,
-    "fcfYield": 13.68,
-    "forwardPe": 12.38,
-    "dividendYield": 5.01,
+    "fcfYield": 13.62,
+    "forwardPe": 12.43,
+    "dividendYield": 5.05,
     "revenueGrowth": 2.1,
     "profitMargin": 4.9,
     "operatingMargin": 8.51,
