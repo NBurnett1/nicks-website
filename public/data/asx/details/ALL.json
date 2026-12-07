@@ -1,16 +1,12 @@
 {
   "ticker": "ALL",
   "name": "ARISTOCRAT FPO [ALL]",
-  "price": 67.43,
-  "valuationScore": 12.2,
-  "marketCap": "39.9B",
+  "price": 67.88,
+  "valuationScore": 12.5,
+  "marketCap": "40.2B",
   "sector": "Consumer Discretionary",
   "domain": "aristocrat.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 56.38
-    },
     {
       "date": "2025-12-14",
       "price": 55.71
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 67.43
+    },
+    {
+      "date": "2026-12-13",
+      "price": 67.88
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 30.1,
-      "threshold": 13.84,
-      "label": "30.1x vs 13.8x sector"
+      "value": 30.3,
+      "threshold": 13.68,
+      "label": "30.3x vs 13.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 7.02,
+      "value": 7.07,
       "threshold": 1.5,
-      "label": "7.02x vs 1.5x"
+      "label": "7.07x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 2.56,
+      "value": 2.55,
       "threshold": 5.0,
-      "label": "2.6% vs 5%"
+      "label": "2.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 20.48,
-      "threshold": 30.1,
-      "label": "Fwd 20.5x vs Trail 30.1x"
+      "value": 20.62,
+      "threshold": 30.3,
+      "label": "Fwd 20.6x vs Trail 30.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 30.1,
-    "sectorPe": 16.28,
-    "pb": 7.02,
-    "ps": 6.56,
+    "pe": 30.3,
+    "sectorPe": 16.09,
+    "pb": 7.07,
+    "ps": 6.6,
     "evEbitda": 18.17,
-    "fcfYield": 2.56,
-    "forwardPe": 20.48,
+    "fcfYield": 2.55,
+    "forwardPe": 20.62,
     "dividendYield": 1.5,
     "revenueGrowth": -6.1,
     "profitMargin": 22.51,

@@ -2,15 +2,11 @@
   "ticker": "NHC",
   "name": "NEW HOPE FPO [NHC]",
   "price": 5.47,
-  "valuationScore": 0.1,
+  "valuationScore": 0.0,
   "marketCap": "4.6B",
   "sector": "Materials",
   "domain": "newhopegroup.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 3.74
-    },
     {
       "date": "2025-12-14",
       "price": 3.79
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 5.47
+    },
+    {
+      "date": "2026-12-13",
+      "price": 5.47
     }
   ],
   "testsPassed": 5,
@@ -227,8 +227,8 @@
       "name": "P/E Discount",
       "passed": false,
       "value": 28.79,
-      "threshold": 15.53,
-      "label": "28.8x vs 15.5x sector"
+      "threshold": 15.56,
+      "label": "28.8x vs 15.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -282,7 +282,7 @@
   },
   "metrics": {
     "pe": 28.79,
-    "sectorPe": 18.28,
+    "sectorPe": 18.3,
     "pb": 1.76,
     "ps": 2.61,
     "evEbitda": 8.49,

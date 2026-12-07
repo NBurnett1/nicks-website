@@ -1,16 +1,12 @@
 {
   "ticker": "SLC",
   "name": "SUPERLOOP FPO [SLC]",
-  "price": 2.12,
-  "valuationScore": 4.6,
+  "price": 2.06,
+  "valuationScore": 4.5,
   "marketCap": "1.1B",
   "sector": "Communication Services",
   "domain": "superloop.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 2.63
-    },
     {
       "date": "2025-12-14",
       "price": 2.57
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 2.12
+    },
+    {
+      "date": "2026-12-13",
+      "price": 2.06
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 70.67,
-      "threshold": 33.42,
-      "label": "70.7x vs 33.4x sector"
+      "value": 68.67,
+      "threshold": 32.58,
+      "label": "68.7x vs 32.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.65,
+      "value": 2.58,
       "threshold": 1.5,
-      "label": "2.65x vs 1.5x"
+      "label": "2.58x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.62,
+      "value": 4.75,
       "threshold": 5.0,
-      "label": "4.6% vs 5%"
+      "label": "4.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 16.83,
-      "threshold": 70.67,
-      "label": "Fwd 16.8x vs Trail 70.7x"
+      "value": 16.35,
+      "threshold": 68.67,
+      "label": "Fwd 16.4x vs Trail 68.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.08,
       "threshold": 0.5,
-      "label": "P/S 1.7x ÷ Growth 20.0% = 0.08"
+      "label": "P/S 1.6x ÷ Growth 20.0% = 0.08"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 70.67,
-    "sectorPe": 39.32,
-    "pb": 2.65,
-    "ps": 1.65,
+    "pe": 68.67,
+    "sectorPe": 38.33,
+    "pb": 2.58,
+    "ps": 1.6,
     "evEbitda": 13.85,
-    "fcfYield": 4.62,
-    "forwardPe": 16.83,
+    "fcfYield": 4.75,
+    "forwardPe": 16.35,
     "dividendYield": 0.0,
     "revenueGrowth": 20.0,
     "profitMargin": 2.64,

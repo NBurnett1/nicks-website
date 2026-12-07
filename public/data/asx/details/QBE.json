@@ -1,16 +1,12 @@
 {
   "ticker": "QBE",
   "name": "QBE INSUR. FPO [QBE]",
-  "price": 28.9,
-  "valuationScore": -1.7,
-  "marketCap": "43.2B",
+  "price": 29.04,
+  "valuationScore": -1.6,
+  "marketCap": "43.4B",
   "sector": "Financials",
   "domain": "qbe.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 17.88
-    },
     {
       "date": "2025-12-14",
       "price": 18.39
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 28.9
+    },
+    {
+      "date": "2026-12-13",
+      "price": 29.03
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.7,
-      "threshold": 16.78,
-      "label": "13.7x vs 16.8x sector"
+      "value": 13.76,
+      "threshold": 16.65,
+      "label": "13.8x vs 16.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.61,
+      "value": 2.62,
       "threshold": 1.5,
-      "label": "2.61x vs 1.5x"
+      "label": "2.62x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.98,
+      "value": 7.94,
       "threshold": 5.0,
-      "label": "8.0% vs 5%"
+      "label": "7.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.39,
-      "threshold": 13.7,
-      "label": "Fwd 13.4x vs Trail 13.7x"
+      "value": 13.46,
+      "threshold": 13.76,
+      "label": "Fwd 13.5x vs Trail 13.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 13.7,
-    "sectorPe": 19.74,
-    "pb": 2.61,
-    "ps": 2.22,
+    "pe": 13.76,
+    "sectorPe": 19.58,
+    "pb": 2.62,
+    "ps": 2.23,
     "evEbitda": 12.95,
-    "fcfYield": 7.98,
-    "forwardPe": 13.39,
+    "fcfYield": 7.94,
+    "forwardPe": 13.46,
     "dividendYield": 3.84,
     "revenueGrowth": 8.3,
     "profitMargin": 11.15,

@@ -1,16 +1,12 @@
 {
   "ticker": "NHF",
   "name": "NIBHOLDING FPO [NHF]",
-  "price": 7.41,
+  "price": 7.42,
   "valuationScore": -4.7,
   "marketCap": "3.6B",
   "sector": "Financial Services",
   "domain": "nib.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 6.38
-    },
     {
       "date": "2025-12-14",
       "price": 6.55
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 7.41
+    },
+    {
+      "date": "2026-12-13",
+      "price": 7.43
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 19.5,
-      "threshold": 22.04,
-      "label": "19.5x vs 22.0x sector"
+      "value": 19.54,
+      "threshold": 22.15,
+      "label": "19.5x vs 22.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.14,
+      "value": 3.15,
       "threshold": 1.5,
-      "label": "3.14x vs 1.5x"
+      "label": "3.15x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.34,
+      "value": 5.33,
       "threshold": 5.0,
       "label": "5.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.91,
-      "threshold": 19.5,
+      "value": 14.95,
+      "threshold": 19.54,
       "label": "Fwd 14.9x vs Trail 19.5x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 19.5,
-    "sectorPe": 25.93,
-    "pb": 3.14,
-    "ps": 0.95,
+    "pe": 19.54,
+    "sectorPe": 26.06,
+    "pb": 3.15,
+    "ps": 0.96,
     "evEbitda": 8.71,
-    "fcfYield": 5.34,
-    "forwardPe": 14.91,
+    "fcfYield": 5.33,
+    "forwardPe": 14.95,
     "dividendYield": 3.91,
     "revenueGrowth": 4.6,
     "profitMargin": 4.92,

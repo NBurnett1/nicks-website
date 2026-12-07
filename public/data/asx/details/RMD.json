@@ -1,16 +1,12 @@
 {
   "ticker": "RMD",
   "name": "RESMED CDI 10:1 [RMD]",
-  "price": 35.78,
+  "price": 36.13,
   "valuationScore": -3.5,
-  "marketCap": "50.3B",
+  "marketCap": "50.8B",
   "sector": "Healthcare",
   "domain": "resmed.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 38.51
-    },
     {
       "date": "2025-12-14",
       "price": 37.62
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 35.78
+    },
+    {
+      "date": "2026-12-13",
+      "price": 36.13
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 22.5,
-      "threshold": 26.75,
-      "label": "22.5x vs 26.8x sector"
+      "value": 22.72,
+      "threshold": 26.86,
+      "label": "22.7x vs 26.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.38,
+      "value": 2.4,
       "threshold": 1.5,
-      "label": "2.38x vs 1.5x"
+      "label": "2.40x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 2.58,
+      "value": 2.56,
       "threshold": 5.0,
       "label": "2.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 18.94,
-      "threshold": 22.5,
-      "label": "Fwd 18.9x vs Trail 22.5x"
+      "value": 19.12,
+      "threshold": 22.72,
+      "label": "Fwd 19.1x vs Trail 22.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 1.49,
+      "value": 1.5,
       "threshold": 0.5,
-      "label": "P/S 8.8x ÷ Growth 5.9% = 1.49"
+      "label": "P/S 8.9x ÷ Growth 5.9% = 1.50"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 22.5,
-    "sectorPe": 31.48,
-    "pb": 2.38,
-    "ps": 8.78,
+    "pe": 22.72,
+    "sectorPe": 31.6,
+    "pb": 2.4,
+    "ps": 8.86,
     "evEbitda": 9.27,
-    "fcfYield": 2.58,
-    "forwardPe": 18.94,
+    "fcfYield": 2.56,
+    "forwardPe": 19.12,
     "dividendYield": 1.11,
     "revenueGrowth": 5.9,
     "profitMargin": 27.79,

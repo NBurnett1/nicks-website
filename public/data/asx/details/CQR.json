@@ -1,16 +1,12 @@
 {
   "ticker": "CQR",
   "name": "CHRETAILRT ORD UNITS [CQR]",
-  "price": 4.11,
-  "valuationScore": -13.8,
+  "price": 4.12,
+  "valuationScore": -13.4,
   "marketCap": "2.4B",
   "sector": "Real Estate",
   "domain": "charterhall.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 3.74
-    },
     {
       "date": "2025-12-14",
       "price": 3.76
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 4.11
+    },
+    {
+      "date": "2026-12-13",
+      "price": 4.11
     }
   ],
   "testsPassed": 6,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 6.13,
-      "threshold": 9.41,
-      "label": "6.1x vs 9.4x sector"
+      "value": 6.14,
+      "threshold": 9.07,
+      "label": "6.1x vs 9.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 22.37,
+      "value": 22.34,
       "threshold": 5.0,
-      "label": "22.4% vs 5%"
+      "label": "22.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 14.76,
-      "threshold": 6.13,
+      "value": 14.77,
+      "threshold": 6.14,
       "label": "Fwd 14.8x vs Trail 6.1x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 6.13,
-    "sectorPe": 11.07,
+    "pe": 6.14,
+    "sectorPe": 10.67,
     "pb": 0.82,
     "ps": 5.72,
     "evEbitda": null,
-    "fcfYield": 22.37,
-    "forwardPe": 14.76,
+    "fcfYield": 22.34,
+    "forwardPe": 14.77,
     "dividendYield": 6.42,
     "revenueGrowth": 15.7,
     "profitMargin": 93.18,

@@ -1,16 +1,12 @@
 {
   "ticker": "BRG",
   "name": "BREVILLE FPO [BRG]",
-  "price": 29.49,
-  "valuationScore": 9.8,
+  "price": 29.36,
+  "valuationScore": 10.0,
   "marketCap": "4.3B",
   "sector": "Consumer Discretionary",
   "domain": "brevillegroup.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 29.05
-    },
     {
       "date": "2025-12-14",
       "price": 28.58
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 29.49
+    },
+    {
+      "date": "2026-12-13",
+      "price": 29.35
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 32.05,
-      "threshold": 13.84,
-      "label": "32.1x vs 13.8x sector"
+      "value": 31.91,
+      "threshold": 13.68,
+      "label": "31.9x vs 13.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.04,
+      "value": 4.02,
       "threshold": 1.5,
-      "label": "4.04x vs 1.5x"
+      "label": "4.02x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 2.85,
+      "value": 2.86,
       "threshold": 5.0,
       "label": "2.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 24.79,
-      "threshold": 32.05,
-      "label": "Fwd 24.8x vs Trail 32.1x"
+      "value": 24.67,
+      "threshold": 31.91,
+      "label": "Fwd 24.7x vs Trail 31.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 1.25,
+      "value": 1.24,
       "threshold": 0.5,
-      "label": "P/S 2.4x ÷ Growth 1.9% = 1.25"
+      "label": "P/S 2.4x ÷ Growth 1.9% = 1.24"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 32.05,
-    "sectorPe": 16.28,
-    "pb": 4.04,
-    "ps": 2.38,
+    "pe": 31.91,
+    "sectorPe": 16.09,
+    "pb": 4.02,
+    "ps": 2.36,
     "evEbitda": 18.38,
-    "fcfYield": 2.85,
-    "forwardPe": 24.79,
+    "fcfYield": 2.86,
+    "forwardPe": 24.67,
     "dividendYield": 1.29,
     "revenueGrowth": 1.9,
     "profitMargin": 7.63,

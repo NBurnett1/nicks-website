@@ -1,16 +1,12 @@
 {
   "ticker": "BPT",
   "name": "BEACH FPO [BPT]",
-  "price": 0.93,
-  "valuationScore": 16.9,
+  "price": 0.94,
+  "valuationScore": 16.7,
   "marketCap": "2.1B",
   "sector": "Energy",
   "domain": "beachenergy.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 1.13
-    },
     {
       "date": "2025-12-14",
       "price": 1.11
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 0.93
+    },
+    {
+      "date": "2026-12-13",
+      "price": 0.94
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 7.75,
-      "threshold": 18.27,
-      "label": "7.8x vs 18.3x sector"
+      "value": 7.85,
+      "threshold": 18.23,
+      "label": "7.8x vs 18.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.65,
+      "value": 0.66,
       "threshold": 1.5,
-      "label": "0.65x vs 1.5x"
+      "label": "0.66x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -7.26,
+      "value": -7.17,
       "threshold": 5.0,
-      "label": "-7.3% vs 5%"
+      "label": "-7.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 5.82,
-      "threshold": 7.75,
-      "label": "Fwd 5.8x vs Trail 7.8x"
+      "value": 5.89,
+      "threshold": 7.85,
+      "label": "Fwd 5.9x vs Trail 7.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 7.75,
-    "sectorPe": 21.49,
-    "pb": 0.65,
-    "ps": 1.1,
+    "pe": 7.85,
+    "sectorPe": 21.45,
+    "pb": 0.66,
+    "ps": 1.12,
     "evEbitda": 2.93,
-    "fcfYield": -7.26,
-    "forwardPe": 5.82,
+    "fcfYield": -7.17,
+    "forwardPe": 5.89,
     "dividendYield": 4.3,
     "revenueGrowth": -17.1,
     "profitMargin": 14.65,

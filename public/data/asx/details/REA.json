@@ -1,16 +1,12 @@
 {
   "ticker": "REA",
   "name": "REA GROUP FPO [REA]",
-  "price": 160.95,
-  "valuationScore": 2.7,
-  "marketCap": "21.1B",
+  "price": 162.4,
+  "valuationScore": 2.8,
+  "marketCap": "21.3B",
   "sector": "Technology",
   "domain": "rea-group.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 186.98
-    },
     {
       "date": "2025-12-14",
       "price": 184.86
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 160.95
+    },
+    {
+      "date": "2026-12-13",
+      "price": 162.4
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 31.5,
-      "threshold": 46.44,
-      "label": "31.5x vs 46.4x sector"
+      "value": 31.78,
+      "threshold": 46.55,
+      "label": "31.8x vs 46.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 11.09,
+      "value": 11.19,
       "threshold": 1.5,
-      "label": "11.09x vs 1.5x"
+      "label": "11.19x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 2.45,
+      "value": 2.43,
       "threshold": 5.0,
-      "label": "2.5% vs 5%"
+      "label": "2.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 24.96,
-      "threshold": 31.5,
-      "label": "Fwd 25.0x vs Trail 31.5x"
+      "value": 25.19,
+      "threshold": 31.78,
+      "label": "Fwd 25.2x vs Trail 31.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 31.5,
-    "sectorPe": 54.63,
-    "pb": 11.09,
-    "ps": 10.65,
+    "pe": 31.78,
+    "sectorPe": 54.76,
+    "pb": 11.19,
+    "ps": 10.75,
     "evEbitda": 20.91,
-    "fcfYield": 2.45,
-    "forwardPe": 24.96,
+    "fcfYield": 2.43,
+    "forwardPe": 25.19,
     "dividendYield": 2.15,
     "revenueGrowth": null,
     "profitMargin": 27.9,

@@ -2,15 +2,11 @@
   "ticker": "MGR",
   "name": "MIRVAC GRP STAPLED [MGR]",
   "price": 1.94,
-  "valuationScore": -5.6,
+  "valuationScore": -5.3,
   "marketCap": "7.5B",
   "sector": "Real Estate",
   "domain": "mirvac.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 1.93
-    },
     {
       "date": "2025-12-14",
       "price": 1.95
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 1.94
+    },
+    {
+      "date": "2026-12-13",
+      "price": 1.94
     }
   ],
   "testsPassed": 3,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 11.41,
-      "threshold": 9.41,
-      "label": "11.4x vs 9.4x sector"
+      "value": 11.42,
+      "threshold": 9.07,
+      "label": "11.4x vs 9.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 10.7,
+      "value": 10.69,
       "threshold": 5.0,
       "label": "10.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 13.49,
-      "threshold": 11.41,
+      "value": 13.51,
+      "threshold": 11.42,
       "label": "Fwd 13.5x vs Trail 11.4x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 11.41,
-    "sectorPe": 11.07,
+    "pe": 11.42,
+    "sectorPe": 10.67,
     "pb": 0.82,
     "ps": 2.52,
     "evEbitda": 12.87,
-    "fcfYield": 10.7,
-    "forwardPe": 13.49,
+    "fcfYield": 10.69,
+    "forwardPe": 13.51,
     "dividendYield": 4.95,
     "revenueGrowth": 2.7,
     "profitMargin": 22.79,

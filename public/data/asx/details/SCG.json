@@ -1,16 +1,12 @@
 {
   "ticker": "SCG",
   "name": "SCENTRE STAPLED [SCG]",
-  "price": 3.7,
-  "valuationScore": 0.5,
-  "marketCap": "19.3B",
+  "price": 3.71,
+  "valuationScore": 0.8,
+  "marketCap": "19.4B",
   "sector": "Real Estate",
   "domain": "scentregroup.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 3.9
-    },
     {
       "date": "2025-12-14",
       "price": 4.01
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 3.7
+    },
+    {
+      "date": "2026-12-13",
+      "price": 3.71
     }
   ],
   "testsPassed": 2,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 9.74,
-      "threshold": 9.41,
-      "label": "9.7x vs 9.4x sector"
+      "value": 9.76,
+      "threshold": 9.07,
+      "label": "9.8x vs 9.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.16,
+      "value": 3.15,
       "threshold": 5.0,
-      "label": "3.2% vs 5%"
+      "label": "3.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 14.93,
-      "threshold": 9.74,
-      "label": "Fwd 14.9x vs Trail 9.7x"
+      "value": 14.97,
+      "threshold": 9.76,
+      "label": "Fwd 15.0x vs Trail 9.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 9.74,
-    "sectorPe": 11.07,
+    "pe": 9.76,
+    "sectorPe": 10.67,
     "pb": 1.0,
-    "ps": 7.51,
+    "ps": 7.53,
     "evEbitda": null,
-    "fcfYield": 3.16,
-    "forwardPe": 14.93,
+    "fcfYield": 3.15,
+    "forwardPe": 14.97,
     "dividendYield": 4.98,
     "revenueGrowth": -8.3,
     "profitMargin": 76.53,

@@ -1,16 +1,12 @@
 {
   "ticker": "RIO",
   "name": "RIO TINTO FPO [RIO]",
-  "price": 148.67,
+  "price": 149.78,
   "valuationScore": 2.5,
-  "marketCap": "241.8B",
+  "marketCap": "243.6B",
   "sector": "Materials",
   "domain": "riotinto.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 133.11
-    },
     {
       "date": "2025-12-14",
       "price": 137.85
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 148.67
+    },
+    {
+      "date": "2026-12-13",
+      "price": 149.78
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.64,
-      "threshold": 15.53,
-      "label": "13.6x vs 15.5x sector"
+      "value": 13.74,
+      "threshold": 15.56,
+      "label": "13.7x vs 15.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.6,
+      "value": 2.61,
       "threshold": 1.5,
-      "label": "2.60x vs 1.5x"
+      "label": "2.61x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 1.49,
+      "value": 1.48,
       "threshold": 5.0,
       "label": "1.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.56,
-      "threshold": 13.64,
-      "label": "Fwd 13.6x vs Trail 13.6x"
+      "value": 13.66,
+      "threshold": 13.74,
+      "label": "Fwd 13.7x vs Trail 13.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 13.64,
-    "sectorPe": 18.28,
-    "pb": 2.6,
-    "ps": 3.91,
+    "pe": 13.74,
+    "sectorPe": 18.3,
+    "pb": 2.61,
+    "ps": 3.94,
     "evEbitda": 11.4,
-    "fcfYield": 1.49,
-    "forwardPe": 13.56,
+    "fcfYield": 1.48,
+    "forwardPe": 13.66,
     "dividendYield": 4.46,
     "revenueGrowth": 15.5,
     "profitMargin": 19.58,

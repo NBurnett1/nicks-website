@@ -1,16 +1,12 @@
 {
   "ticker": "BWP",
   "name": "BWPPROPGP STAPLED [BWP]",
-  "price": 3.84,
-  "valuationScore": -1.5,
+  "price": 3.83,
+  "valuationScore": -1.3,
   "marketCap": "3.0B",
   "sector": "Real Estate",
   "domain": "bwptrust.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 3.67
-    },
     {
       "date": "2025-12-14",
       "price": 3.77
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 3.84
+    },
+    {
+      "date": "2026-12-13",
+      "price": 3.84
     }
   ],
   "testsPassed": 4,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 6.86,
-      "threshold": 9.41,
-      "label": "6.9x vs 9.4x sector"
+      "value": 6.85,
+      "threshold": 9.07,
+      "label": "6.8x vs 9.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 19.0,
-      "threshold": 6.86,
-      "label": "Fwd 19.0x vs Trail 6.9x"
+      "value": 18.98,
+      "threshold": 6.85,
+      "label": "Fwd 19.0x vs Trail 6.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 6.86,
-    "sectorPe": 11.07,
+    "pe": 6.85,
+    "sectorPe": 10.67,
     "pb": 0.9,
-    "ps": 14.41,
+    "ps": 14.39,
     "evEbitda": null,
     "fcfYield": 3.97,
-    "forwardPe": 19.0,
+    "forwardPe": 18.98,
     "dividendYield": 5.05,
     "revenueGrowth": 3.0,
     "profitMargin": 195.1,

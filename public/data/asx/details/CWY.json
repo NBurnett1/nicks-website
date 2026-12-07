@@ -2,15 +2,11 @@
   "ticker": "CWY",
   "name": "CLEANAWAY FPO [CWY]",
   "price": 3.04,
-  "valuationScore": 10.8,
+  "valuationScore": 10.7,
   "marketCap": "6.8B",
   "sector": "Industrials",
   "domain": "cleanaway.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 2.58
-    },
     {
       "date": "2025-12-14",
       "price": 2.56
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 3.04
+    },
+    {
+      "date": "2026-12-13",
+      "price": 3.04
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 76.0,
-      "threshold": 18.81,
-      "label": "76.0x vs 18.8x sector"
+      "value": 75.88,
+      "threshold": 18.85,
+      "label": "75.9x vs 18.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.26,
+      "value": 2.25,
       "threshold": 1.5,
-      "label": "2.26x vs 1.5x"
+      "label": "2.25x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 24.42,
-      "threshold": 76.0,
-      "label": "Fwd 24.4x vs Trail 76.0x"
+      "value": 24.38,
+      "threshold": 75.88,
+      "label": "Fwd 24.4x vs Trail 75.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 76.0,
-    "sectorPe": 22.13,
-    "pb": 2.26,
+    "pe": 75.88,
+    "sectorPe": 22.18,
+    "pb": 2.25,
     "ps": 1.55,
     "evEbitda": 14.02,
     "fcfYield": 3.86,
-    "forwardPe": 24.42,
+    "forwardPe": 24.38,
     "dividendYield": 2.3,
     "revenueGrowth": 14.9,
     "profitMargin": 2.24,

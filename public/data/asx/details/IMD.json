@@ -1,16 +1,12 @@
 {
   "ticker": "IMD",
   "name": "IMDEX FPO [IMD]",
-  "price": 3.47,
-  "valuationScore": 1.0,
+  "price": 3.52,
+  "valuationScore": 1.1,
   "marketCap": "1.8B",
   "sector": "Industrials",
   "domain": "imdex.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 3.26
-    },
     {
       "date": "2025-12-14",
       "price": 3.25
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 3.47
+    },
+    {
+      "date": "2026-12-13",
+      "price": 3.52
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 23.13,
-      "threshold": 18.81,
-      "label": "23.1x vs 18.8x sector"
+      "value": 23.47,
+      "threshold": 18.85,
+      "label": "23.5x vs 18.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.6,
+      "value": 2.63,
       "threshold": 1.5,
-      "label": "2.60x vs 1.5x"
+      "label": "2.63x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.84,
+      "value": 3.79,
       "threshold": 5.0,
       "label": "3.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 21.0,
-      "threshold": 23.13,
-      "label": "Fwd 21.0x vs Trail 23.1x"
+      "value": 21.31,
+      "threshold": 23.47,
+      "label": "Fwd 21.3x vs Trail 23.5x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 23.13,
-    "sectorPe": 22.13,
-    "pb": 2.6,
-    "ps": 3.47,
+    "pe": 23.47,
+    "sectorPe": 22.18,
+    "pb": 2.63,
+    "ps": 3.52,
     "evEbitda": 15.64,
-    "fcfYield": 3.84,
-    "forwardPe": 21.0,
+    "fcfYield": 3.79,
+    "forwardPe": 21.31,
     "dividendYield": 1.01,
     "revenueGrowth": 24.7,
     "profitMargin": 15.28,

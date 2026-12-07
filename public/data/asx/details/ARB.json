@@ -1,16 +1,12 @@
 {
   "ticker": "ARB",
   "name": "ARB CORP FPO [ARB]",
-  "price": 17.72,
-  "valuationScore": -0.6,
+  "price": 17.71,
+  "valuationScore": -0.5,
   "marketCap": "1.5B",
   "sector": "Consumer Discretionary",
   "domain": "arb.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 31.0
-    },
     {
       "date": "2025-12-14",
       "price": 30.5
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 17.72
+    },
+    {
+      "date": "2026-12-13",
+      "price": 17.71
     }
   ],
   "testsPassed": 2,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 15.96,
-      "threshold": 13.84,
-      "label": "16.0x vs 13.8x sector"
+      "value": 15.95,
+      "threshold": 13.68,
+      "label": "16.0x vs 13.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.32,
+      "value": 4.33,
       "threshold": 5.0,
       "label": "4.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.71,
-      "threshold": 15.96,
+      "value": 14.7,
+      "threshold": 15.95,
       "label": "Fwd 14.7x vs Trail 16.0x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 15.96,
-    "sectorPe": 16.28,
+    "pe": 15.95,
+    "sectorPe": 16.09,
     "pb": 2.0,
     "ps": 2.1,
     "evEbitda": 10.62,
-    "fcfYield": 4.32,
-    "forwardPe": 14.71,
+    "fcfYield": 4.33,
+    "forwardPe": 14.7,
     "dividendYield": 3.95,
     "revenueGrowth": -6.3,
     "profitMargin": 13.08,

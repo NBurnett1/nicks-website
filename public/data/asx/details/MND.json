@@ -1,16 +1,12 @@
 {
   "ticker": "MND",
   "name": "MONADEL FPO [MND]",
-  "price": 35.31,
-  "valuationScore": 5.4,
+  "price": 35.3,
+  "valuationScore": 5.3,
   "marketCap": "3.6B",
   "sector": "Industrials",
   "domain": "monadelphous.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 25.02
-    },
     {
       "date": "2025-12-14",
       "price": 25.28
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 35.31
+    },
+    {
+      "date": "2026-12-13",
+      "price": 35.3
     }
   ],
   "testsPassed": 4,
@@ -227,8 +227,8 @@
       "name": "P/E Discount",
       "passed": false,
       "value": 28.02,
-      "threshold": 18.81,
-      "label": "28.0x vs 18.8x sector"
+      "threshold": 18.85,
+      "label": "28.0x vs 18.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -254,7 +254,7 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 24.67,
+      "value": 24.66,
       "threshold": 28.02,
       "label": "Fwd 24.7x vs Trail 28.0x"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": 28.02,
-    "sectorPe": 22.13,
+    "sectorPe": 22.18,
     "pb": 6.21,
     "ps": 1.27,
     "evEbitda": 17.66,
     "fcfYield": 5.74,
-    "forwardPe": 24.67,
+    "forwardPe": 24.66,
     "dividendYield": 3.34,
     "revenueGrowth": 19.2,
     "profitMargin": 4.55,

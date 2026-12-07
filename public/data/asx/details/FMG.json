@@ -1,16 +1,12 @@
 {
   "ticker": "FMG",
   "name": "FORTESCUE FPO [FMG]",
-  "price": 14.51,
-  "valuationScore": -7.7,
-  "marketCap": "44.7B",
+  "price": 14.59,
+  "valuationScore": -7.8,
+  "marketCap": "44.9B",
   "sector": "Materials",
   "domain": "fortescue.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 20.9
-    },
     {
       "date": "2025-12-14",
       "price": 21.73
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 14.51
+    },
+    {
+      "date": "2026-12-13",
+      "price": 14.59
     }
   ],
   "testsPassed": 6,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 10.59,
-      "threshold": 15.53,
-      "label": "10.6x vs 15.5x sector"
+      "value": 10.65,
+      "threshold": 15.56,
+      "label": "10.6x vs 15.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.09,
+      "value": 7.06,
       "threshold": 5.0,
       "label": "7.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 15.89,
-      "threshold": 10.59,
-      "label": "Fwd 15.9x vs Trail 10.6x"
+      "value": 15.97,
+      "threshold": 10.65,
+      "label": "Fwd 16.0x vs Trail 10.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.33,
+      "value": 0.34,
       "threshold": 0.5,
-      "label": "P/S 2.6x ÷ Growth 7.9% = 0.33"
+      "label": "P/S 2.6x ÷ Growth 7.9% = 0.34"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 10.59,
-    "sectorPe": 18.28,
+    "pe": 10.65,
+    "sectorPe": 18.3,
     "pb": 1.55,
-    "ps": 2.63,
+    "ps": 2.65,
     "evEbitda": 5.57,
-    "fcfYield": 7.09,
-    "forwardPe": 15.89,
+    "fcfYield": 7.06,
+    "forwardPe": 15.97,
     "dividendYield": 7.44,
     "revenueGrowth": 7.9,
     "profitMargin": 16.92,

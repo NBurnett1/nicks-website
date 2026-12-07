@@ -1,16 +1,12 @@
 {
   "ticker": "DMP",
   "name": "DOMINOS FPO [DMP]",
-  "price": 25.31,
-  "valuationScore": 10.2,
+  "price": 25.73,
+  "valuationScore": 10.4,
   "marketCap": "2.4B",
   "sector": "Consumer Cyclical",
   "domain": "dominos.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 21.0
-    },
     {
       "date": "2025-12-14",
       "price": 22.25
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 25.31
+    },
+    {
+      "date": "2026-12-13",
+      "price": 25.73
     }
   ],
   "testsPassed": 1,
@@ -233,9 +233,9 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 5.24,
+      "value": 5.33,
       "threshold": 1.5,
-      "label": "5.24x vs 1.5x"
+      "label": "5.33x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,14 +247,14 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 9.31,
+      "value": 9.16,
       "threshold": 5.0,
-      "label": "9.3% vs 5%"
+      "label": "9.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 17.62,
+      "value": 17.92,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 22.73,
-    "pb": 5.24,
-    "ps": 1.17,
+    "sectorPe": 23.06,
+    "pb": 5.33,
+    "ps": 1.19,
     "evEbitda": 15.74,
-    "fcfYield": 9.31,
-    "forwardPe": 17.62,
+    "fcfYield": 9.16,
+    "forwardPe": 17.92,
     "dividendYield": 2.27,
     "revenueGrowth": -17.1,
     "profitMargin": -6.56,

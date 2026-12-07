@@ -2,15 +2,11 @@
   "ticker": "GMG",
   "name": "GOOD GROUP STAPLED [GMG]",
   "price": 28.58,
-  "valuationScore": 9.7,
+  "valuationScore": 10.2,
   "marketCap": "58.7B",
   "sector": "Real Estate",
   "domain": "goodman.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 29.23
-    },
     {
       "date": "2025-12-14",
       "price": 29.16
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 28.58
+    },
+    {
+      "date": "2026-12-13",
+      "price": 28.58
     }
   ],
   "testsPassed": 5,
@@ -227,8 +227,8 @@
       "name": "P/E Discount",
       "passed": false,
       "value": 21.49,
-      "threshold": 9.41,
-      "label": "21.5x vs 9.4x sector"
+      "threshold": 9.07,
+      "label": "21.5x vs 9.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -282,7 +282,7 @@
   },
   "metrics": {
     "pe": 21.49,
-    "sectorPe": 11.07,
+    "sectorPe": 10.67,
     "pb": 2.34,
     "ps": 14.46,
     "evEbitda": 25.19,

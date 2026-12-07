@@ -1,16 +1,12 @@
 {
   "ticker": "BHP",
   "name": "BHP GROUP FPO [BHP]",
-  "price": 57.09,
-  "valuationScore": 4.2,
-  "marketCap": "290.2B",
+  "price": 57.85,
+  "valuationScore": 4.4,
+  "marketCap": "294.0B",
   "sector": "Materials",
   "domain": "bhp.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 43.06
-    },
     {
       "date": "2025-12-14",
       "price": 43.78
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 57.09
+    },
+    {
+      "date": "2026-12-13",
+      "price": 57.85
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 20.03,
-      "threshold": 15.53,
-      "label": "20.0x vs 15.5x sector"
+      "value": 20.3,
+      "threshold": 15.56,
+      "label": "20.3x vs 15.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.0,
+      "value": 4.06,
       "threshold": 1.5,
-      "label": "4.00x vs 1.5x"
+      "label": "4.06x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.31,
+      "value": 3.26,
       "threshold": 5.0,
       "label": "3.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.61,
-      "threshold": 20.03,
-      "label": "Fwd 15.6x vs Trail 20.0x"
+      "value": 15.82,
+      "threshold": 20.3,
+      "label": "Fwd 15.8x vs Trail 20.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.27,
       "threshold": 0.5,
-      "label": "P/S 4.9x ÷ Growth 18.3% = 0.27"
+      "label": "P/S 5.0x ÷ Growth 18.3% = 0.27"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 20.03,
-    "sectorPe": 18.28,
-    "pb": 4.0,
-    "ps": 4.94,
+    "pe": 20.3,
+    "sectorPe": 18.3,
+    "pb": 4.06,
+    "ps": 5.0,
     "evEbitda": 10.21,
-    "fcfYield": 3.31,
-    "forwardPe": 15.61,
+    "fcfYield": 3.26,
+    "forwardPe": 15.82,
     "dividendYield": 4.24,
     "revenueGrowth": 18.3,
     "profitMargin": 16.73,

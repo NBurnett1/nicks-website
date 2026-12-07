@@ -1,16 +1,12 @@
 {
   "ticker": "JHX",
   "name": "J HARDIE CDI 1:1 [JHX]",
-  "price": 42.88,
-  "valuationScore": 16.7,
-  "marketCap": "24.9B",
+  "price": 43.05,
+  "valuationScore": 16.5,
+  "marketCap": "25.0B",
   "sector": "Basic Materials",
   "domain": "jameshardie.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 29.72
-    },
     {
       "date": "2025-12-14",
       "price": 30.43
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 42.88
+    },
+    {
+      "date": "2026-12-13",
+      "price": 43.05
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 51.05,
-      "threshold": 15.1,
-      "label": "51.0x vs 15.1x sector"
+      "value": 51.25,
+      "threshold": 15.14,
+      "label": "51.2x vs 15.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.61,
+      "value": 2.62,
       "threshold": 1.5,
-      "label": "2.61x vs 1.5x"
+      "label": "2.62x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.81,
-      "threshold": 51.05,
-      "label": "Fwd 19.8x vs Trail 51.0x"
+      "value": 19.89,
+      "threshold": 51.25,
+      "label": "Fwd 19.9x vs Trail 51.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 51.05,
-    "sectorPe": 17.76,
-    "pb": 2.61,
-    "ps": 4.4,
+    "pe": 51.25,
+    "sectorPe": 17.81,
+    "pb": 2.62,
+    "ps": 4.42,
     "evEbitda": 18.3,
     "fcfYield": 0.55,
-    "forwardPe": 19.81,
+    "forwardPe": 19.89,
     "dividendYield": 0.0,
     "revenueGrowth": 23.7,
     "profitMargin": 6.22,

@@ -1,16 +1,12 @@
 {
   "ticker": "A2M",
   "name": "A2 MILK FPO NZ [A2M]",
-  "price": 5.84,
-  "valuationScore": -2.5,
-  "marketCap": "4.3B",
+  "price": 5.76,
+  "valuationScore": -2.7,
+  "marketCap": "4.2B",
   "sector": "Consumer Staples",
   "domain": "thea2milkcompany.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 8.7
-    },
     {
       "date": "2025-12-14",
       "price": 8.31
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 5.84
+    },
+    {
+      "date": "2026-12-13",
+      "price": 5.76
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 23.36,
-      "threshold": 23.37,
-      "label": "23.4x vs 23.4x sector"
+      "value": 23.06,
+      "threshold": 23.29,
+      "label": "23.1x vs 23.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.87,
+      "value": 4.8,
       "threshold": 1.5,
-      "label": "4.87x vs 1.5x"
+      "label": "4.80x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.99,
+      "value": 8.1,
       "threshold": 5.0,
-      "label": "8.0% vs 5%"
+      "label": "8.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.29,
-      "threshold": 23.36,
-      "label": "Fwd 19.3x vs Trail 23.4x"
+      "value": 19.04,
+      "threshold": 23.06,
+      "label": "Fwd 19.0x vs Trail 23.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.33,
       "threshold": 0.5,
-      "label": "P/S 2.2x ÷ Growth 6.5% = 0.33"
+      "label": "P/S 2.1x ÷ Growth 6.5% = 0.33"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 23.36,
-    "sectorPe": 27.49,
-    "pb": 4.87,
-    "ps": 2.16,
+    "pe": 23.06,
+    "sectorPe": 27.4,
+    "pb": 4.8,
+    "ps": 2.13,
     "evEbitda": 11.48,
-    "fcfYield": 7.99,
-    "forwardPe": 19.29,
+    "fcfYield": 8.1,
+    "forwardPe": 19.04,
     "dividendYield": 2.22,
     "revenueGrowth": 6.5,
     "profitMargin": 5.76,

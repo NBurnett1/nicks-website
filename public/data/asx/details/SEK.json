@@ -1,16 +1,12 @@
 {
   "ticker": "SEK",
   "name": "SEEK FPO [SEK]",
-  "price": 13.11,
+  "price": 13.2,
   "valuationScore": -7.9,
   "marketCap": "4.7B",
   "sector": "Technology",
   "domain": "au.seek.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 23.03
-    },
     {
       "date": "2025-12-14",
       "price": 22.07
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 13.11
+    },
+    {
+      "date": "2026-12-13",
+      "price": 13.2
     }
   ],
   "testsPassed": 0,
@@ -233,9 +233,9 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.21,
+      "value": 2.22,
       "threshold": 1.5,
-      "label": "2.21x vs 1.5x"
+      "label": "2.22x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,14 +247,14 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.29,
+      "value": 4.26,
       "threshold": 5.0,
       "label": "4.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 18.96,
+      "value": 19.09,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 54.63,
-    "pb": 2.21,
-    "ps": 3.65,
+    "sectorPe": 54.76,
+    "pb": 2.22,
+    "ps": 3.68,
     "evEbitda": 17.92,
-    "fcfYield": 4.29,
-    "forwardPe": 18.96,
+    "fcfYield": 4.26,
+    "forwardPe": 19.09,
     "dividendYield": 3.97,
     "revenueGrowth": null,
     "profitMargin": -28.91,

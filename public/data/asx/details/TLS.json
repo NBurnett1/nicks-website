@@ -1,16 +1,12 @@
 {
   "ticker": "TLS",
   "name": "TELSTRA FPO [TLS]",
-  "price": 5.26,
-  "valuationScore": 2.3,
-  "marketCap": "58.0B",
+  "price": 5.21,
+  "valuationScore": 2.1,
+  "marketCap": "57.5B",
   "sector": "Telecom",
   "domain": "telstra.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 4.69
-    },
     {
       "date": "2025-12-14",
       "price": 4.67
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 5.26
+    },
+    {
+      "date": "2026-12-13",
+      "price": 5.22
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 26.3,
-      "threshold": 18.35,
-      "label": "26.3x vs 18.4x sector"
+      "value": 26.07,
+      "threshold": 18.5,
+      "label": "26.1x vs 18.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.65,
+      "value": 4.62,
       "threshold": 1.5,
-      "label": "4.65x vs 1.5x"
+      "label": "4.62x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.93,
+      "value": 5.98,
       "threshold": 5.0,
-      "label": "5.9% vs 5%"
+      "label": "6.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 22.97,
-      "threshold": 26.3,
-      "label": "Fwd 23.0x vs Trail 26.3x"
+      "value": 22.77,
+      "threshold": 26.07,
+      "label": "Fwd 22.8x vs Trail 26.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 26.3,
-    "sectorPe": 21.59,
-    "pb": 4.65,
-    "ps": 2.53,
+    "pe": 26.07,
+    "sectorPe": 21.76,
+    "pb": 4.62,
+    "ps": 2.51,
     "evEbitda": 11.05,
-    "fcfYield": 5.93,
-    "forwardPe": 22.97,
+    "fcfYield": 5.98,
+    "forwardPe": 22.77,
     "dividendYield": 3.99,
     "revenueGrowth": -2.0,
     "profitMargin": 9.77,

@@ -1,16 +1,12 @@
 {
   "ticker": "ASG",
   "name": "AUTOSPORTS FPO [ASG]",
-  "price": 0.82,
-  "valuationScore": 40.9,
-  "marketCap": "176M",
+  "price": 0.84,
+  "valuationScore": 40.8,
+  "marketCap": "180M",
   "sector": "Consumer Cyclical",
   "domain": "autosportsgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 4.08
-    },
     {
       "date": "2025-12-14",
       "price": 3.71
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 0.82
+    },
+    {
+      "date": "2026-12-13",
+      "price": 0.85
     }
   ],
   "testsPassed": 4,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 5.89,
-      "threshold": 19.32,
-      "label": "5.9x vs 19.3x sector"
+      "value": 6.04,
+      "threshold": 19.6,
+      "label": "6.0x vs 19.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -107.02,
+      "value": -104.49,
       "threshold": 5.0,
-      "label": "-107.0% vs 5%"
+      "label": "-104.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 4.44,
-      "threshold": 5.89,
-      "label": "Fwd 4.4x vs Trail 5.9x"
+      "value": 4.54,
+      "threshold": 6.04,
+      "label": "Fwd 4.5x vs Trail 6.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 5.89,
-    "sectorPe": 22.73,
+    "pe": 6.04,
+    "sectorPe": 23.06,
     "pb": 0.33,
     "ps": 0.06,
     "evEbitda": 8.55,
-    "fcfYield": -107.02,
-    "forwardPe": 4.44,
+    "fcfYield": -104.49,
+    "forwardPe": 4.54,
     "dividendYield": 9.7,
     "revenueGrowth": null,
     "profitMargin": 0.81,

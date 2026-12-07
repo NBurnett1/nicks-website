@@ -1,16 +1,12 @@
 {
   "ticker": "PNI",
   "name": "PINNACLE FPO [PNI]",
-  "price": 14.67,
+  "price": 14.66,
   "valuationScore": 37.8,
   "marketCap": "3.6B",
   "sector": "Financial Services",
   "domain": "pinnacleinvestment.com",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 16.24
-    },
     {
       "date": "2025-12-14",
       "price": 16.28
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 14.67
+    },
+    {
+      "date": "2026-12-13",
+      "price": 14.66
     }
   ],
   "testsPassed": 5,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 18.81,
-      "threshold": 22.04,
-      "label": "18.8x vs 22.0x sector"
+      "value": 18.79,
+      "threshold": 22.15,
+      "label": "18.8x vs 22.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -254,8 +254,8 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.87,
-      "threshold": 18.81,
+      "value": 14.86,
+      "threshold": 18.79,
       "label": "Fwd 14.9x vs Trail 18.8x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 18.81,
-    "sectorPe": 25.93,
+    "pe": 18.79,
+    "sectorPe": 26.06,
     "pb": 2.96,
-    "ps": 32.59,
+    "ps": 32.57,
     "evEbitda": 116.37,
     "fcfYield": 0.74,
-    "forwardPe": 14.87,
+    "forwardPe": 14.86,
     "dividendYield": 4.09,
     "revenueGrowth": 68.2,
     "profitMargin": 161.1,

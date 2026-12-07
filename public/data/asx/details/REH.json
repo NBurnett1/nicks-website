@@ -1,16 +1,12 @@
 {
   "ticker": "REH",
   "name": "REECE FPO [REH]",
-  "price": 19.73,
+  "price": 19.83,
   "valuationScore": 6.3,
-  "marketCap": "12.1B",
+  "marketCap": "12.2B",
   "sector": "Industrials",
   "domain": "reece.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 12.27
-    },
     {
       "date": "2025-12-14",
       "price": 12.41
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 19.73
+    },
+    {
+      "date": "2026-12-13",
+      "price": 19.83
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 39.46,
-      "threshold": 18.81,
-      "label": "39.5x vs 18.8x sector"
+      "value": 39.66,
+      "threshold": 18.85,
+      "label": "39.7x vs 18.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.24,
+      "value": 3.25,
       "threshold": 1.5,
-      "label": "3.24x vs 1.5x"
+      "label": "3.25x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.15,
+      "value": 4.13,
       "threshold": 5.0,
-      "label": "4.2% vs 5%"
+      "label": "4.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 32.14,
-      "threshold": 39.46,
-      "label": "Fwd 32.1x vs Trail 39.5x"
+      "value": 32.3,
+      "threshold": 39.66,
+      "label": "Fwd 32.3x vs Trail 39.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 39.46,
-    "sectorPe": 22.13,
-    "pb": 3.24,
-    "ps": 1.29,
+    "pe": 39.66,
+    "sectorPe": 22.18,
+    "pb": 3.25,
+    "ps": 1.3,
     "evEbitda": 20.12,
-    "fcfYield": 4.15,
-    "forwardPe": 32.14,
+    "fcfYield": 4.13,
+    "forwardPe": 32.3,
     "dividendYield": 0.95,
     "revenueGrowth": 3.4,
     "profitMargin": 3.29,

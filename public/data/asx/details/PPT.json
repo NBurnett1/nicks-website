@@ -1,16 +1,12 @@
 {
   "ticker": "PPT",
   "name": "PERPETUAL FPO [PPT]",
-  "price": 18.6,
-  "valuationScore": -1.5,
-  "marketCap": "2.2B",
+  "price": 18.43,
+  "valuationScore": -1.6,
+  "marketCap": "2.1B",
   "sector": "Financial Services",
   "domain": "perpetual.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 17.51
-    },
     {
       "date": "2025-12-14",
       "price": 17.8
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 18.6
+    },
+    {
+      "date": "2026-12-13",
+      "price": 18.43
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 36.47,
-      "threshold": 22.04,
-      "label": "36.5x vs 22.0x sector"
+      "value": 36.14,
+      "threshold": 22.15,
+      "label": "36.1x vs 22.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.38,
+      "value": 1.36,
       "threshold": 1.5,
-      "label": "1.38x vs 1.5x"
+      "label": "1.36x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.36,
+      "value": 3.39,
       "threshold": 5.0,
       "label": "3.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.19,
-      "threshold": 36.47,
-      "label": "Fwd 13.2x vs Trail 36.5x"
+      "value": 13.07,
+      "threshold": 36.14,
+      "label": "Fwd 13.1x vs Trail 36.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 36.47,
-    "sectorPe": 25.93,
-    "pb": 1.38,
-    "ps": 1.87,
+    "pe": 36.14,
+    "sectorPe": 26.06,
+    "pb": 1.36,
+    "ps": 1.85,
     "evEbitda": 9.12,
-    "fcfYield": 3.36,
-    "forwardPe": 13.19,
+    "fcfYield": 3.39,
+    "forwardPe": 13.07,
     "dividendYield": 6.77,
     "revenueGrowth": null,
     "profitMargin": 7.69,

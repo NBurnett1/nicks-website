@@ -1,16 +1,12 @@
 {
   "ticker": "CLW",
   "name": "CHTR H LWR STAPLED [CLW]",
-  "price": 3.62,
-  "valuationScore": 3.3,
-  "marketCap": "2.6B",
+  "price": 3.67,
+  "valuationScore": 3.6,
+  "marketCap": "2.7B",
   "sector": "Real Estate",
   "domain": "charterhall.com.au",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 3.79
-    },
     {
       "date": "2025-12-14",
       "price": 3.81
@@ -218,24 +214,28 @@
     {
       "date": "2026-12-06",
       "price": 3.62
+    },
+    {
+      "date": "2026-12-13",
+      "price": 3.67
     }
   ],
-  "testsPassed": 4,
+  "testsPassed": 3,
   "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
-      "value": 9.28,
-      "threshold": 9.41,
-      "label": "9.3x vs 9.4x sector"
+      "passed": false,
+      "value": 9.42,
+      "threshold": 9.07,
+      "label": "9.4x vs 9.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.77,
+      "value": 0.78,
       "threshold": 1.5,
-      "label": "0.77x vs 1.5x"
+      "label": "0.78x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -2.68,
+      "value": -2.64,
       "threshold": 5.0,
-      "label": "-2.7% vs 5%"
+      "label": "-2.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 14.46,
-      "threshold": 9.28,
-      "label": "Fwd 14.5x vs Trail 9.3x"
+      "value": 14.68,
+      "threshold": 9.42,
+      "label": "Fwd 14.7x vs Trail 9.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.83,
+      "value": 0.85,
       "threshold": 0.5,
-      "label": "P/S 13.5x ÷ Growth 16.2% = 0.83"
+      "label": "P/S 13.7x ÷ Growth 16.2% = 0.85"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 9.28,
-    "sectorPe": 11.07,
-    "pb": 0.77,
-    "ps": 13.52,
+    "pe": 9.42,
+    "sectorPe": 10.67,
+    "pb": 0.78,
+    "ps": 13.73,
     "evEbitda": null,
-    "fcfYield": -2.68,
-    "forwardPe": 14.46,
+    "fcfYield": -2.64,
+    "forwardPe": 14.68,
     "dividendYield": 7.04,
     "revenueGrowth": 16.2,
     "profitMargin": 141.96,

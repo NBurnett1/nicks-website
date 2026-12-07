@@ -1,16 +1,12 @@
 {
   "ticker": "SPK",
   "name": "SPARK NZ FPO NZX [SPK]",
-  "price": 1.75,
-  "valuationScore": -22.2,
+  "price": 1.76,
+  "valuationScore": -21.6,
   "marketCap": "3.3B",
   "sector": "Communication Services",
   "domain": "sparknz.co.nz",
   "chartData": [
-    {
-      "date": "2025-12-07",
-      "price": 1.85
-    },
     {
       "date": "2025-12-14",
       "price": 1.84
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-06",
       "price": 1.75
+    },
+    {
+      "date": "2026-12-13",
+      "price": 1.76
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 7.98,
-      "threshold": 33.42,
-      "label": "8.0x vs 33.4x sector"
+      "value": 8.0,
+      "threshold": 32.58,
+      "label": "8.0x vs 32.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.48,
+      "value": 2.49,
       "threshold": 1.5,
-      "label": "2.48x vs 1.5x"
+      "label": "2.49x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 29.31,
+      "value": 29.23,
       "threshold": 5.0,
-      "label": "29.3% vs 5%"
+      "label": "29.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 14.83,
-      "threshold": 7.98,
-      "label": "Fwd 14.8x vs Trail 8.0x"
+      "value": 14.87,
+      "threshold": 8.0,
+      "label": "Fwd 14.9x vs Trail 8.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 7.98,
-    "sectorPe": 39.32,
-    "pb": 2.48,
+    "pe": 8.0,
+    "sectorPe": 38.33,
+    "pb": 2.49,
     "ps": 0.84,
     "evEbitda": 5.07,
-    "fcfYield": 29.31,
-    "forwardPe": 14.83,
+    "fcfYield": 29.23,
+    "forwardPe": 14.87,
     "dividendYield": 6.93,
     "revenueGrowth": null,
     "profitMargin": 12.64,
