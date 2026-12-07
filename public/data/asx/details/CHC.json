@@ -1,9 +1,9 @@
 {
   "ticker": "CHC",
   "name": "CHARTER HG STP FORUS [CHC]",
-  "price": 22.22,
-  "valuationScore": 14.7,
-  "marketCap": "10.5B",
+  "price": 21.73,
+  "valuationScore": 14.9,
+  "marketCap": "10.3B",
   "sector": "Real Estate",
   "domain": "charterhall.com.au",
   "chartData": [
@@ -217,46 +217,46 @@
     },
     {
       "date": "2026-12-13",
-      "price": 22.22
+      "price": 21.73
     }
   ],
-  "testsPassed": 2,
-  "grade": "D",
+  "testsPassed": 3,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 24.97,
+      "value": 25.27,
       "threshold": 9.07,
-      "label": "25.0x vs 9.1x sector"
+      "label": "25.3x vs 9.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.63,
+      "value": 3.55,
       "threshold": 1.5,
-      "label": "3.63x vs 1.5x"
+      "label": "3.55x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 20.62,
+      "value": 20.07,
       "threshold": 10.0,
-      "label": "20.6x vs 10x"
+      "label": "20.1x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": false,
-      "value": 4.94,
+      "passed": true,
+      "value": 5.05,
       "threshold": 5.0,
-      "label": "4.9% vs 5%"
+      "label": "5.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 17.61,
-      "threshold": 24.97,
-      "label": "Fwd 17.6x vs Trail 25.0x"
+      "value": 17.22,
+      "threshold": 25.27,
+      "label": "Fwd 17.2x vs Trail 25.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 24.97,
+    "pe": 25.27,
     "sectorPe": 10.67,
-    "pb": 3.63,
-    "ps": 12.95,
-    "evEbitda": 20.62,
-    "fcfYield": 4.94,
-    "forwardPe": 17.61,
+    "pb": 3.55,
+    "ps": 12.67,
+    "evEbitda": 20.07,
+    "fcfYield": 5.05,
+    "forwardPe": 17.22,
     "dividendYield": 2.31,
     "revenueGrowth": -8.6,
     "profitMargin": 29.77,

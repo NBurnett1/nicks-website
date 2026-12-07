@@ -1,8 +1,8 @@
 {
   "ticker": "ARB",
   "name": "ARB CORP FPO [ARB]",
-  "price": 17.71,
-  "valuationScore": -0.5,
+  "price": 17.42,
+  "valuationScore": -0.4,
   "marketCap": "1.5B",
   "sector": "Consumer Discretionary",
   "domain": "arb.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 17.71
+      "price": 17.42
     }
   ],
   "testsPassed": 2,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 15.95,
-      "threshold": 13.68,
-      "label": "16.0x vs 13.7x sector"
+      "value": 15.98,
+      "threshold": 13.61,
+      "label": "16.0x vs 13.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.0,
+      "value": 1.96,
       "threshold": 1.5,
-      "label": "2.00x vs 1.5x"
+      "label": "1.96x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 10.62,
+      "value": 10.44,
       "threshold": 10.0,
-      "label": "10.6x vs 10x"
+      "label": "10.4x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.33,
+      "value": 4.4,
       "threshold": 5.0,
-      "label": "4.3% vs 5%"
+      "label": "4.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.7,
-      "threshold": 15.95,
-      "label": "Fwd 14.7x vs Trail 16.0x"
+      "value": 14.46,
+      "threshold": 15.98,
+      "label": "Fwd 14.5x vs Trail 16.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 15.95,
-    "sectorPe": 16.09,
-    "pb": 2.0,
-    "ps": 2.1,
-    "evEbitda": 10.62,
-    "fcfYield": 4.33,
-    "forwardPe": 14.7,
+    "pe": 15.98,
+    "sectorPe": 16.01,
+    "pb": 1.96,
+    "ps": 2.07,
+    "evEbitda": 10.44,
+    "fcfYield": 4.4,
+    "forwardPe": 14.46,
     "dividendYield": 3.95,
     "revenueGrowth": -6.3,
     "profitMargin": 13.08,

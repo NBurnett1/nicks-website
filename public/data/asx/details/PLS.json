@@ -1,8 +1,8 @@
 {
   "ticker": "PLS",
   "name": "PLSGROUP FPO [PLS]",
-  "price": 2.67,
-  "valuationScore": -16.0,
+  "price": 2.65,
+  "valuationScore": -6.0,
   "marketCap": "8.6B",
   "sector": "Basic Materials",
   "domain": "pls.com",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 2.66
+      "price": 2.65
     }
   ],
   "testsPassed": 6,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 16.66,
-      "threshold": 15.14,
-      "label": "16.7x vs 15.1x sector"
+      "value": 16.56,
+      "threshold": 14.99,
+      "label": "16.6x vs 15.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.11,
+      "value": 2.09,
       "threshold": 1.5,
-      "label": "2.11x vs 1.5x"
+      "label": "2.09x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 7.21,
+      "value": 7.06,
       "threshold": 10.0,
-      "label": "7.2x vs 10x"
+      "label": "7.1x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 9.3,
+      "value": 9.36,
       "threshold": 5.0,
-      "label": "9.3% vs 5%"
+      "label": "9.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.73,
-      "threshold": 16.66,
-      "label": "Fwd 14.7x vs Trail 16.7x"
+      "value": 14.65,
+      "threshold": 16.56,
+      "label": "Fwd 14.6x vs Trail 16.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 16.66,
-    "sectorPe": 17.81,
-    "pb": 2.11,
-    "ps": 4.45,
-    "evEbitda": 7.21,
-    "fcfYield": 9.3,
-    "forwardPe": 14.73,
+    "pe": 16.56,
+    "sectorPe": 17.63,
+    "pb": 2.09,
+    "ps": 4.42,
+    "evEbitda": 7.06,
+    "fcfYield": 9.36,
+    "forwardPe": 14.65,
     "dividendYield": 1.85,
     "revenueGrowth": 281.7,
     "profitMargin": 27.18,

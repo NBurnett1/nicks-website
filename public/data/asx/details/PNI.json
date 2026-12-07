@@ -1,9 +1,9 @@
 {
   "ticker": "PNI",
   "name": "PINNACLE FPO [PNI]",
-  "price": 14.66,
-  "valuationScore": 37.8,
-  "marketCap": "3.6B",
+  "price": 14.44,
+  "valuationScore": 36.9,
+  "marketCap": "3.5B",
   "sector": "Financial Services",
   "domain": "pinnacleinvestment.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 14.66
+      "price": 14.44
     }
   ],
   "testsPassed": 5,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 18.79,
-      "threshold": 22.15,
-      "label": "18.8x vs 22.1x sector"
+      "value": 18.05,
+      "threshold": 22.1,
+      "label": "18.1x vs 22.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.96,
+      "value": 2.91,
       "threshold": 1.5,
-      "label": "2.96x vs 1.5x"
+      "label": "2.91x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 116.37,
+      "value": 114.54,
       "threshold": 10.0,
-      "label": "116.4x vs 10x"
+      "label": "114.5x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 0.74,
+      "value": 0.75,
       "threshold": 5.0,
-      "label": "0.7% vs 5%"
+      "label": "0.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.86,
-      "threshold": 18.79,
-      "label": "Fwd 14.9x vs Trail 18.8x"
+      "value": 14.63,
+      "threshold": 18.05,
+      "label": "Fwd 14.6x vs Trail 18.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.48,
+      "value": 0.47,
       "threshold": 0.5,
-      "label": "P/S 32.6x ÷ Growth 68.2% = 0.48"
+      "label": "P/S 32.1x ÷ Growth 68.2% = 0.47"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 18.79,
-    "sectorPe": 26.06,
-    "pb": 2.96,
-    "ps": 32.57,
-    "evEbitda": 116.37,
-    "fcfYield": 0.74,
-    "forwardPe": 14.86,
+    "pe": 18.05,
+    "sectorPe": 26.0,
+    "pb": 2.91,
+    "ps": 32.08,
+    "evEbitda": 114.54,
+    "fcfYield": 0.75,
+    "forwardPe": 14.63,
     "dividendYield": 4.09,
     "revenueGrowth": 68.2,
     "profitMargin": 161.1,

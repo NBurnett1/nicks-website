@@ -1,9 +1,9 @@
 {
   "ticker": "BSL",
   "name": "BLUESCOPE FPO [BSL]",
-  "price": 34.32,
-  "valuationScore": 1.7,
-  "marketCap": "15.0B",
+  "price": 34.41,
+  "valuationScore": 0.1,
+  "marketCap": "—",
   "sector": "Basic Materials",
   "domain": "bluescope.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 34.32
+      "price": 34.41
     }
   ],
   "testsPassed": 4,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 18.96,
-      "threshold": 15.14,
-      "label": "19.0x vs 15.1x sector"
+      "value": 18.7,
+      "threshold": 14.99,
+      "label": "18.7x vs 15.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -240,23 +240,23 @@
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.65,
+      "value": 9.82,
       "threshold": 10.0,
-      "label": "9.7x vs 10x"
+      "label": "9.8x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": false,
-      "value": 0.73,
+      "passed": null,
+      "value": null,
       "threshold": 5.0,
-      "label": "0.7% vs 5%"
+      "label": "No FCF data"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.21,
-      "threshold": 18.96,
-      "label": "Fwd 12.2x vs Trail 19.0x"
+      "value": 12.24,
+      "threshold": 18.7,
+      "label": "Fwd 12.2x vs Trail 18.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 1.5,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 0.9x ÷ Growth 0.6% = 1.50"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 18.96,
-    "sectorPe": 17.81,
+    "pe": 18.7,
+    "sectorPe": 17.63,
     "pb": 1.46,
-    "ps": 0.9,
-    "evEbitda": 9.65,
-    "fcfYield": 0.73,
-    "forwardPe": 12.21,
+    "ps": null,
+    "evEbitda": 9.82,
+    "fcfYield": null,
+    "forwardPe": 12.24,
     "dividendYield": 3.85,
     "revenueGrowth": 0.6,
     "profitMargin": 4.81,

@@ -1,9 +1,9 @@
 {
   "ticker": "MTS",
   "name": "METCASHLTD FPO [MTS]",
-  "price": 2.98,
-  "valuationScore": -8.3,
-  "marketCap": "3.3B",
+  "price": 2.93,
+  "valuationScore": -3.5,
+  "marketCap": "—",
   "sector": "Consumer Defensive",
   "domain": "metcash.com",
   "chartData": [
@@ -217,82 +217,82 @@
     },
     {
       "date": "2026-12-13",
-      "price": 2.98
+      "price": 2.93
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 4,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 11.94,
-      "threshold": 18.5,
-      "label": "11.9x vs 18.5x sector"
+      "value": 11.72,
+      "threshold": 18.46,
+      "label": "11.7x vs 18.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.92,
+      "value": 1.89,
       "threshold": 1.5,
-      "label": "1.92x vs 1.5x"
+      "label": "1.89x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.93,
+      "value": 9.33,
       "threshold": 10.0,
-      "label": "9.9x vs 10x"
+      "label": "9.3x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": true,
-      "value": 10.36,
+      "passed": null,
+      "value": null,
       "threshold": 5.0,
-      "label": "10.4% vs 5%"
+      "label": "No FCF data"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.72,
-      "threshold": 11.94,
-      "label": "Fwd 11.7x vs Trail 11.9x"
+      "value": 11.5,
+      "threshold": 11.72,
+      "label": "Fwd 11.5x vs Trail 11.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
       "passed": false,
-      "value": 1.61,
+      "value": 1.38,
       "threshold": 5.0,
-      "label": "Margin 1.6% / ROE 16.7%"
+      "label": "Margin 1.4% / ROE 14.4%"
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 0.63,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 0.2x ÷ Growth 0.3% = 0.63"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
       "passed": true,
-      "value": 0.3,
+      "value": 4.7,
       "threshold": -5.0,
-      "label": "0.3% growth (floor: -5%)"
+      "label": "4.7% growth (floor: -5%)"
     }
   },
   "metrics": {
-    "pe": 11.94,
-    "sectorPe": 21.76,
-    "pb": 1.92,
-    "ps": 0.19,
-    "evEbitda": 9.93,
-    "fcfYield": 10.36,
-    "forwardPe": 11.72,
+    "pe": 11.72,
+    "sectorPe": 21.72,
+    "pb": 1.89,
+    "ps": null,
+    "evEbitda": 9.33,
+    "fcfYield": null,
+    "forwardPe": 11.5,
     "dividendYield": 5.88,
-    "revenueGrowth": 0.3,
-    "profitMargin": 1.61,
-    "operatingMargin": 2.69,
-    "roe": 16.72,
-    "debtEquity": 110.36
+    "revenueGrowth": 4.7,
+    "profitMargin": 1.38,
+    "operatingMargin": 2.63,
+    "roe": 14.4,
+    "debtEquity": 114.54
   }
 }
