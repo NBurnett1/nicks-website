@@ -1,8 +1,8 @@
 {
   "ticker": "WHC",
   "name": "WHITEHAVEN FPO [WHC]",
-  "price": 7.93,
-  "valuationScore": -25.2,
+  "price": 7.92,
+  "valuationScore": -25.3,
   "marketCap": "6.5B",
   "sector": "Materials",
   "domain": "whitehavencoal.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 7.93
+      "price": 7.92
     }
   ],
   "testsPassed": 6,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 16.52,
-      "threshold": 15.65,
-      "label": "16.5x vs 15.7x sector"
+      "value": 16.5,
+      "threshold": 15.59,
+      "label": "16.5x vs 15.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 25.38,
+      "value": 25.41,
       "threshold": 5.0,
       "label": "25.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.7,
-      "threshold": 16.52,
+      "value": 12.69,
+      "threshold": 16.5,
       "label": "Fwd 12.7x vs Trail 16.5x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 16.52,
-    "sectorPe": 18.41,
+    "pe": 16.5,
+    "sectorPe": 18.34,
     "pb": 1.1,
     "ps": 1.2,
     "evEbitda": 3.01,
-    "fcfYield": 25.38,
-    "forwardPe": 12.7,
+    "fcfYield": 25.41,
+    "forwardPe": 12.69,
     "dividendYield": 1.51,
     "revenueGrowth": 21.6,
     "profitMargin": 7.13,

@@ -1,9 +1,9 @@
 {
   "ticker": "SLC",
   "name": "SUPERLOOP FPO [SLC]",
-  "price": 2.02,
+  "price": 2.06,
   "valuationScore": 4.2,
-  "marketCap": "1.0B",
+  "marketCap": "1.1B",
   "sector": "Communication Services",
   "domain": "superloop.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 2.02
+      "price": 2.06
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 67.33,
-      "threshold": 32.01,
-      "label": "67.3x vs 32.0x sector"
+      "value": 68.67,
+      "threshold": 32.64,
+      "label": "68.7x vs 32.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.53,
+      "value": 2.58,
       "threshold": 1.5,
-      "label": "2.53x vs 1.5x"
+      "label": "2.58x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.85,
+      "value": 4.75,
       "threshold": 5.0,
       "label": "4.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 16.04,
-      "threshold": 67.33,
-      "label": "Fwd 16.0x vs Trail 67.3x"
+      "value": 16.35,
+      "threshold": 68.67,
+      "label": "Fwd 16.4x vs Trail 68.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 67.33,
-    "sectorPe": 37.66,
-    "pb": 2.53,
-    "ps": 1.57,
+    "pe": 68.67,
+    "sectorPe": 38.4,
+    "pb": 2.58,
+    "ps": 1.6,
     "evEbitda": 13.27,
-    "fcfYield": 4.85,
-    "forwardPe": 16.04,
+    "fcfYield": 4.75,
+    "forwardPe": 16.35,
     "dividendYield": 0.0,
     "revenueGrowth": 20.0,
     "profitMargin": 2.64,

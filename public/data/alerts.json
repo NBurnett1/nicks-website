@@ -1,97 +1,61 @@
 {
-  "lastUpdated": "2026-12-08T07:34:23.739643+11:00",
+  "lastUpdated": "2026-12-08T17:39:45.240703+11:00",
   "stocksScanned": 129,
-  "totalAlerts": 132,
+  "totalAlerts": 137,
   "alerts": [
     {
+      "type": "PRICE_MOVE",
+      "severity": "critical",
+      "ticker": "MP1",
+      "exchange": "ASX",
+      "headline": "Stock plunged 14.1% in one session",
+      "detail": "$14.08 → $12.09",
+      "timestamp": "2026-12-08T06:39:06.052792+00:00"
+    },
+    {
       "type": "EXTREME VOLUME",
       "severity": "critical",
-      "ticker": "MTS",
+      "ticker": "WTC",
       "exchange": "ASX",
-      "headline": "4.7x average volume detected",
-      "detail": "Volume: 23,799,843 vs 20-day avg: 5,031,024 | Price down 9.3%",
-      "timestamp": "2026-12-07T20:33:25.653813+00:00"
+      "headline": "9.9x average volume detected",
+      "detail": "Volume: 22,052,813 vs 20-day avg: 2,234,873 | Price down 10.4%",
+      "timestamp": "2026-12-08T06:39:24.016269+00:00"
     },
     {
       "type": "PRICE_MOVE",
       "severity": "critical",
-      "ticker": "INA",
+      "ticker": "WTC",
       "exchange": "ASX",
-      "headline": "Stock plunged 17.5% in one session",
-      "detail": "$5.27 → $4.35",
-      "timestamp": "2026-12-07T20:33:31.033145+00:00"
+      "headline": "Stock plunged 10.4% in one session",
+      "detail": "$61.23 → $54.87",
+      "timestamp": "2026-12-08T06:39:24.135659+00:00"
     },
     {
       "type": "PRICE_MOVE",
       "severity": "high",
-      "ticker": "APX",
+      "ticker": "PPE",
       "exchange": "ASX",
-      "headline": "Stock surged 6.1% in one session",
-      "detail": "$1.32 → $1.40",
-      "timestamp": "2026-12-07T20:33:01.098285+00:00"
+      "headline": "Stock plunged 6.5% in one session",
+      "detail": "$0.38 → $0.36",
+      "timestamp": "2026-12-08T06:38:36.704600+00:00"
     },
     {
       "type": "PRICE_MOVE",
       "severity": "high",
-      "ticker": "RRL",
+      "ticker": "PLS",
       "exchange": "ASX",
-      "headline": "Stock surged 5.5% in one session",
-      "detail": "$6.75 → $7.12",
-      "timestamp": "2026-12-07T20:33:07.863417+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "high",
-      "ticker": "SBM",
-      "exchange": "ASX",
-      "headline": "Stock surged 5.6% in one session",
-      "detail": "$0.80 → $0.85",
-      "timestamp": "2026-12-07T20:33:08.316528+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "high",
-      "ticker": "RSG",
-      "exchange": "ASX",
-      "headline": "Stock surged 7.0% in one session",
-      "detail": "$1.22 → $1.30",
-      "timestamp": "2026-12-07T20:33:16.073826+00:00"
+      "headline": "Stock plunged 5.3% in one session",
+      "detail": "$2.65 → $2.51",
+      "timestamp": "2026-12-08T06:38:48.301229+00:00"
     },
     {
       "type": "EXTREME VOLUME",
       "severity": "high",
-      "ticker": "PMV",
+      "ticker": "SDF",
       "exchange": "ASX",
-      "headline": "3.5x average volume detected",
-      "detail": "Volume: 1,735,351 vs 20-day avg: 491,593 | Price down 0.5%",
-      "timestamp": "2026-12-07T20:33:16.436247+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "high",
-      "ticker": "MTS",
-      "exchange": "ASX",
-      "headline": "Stock plunged 9.3% in one session",
-      "detail": "$3.23 → $2.93",
-      "timestamp": "2026-12-07T20:33:25.960832+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "high",
-      "ticker": "STO",
-      "exchange": "ASX",
-      "headline": "Stock surged 7.1% in one session",
-      "detail": "$9.43 → $10.10",
-      "timestamp": "2026-12-07T20:34:06.971454+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "high",
-      "ticker": "SIQ",
-      "exchange": "ASX",
-      "headline": "Stock surged 5.4% in one session",
-      "detail": "$10.83 → $11.42",
-      "timestamp": "2026-12-07T20:34:15.624065+00:00"
+      "headline": "3.0x average volume detected",
+      "detail": "Volume: 14,406,062 vs 20-day avg: 4,780,128 | Price up 0.2%",
+      "timestamp": "2026-12-08T06:38:57.651008+00:00"
     },
     {
       "type": "INSIDER_BUY",
@@ -167,22 +131,51 @@
       "timestamp": "2026-12-07T17:11:41Z"
     },
     {
-      "type": "VOLUME SPIKE",
+      "type": "NEWS",
       "severity": "medium",
-      "ticker": "PPE",
+      "ticker": "NST",
       "exchange": "ASX",
-      "headline": "2.0x average volume detected",
-      "detail": "Volume: 82,897 vs 20-day avg: 40,522 | Price down 4.9%",
-      "timestamp": "2026-12-07T20:32:59.945315+00:00"
+      "headline": "Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk",
+      "detail": "Source: The Wall Street Journal",
+      "sentiment": "negative",
+      "thumbnail": "https://media.zenfs.com/en/wsj.com/c88f082147fc4d95d71df310222524df.jpg_up.jpg",
+      "timestamp": "2026-12-08T01:11:00Z"
     },
     {
       "type": "VOLUME SPIKE",
       "severity": "medium",
-      "ticker": "APX",
+      "ticker": "MGR",
       "exchange": "ASX",
-      "headline": "2.5x average volume detected",
-      "detail": "Volume: 7,283,126 vs 20-day avg: 2,943,881 | Price up 6.1%",
-      "timestamp": "2026-12-07T20:33:00.936636+00:00"
+      "headline": "2.1x average volume detected",
+      "detail": "Volume: 25,531,920 vs 20-day avg: 12,380,326 | Price down 0.0%",
+      "timestamp": "2026-12-08T06:38:49.894186+00:00"
+    },
+    {
+      "type": "VOLUME SPIKE",
+      "severity": "medium",
+      "ticker": "GWA",
+      "exchange": "ASX",
+      "headline": "2.2x average volume detected",
+      "detail": "Volume: 323,561 vs 20-day avg: 150,005 | Price up 0.9%",
+      "timestamp": "2026-12-08T06:38:50.363752+00:00"
+    },
+    {
+      "type": "VOLUME SPIKE",
+      "severity": "medium",
+      "ticker": "MTS",
+      "exchange": "ASX",
+      "headline": "2.2x average volume detected",
+      "detail": "Volume: 12,939,656 vs 20-day avg: 5,924,778 | Price down 0.7%",
+      "timestamp": "2026-12-08T06:38:55.005216+00:00"
+    },
+    {
+      "type": "VOLUME SPIKE",
+      "severity": "medium",
+      "ticker": "JBH",
+      "exchange": "ASX",
+      "headline": "2.0x average volume detected",
+      "detail": "Volume: 837,012 vs 20-day avg: 416,269 | Price down 0.9%",
+      "timestamp": "2026-12-08T06:39:41.890812+00:00"
     },
     {
       "type": "INSIDER_BUY",
@@ -421,17 +414,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "CGF",
-      "exchange": "ASX",
-      "headline": "Challenger gets sweetened $5.52 billion bid from Daiichi, grants exclusive access",
-      "detail": "Source: Investing.com",
-      "sentiment": "neutral",
-      "thumbnail": null,
-      "timestamp": "2026-11-30T00:49:37Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "NXT",
       "exchange": "ASX",
       "headline": "Market Chatter: Anthropic's First Australian Data Center Faces Approval Delay",
@@ -520,17 +502,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "WTC",
-      "exchange": "ASX",
-      "headline": "WiseTech Global (ASX:WTC) Shares Look Fully Priced Following A 42% Rebound",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/f9563a7ba9d7550a7453b52641b98e31.jpg",
-      "timestamp": "2026-11-30T17:14:30Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "WBC",
       "exchange": "ASX",
       "headline": "Westpac (ASX:WBC) Shares Look Priced Above Fair Value As 126% Run Continues",
@@ -538,17 +509,6 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/8c4e32fb1366319c32eea46c8a4d2875.jpg",
       "timestamp": "2026-11-30T19:09:15Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "WTC",
-      "exchange": "ASX",
-      "headline": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most",
-      "detail": "Source: FreightWaves",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/freightwaves_373/94e11e6dd1d7b971c54e18525dcd9402.jpg_up.jpg",
-      "timestamp": "2026-11-30T19:21:17Z"
     },
     {
       "type": "NEWS",
@@ -712,28 +672,6 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/c36fd55ce84939c882b05cbf66b4ea70.jpg",
       "timestamp": "2026-12-02T08:09:34Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "NST",
-      "exchange": "ASX",
-      "headline": "Gold Fields Raises Cash Component in Bid for Northern Star Resources",
-      "detail": "Source: The Wall Street Journal",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/wsj.com/925b2ff1308abd3dca31b9960fb7ed82.jpg_up.jpg",
-      "timestamp": "2026-12-02T09:08:00Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "NST",
-      "exchange": "ASX",
-      "headline": "Gold Fields adds $2.39bn in cash to sweetened Northern Star takeover proposal",
-      "detail": "Source: IntelliNews",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/intellinews_516/e626ea155899dda1cc63f188a52b3bc9.jpg_up.jpg",
-      "timestamp": "2026-12-02T11:51:32Z"
     },
     {
       "type": "NEWS",
@@ -1035,17 +973,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "WOW",
-      "exchange": "ASX",
-      "headline": "3 Australian Growth Stocks To Watch In December 2026",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/46305d64044054ce0b513204d9c5dfa4.jpg",
-      "timestamp": "2026-12-04T20:12:38Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "RMD",
       "exchange": "ASX",
       "headline": "ResMed (RMD) Stock May Be 34% Below Fair Value Following cMAP Commercialization Progress",
@@ -1233,17 +1160,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "WOW",
-      "exchange": "ASX",
-      "headline": "Woolworths customer data sample published online after cyber attack",
-      "detail": "Source: Retail Insight Network",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/retail_insight_network_724/84645583c7c61c347bb1b9a88a1bdda5.jpg",
-      "timestamp": "2026-12-07T09:42:33Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "EDV",
       "exchange": "ASX",
       "headline": "Endeavour Group finds buyer for Oakridge Wines",
@@ -1332,17 +1248,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "RIO",
-      "exchange": "ASX",
-      "headline": "Basic Materials Roundup: Market Talk",
-      "detail": "Source: The Wall Street Journal",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/wsj.com/2fbd7c1371a5bd5fec7fd0f7047a3632.jpg_up.jpg",
-      "timestamp": "2026-12-07T17:29:00Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "BPT",
       "exchange": "ASX",
       "headline": "Beach Energy (ASX:BPT) Shares May Trade Below Fair Value After Taroom Trough Deal",
@@ -1372,6 +1277,160 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/a804a82b740daf6b6ceae753a2922fc3.jpg",
       "timestamp": "2026-12-07T19:08:52Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "AMC",
+      "exchange": "ASX",
+      "headline": "Amcor Raised Its Dividend Despite Burning Through $820 Million in Cash Last Quarter",
+      "detail": "Source: 24/7 Wall St.",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/0d30763c8df3d152da6861c1bf98eb34",
+      "timestamp": "2026-12-07T20:47:10Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "PME",
+      "exchange": "ASX",
+      "headline": "Pro Medicus And 2 Australian Founder Led Stocks To Watch",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/0330513203e58a5d862459e7d8bf7d1e.jpg",
+      "timestamp": "2026-12-07T21:12:22Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "TCL",
+      "exchange": "ASX",
+      "headline": "3 Funds With Electric Utilities Exposure After Data Center Tariff Doubts",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/05b2f4551ab73ea67b15e17c10719313.jpg",
+      "timestamp": "2026-12-07T21:12:25Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "WTC",
+      "exchange": "ASX",
+      "headline": "WiseTech Falls as White Enters Financing Deal to Settle Divorce",
+      "detail": "Source: Bloomberg",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/bloomberg_holding_pen_162/02f1c1fecb9b6d229fdde353cd84f923.jpg",
+      "timestamp": "2026-12-08T00:25:43Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "WTC",
+      "exchange": "ASX",
+      "headline": "WiseTech shares hit one-week low as founder Richard White strikes financing deal",
+      "detail": "Source: Investing.com",
+      "sentiment": "positive",
+      "thumbnail": null,
+      "timestamp": "2026-12-08T00:58:09Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "NST",
+      "exchange": "ASX",
+      "headline": "Northern Star rejects Gold Fields’ sweetened $25.9 bln takeover bid",
+      "detail": "Source: Investing.com",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "timestamp": "2026-12-08T02:05:38Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "CQR",
+      "exchange": "ASX",
+      "headline": "Australian Dividend Stocks That Could Look Better When Interest Rates Turn",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/f5a210760908d97935771220324a42ed.jpg",
+      "timestamp": "2026-12-08T02:10:45Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "BWP",
+      "exchange": "ASX",
+      "headline": "Australian Dividend Stocks That Could Look Better When Interest Rates Turn",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/f5a210760908d97935771220324a42ed.jpg",
+      "timestamp": "2026-12-08T02:10:45Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "VCX",
+      "exchange": "ASX",
+      "headline": "Australian Dividend Stocks That Could Look Better When Interest Rates Turn",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/f5a210760908d97935771220324a42ed.jpg",
+      "timestamp": "2026-12-08T02:10:45Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "WOW",
+      "exchange": "ASX",
+      "headline": "Woolworths shuts online shopping, rewards services after further cyber incident",
+      "detail": "Source: Investing.com",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "timestamp": "2026-12-08T05:01:41Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "NAB",
+      "exchange": "ASX",
+      "headline": "Australian dollar at one-year low; RBA’s dovish rate path outlined",
+      "detail": "Source: Investing.com",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "timestamp": "2026-12-08T05:33:50Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "RIO",
+      "exchange": "ASX",
+      "headline": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
+      "detail": "Source: Reuters",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/reuters.com/a921dffde8145e93846e379b428281a2.jpg_up.jpg",
+      "timestamp": "2026-12-08T05:40:29Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "MP1",
+      "exchange": "ASX",
+      "headline": "Australia’s Megaport halts trading after security incident hits cloud unit",
+      "detail": "Source: Investing.com",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "timestamp": "2026-12-08T06:19:16Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "WOW",
+      "exchange": "ASX",
+      "headline": "Australia’s Megaport halts trading after security incident hits cloud unit",
+      "detail": "Source: Investing.com",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "timestamp": "2026-12-08T06:19:16Z"
     }
   ]
 }
