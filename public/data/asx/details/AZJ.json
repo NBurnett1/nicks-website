@@ -1,8 +1,8 @@
 {
   "ticker": "AZJ",
   "name": "AURIZON FPO [AZJ]",
-  "price": 3.95,
-  "valuationScore": -3.8,
+  "price": 3.91,
+  "valuationScore": -4.0,
   "marketCap": "6.6B",
   "sector": "Industrials",
   "domain": "aurizon.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 3.95
+      "price": 3.91
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 18.81,
-      "threshold": 18.89,
-      "label": "18.8x vs 18.9x sector"
+      "value": 18.62,
+      "threshold": 19.16,
+      "label": "18.6x vs 19.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.69,
+      "value": 1.67,
       "threshold": 1.5,
-      "label": "1.69x vs 1.5x"
+      "label": "1.67x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.31,
+      "value": 4.35,
       "threshold": 5.0,
       "label": "4.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.92,
-      "threshold": 18.81,
-      "label": "Fwd 15.9x vs Trail 18.8x"
+      "value": 15.76,
+      "threshold": 18.62,
+      "label": "Fwd 15.8x vs Trail 18.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 18.81,
-    "sectorPe": 22.22,
-    "pb": 1.69,
-    "ps": 1.6,
+    "pe": 18.62,
+    "sectorPe": 22.54,
+    "pb": 1.67,
+    "ps": 1.58,
     "evEbitda": 7.63,
-    "fcfYield": 4.31,
-    "forwardPe": 15.92,
+    "fcfYield": 4.35,
+    "forwardPe": 15.76,
     "dividendYield": 5.82,
     "revenueGrowth": 9.0,
     "profitMargin": 8.69,

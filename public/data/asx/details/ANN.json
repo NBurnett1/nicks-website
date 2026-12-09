@@ -1,7 +1,7 @@
 {
   "ticker": "ANN",
   "name": "ANSELL FPO [ANN]",
-  "price": 48.67,
+  "price": 48.21,
   "valuationScore": -1.6,
   "marketCap": "6.8B",
   "sector": "Healthcare",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 48.67
+      "price": 48.21
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 22.74,
-      "threshold": 26.9,
-      "label": "22.7x vs 26.9x sector"
+      "value": 22.53,
+      "threshold": 26.69,
+      "label": "22.5x vs 26.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.39,
+      "value": 2.37,
       "threshold": 1.5,
-      "label": "2.39x vs 1.5x"
+      "label": "2.37x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.02,
+      "value": 3.05,
       "threshold": 5.0,
       "label": "3.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.36,
-      "threshold": 22.74,
-      "label": "Fwd 19.4x vs Trail 22.7x"
+      "value": 19.17,
+      "threshold": 22.53,
+      "label": "Fwd 19.2x vs Trail 22.5x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 22.74,
-    "sectorPe": 31.65,
-    "pb": 2.39,
-    "ps": 3.2,
+    "pe": 22.53,
+    "sectorPe": 31.4,
+    "pb": 2.37,
+    "ps": 3.17,
     "evEbitda": 19.63,
-    "fcfYield": 3.02,
-    "forwardPe": 19.36,
+    "fcfYield": 3.05,
+    "forwardPe": 19.17,
     "dividendYield": 2.39,
     "revenueGrowth": 13.2,
     "profitMargin": 9.75,

@@ -1,8 +1,8 @@
 {
   "ticker": "VCX",
   "name": "VICINITY STAPLED [VCX]",
-  "price": 2.46,
-  "valuationScore": -0.7,
+  "price": 2.45,
+  "valuationScore": -0.6,
   "marketCap": "11.5B",
   "sector": "Real Estate",
   "domain": "vicinity.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 2.46
+      "price": 2.45
     }
   ],
   "testsPassed": 4,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.2,
-      "threshold": 9.14,
-      "label": "8.2x vs 9.1x sector"
+      "value": 8.17,
+      "threshold": 9.0,
+      "label": "8.2x vs 9.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.89,
+      "value": 4.91,
       "threshold": 5.0,
       "label": "4.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 15.01,
-      "threshold": 8.2,
-      "label": "Fwd 15.0x vs Trail 8.2x"
+      "value": 14.95,
+      "threshold": 8.17,
+      "label": "Fwd 14.9x vs Trail 8.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 2.26,
+      "value": 2.25,
       "threshold": 0.5,
-      "label": "P/S 8.2x ÷ Growth 3.6% = 2.26"
+      "label": "P/S 8.1x ÷ Growth 3.6% = 2.25"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.2,
-    "sectorPe": 10.75,
+    "pe": 8.17,
+    "sectorPe": 10.58,
     "pb": 0.94,
-    "ps": 8.15,
+    "ps": 8.12,
     "evEbitda": 18.94,
-    "fcfYield": 4.89,
-    "forwardPe": 15.01,
+    "fcfYield": 4.91,
+    "forwardPe": 14.95,
     "dividendYield": 4.98,
     "revenueGrowth": 3.6,
     "profitMargin": 98.48,
