@@ -2,8 +2,8 @@
   "ticker": "ING",
   "name": "INGHAMS FPO [ING]",
   "price": 2.17,
-  "valuationScore": -14.6,
-  "marketCap": "805M",
+  "valuationScore": -14.5,
+  "marketCap": "807M",
   "sector": "Consumer Staples",
   "domain": "inghams.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 2.16
+      "price": 2.17
     }
   ],
   "testsPassed": 5,
@@ -226,36 +226,36 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 24.06,
-      "threshold": 23.55,
+      "value": 24.11,
+      "threshold": 23.59,
       "label": "24.1x vs 23.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.2,
+      "value": 3.21,
       "threshold": 1.5,
-      "label": "3.20x vs 1.5x"
+      "label": "3.21x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.93,
+      "value": 9.91,
       "threshold": 10.0,
       "label": "9.9x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 19.43,
+      "value": 19.38,
       "threshold": 5.0,
       "label": "19.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.26,
-      "threshold": 24.06,
+      "value": 11.29,
+      "threshold": 24.11,
       "label": "Fwd 11.3x vs Trail 24.1x"
     },
     "profitabilityCheck": {
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.05,
       "threshold": 0.5,
-      "label": "P/S 0.2x ÷ Growth 4.9% = 0.05"
+      "label": "P/S 0.3x ÷ Growth 4.9% = 0.05"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 24.06,
-    "sectorPe": 27.7,
-    "pb": 3.2,
+    "pe": 24.11,
+    "sectorPe": 27.75,
+    "pb": 3.21,
     "ps": 0.25,
-    "evEbitda": 9.93,
-    "fcfYield": 19.43,
-    "forwardPe": 11.26,
+    "evEbitda": 9.91,
+    "fcfYield": 19.38,
+    "forwardPe": 11.29,
     "dividendYield": 4.63,
     "revenueGrowth": 4.9,
     "profitMargin": 1.07,
