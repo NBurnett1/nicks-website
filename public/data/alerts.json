@@ -1,70 +1,61 @@
 {
-  "lastUpdated": "2026-12-10T19:42:07.460884+11:00",
+  "lastUpdated": "2026-12-11T10:47:45.246341+11:00",
   "stocksScanned": 129,
-  "totalAlerts": 136,
+  "totalAlerts": 143,
   "alerts": [
     {
+      "type": "PRICE_MOVE",
+      "severity": "critical",
+      "ticker": "INA",
+      "exchange": "ASX",
+      "headline": "Stock plunged 21.2% in one session",
+      "detail": "$4.38 → $3.45",
+      "timestamp": "2026-12-10T23:47:01.014516+00:00"
+    },
+    {
       "type": "EXTREME VOLUME",
       "severity": "critical",
+      "ticker": "NXT",
+      "exchange": "ASX",
+      "headline": "4.8x average volume detected",
+      "detail": "Volume: 38,691,442 vs 20-day avg: 7,997,902 | Price down 0.3%",
+      "timestamp": "2026-12-10T23:47:11.874017+00:00"
+    },
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "critical",
+      "ticker": "LNW",
+      "exchange": "ASX",
+      "headline": "14.1x average volume detected",
+      "detail": "Volume: 2,514,476 vs 20-day avg: 178,057 | Price down 2.6%",
+      "timestamp": "2026-12-10T23:47:14.107684+00:00"
+    },
+    {
+      "type": "PRICE_MOVE",
+      "severity": "high",
       "ticker": "PPE",
       "exchange": "ASX",
-      "headline": "5.3x average volume detected",
-      "detail": "Volume: 235,366 vs 20-day avg: 44,735 | Price down 0.0%",
-      "timestamp": "2026-12-10T08:41:09.576643+00:00"
-    },
-    {
-      "type": "EXTREME VOLUME",
-      "severity": "critical",
-      "ticker": "NXT",
-      "exchange": "ASX",
-      "headline": "8.3x average volume detected",
-      "detail": "Volume: 50,508,857 vs 20-day avg: 6,053,498 | Price up 16.7%",
-      "timestamp": "2026-12-10T08:41:35.280274+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "critical",
-      "ticker": "NXT",
-      "exchange": "ASX",
-      "headline": "Stock surged 16.7% in one session",
-      "detail": "$10.37 → $12.10",
-      "timestamp": "2026-12-10T08:41:35.376132+00:00"
-    },
-    {
-      "type": "EXTREME VOLUME",
-      "severity": "critical",
-      "ticker": "SKC",
-      "exchange": "ASX",
-      "headline": "5.0x average volume detected",
-      "detail": "Volume: 477,606 vs 20-day avg: 96,111 | Price down 4.4%",
-      "timestamp": "2026-12-10T08:41:38.051167+00:00"
+      "headline": "Stock plunged 5.6% in one session",
+      "detail": "$0.36 → $0.34",
+      "timestamp": "2026-12-10T23:46:46.001178+00:00"
     },
     {
       "type": "PRICE_MOVE",
       "severity": "high",
-      "ticker": "ARB",
+      "ticker": "SBM",
       "exchange": "ASX",
-      "headline": "Stock surged 5.9% in one session",
-      "detail": "$17.17 → $18.18",
-      "timestamp": "2026-12-10T08:41:33.530561+00:00"
+      "headline": "Stock plunged 5.1% in one session",
+      "detail": "$0.85 → $0.81",
+      "timestamp": "2026-12-10T23:46:52.295594+00:00"
     },
     {
       "type": "PRICE_MOVE",
       "severity": "high",
-      "ticker": "LYC",
+      "ticker": "MP1",
       "exchange": "ASX",
-      "headline": "Stock surged 7.1% in one session",
-      "detail": "$13.61 → $14.57",
-      "timestamp": "2026-12-10T08:41:37.003106+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "high",
-      "ticker": "ALU",
-      "exchange": "ASX",
-      "headline": "Stock plunged 6.0% in one session",
-      "detail": "$0.34 → $0.31",
-      "timestamp": "2026-12-10T08:42:07.044188+00:00"
+      "headline": "Stock plunged 5.2% in one session",
+      "detail": "$13.49 → $12.79",
+      "timestamp": "2026-12-10T23:47:10.823344+00:00"
     },
     {
       "type": "INSIDER_BUY",
@@ -96,17 +87,6 @@
     {
       "type": "NEWS",
       "severity": "medium",
-      "ticker": "BPT",
-      "exchange": "ASX",
-      "headline": "Santos to Sell Taroom Trough Stakes to Beach for Up to A$225 Million",
-      "detail": "Source: Oilprice.com",
-      "sentiment": "negative",
-      "thumbnail": "https://media.zenfs.com/en/oilprice.com/6065f517344ed221ab2f49216d72d51c.jpg_up.jpg",
-      "timestamp": "2026-12-04T00:58:00Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "medium",
       "ticker": "QAN",
       "exchange": "ASX",
       "headline": "Is Qantas Airways (ASX:QAN) Below Fair Value After Dodging The Aviation Slump?",
@@ -114,17 +94,6 @@
       "sentiment": "negative",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/2d16f56c6ebe0a18ec4c32205a183317.jpg",
       "timestamp": "2026-12-07T17:11:41Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "medium",
-      "ticker": "RIO",
-      "exchange": "ASX",
-      "headline": "Tesla Says Its Lithium Refinery Is Now Making “Battery-Grade Lithium.” That’s a Problem for Albemarle",
-      "detail": "Source: TIKR",
-      "sentiment": "negative",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/3e2c452ecd96b2e3ada3310a3d446dae",
-      "timestamp": "2026-12-09T17:50:36Z"
     },
     {
       "type": "NEWS",
@@ -147,6 +116,15 @@
       "sentiment": "negative",
       "thumbnail": "https://media.zenfs.com/en/the_independent_577/e576bba71cc50802eb92792bcb211519.jpg",
       "timestamp": "2026-12-10T06:39:13Z"
+    },
+    {
+      "type": "VOLUME SPIKE",
+      "severity": "medium",
+      "ticker": "INA",
+      "exchange": "ASX",
+      "headline": "2.1x average volume detected",
+      "detail": "Volume: 9,828,312 vs 20-day avg: 4,582,533 | Price down 21.2%",
+      "timestamp": "2026-12-10T23:47:00.920904+00:00"
     },
     {
       "type": "INSIDER_BUY",
@@ -354,61 +332,6 @@
       "headline": "Wiseman (Rachel) (Independent Non-Executive Director) purchased 8,118 shares ($14,654)",
       "detail": "Purchase at price 1.81 per share.",
       "timestamp": "2026-12-02 00:00:00"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "JBH",
-      "exchange": "ASX",
-      "headline": "Australian Ethical Investment And 2 Other Australian Dividend Stocks",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/05b2f4551ab73ea67b15e17c10719313.jpg",
-      "timestamp": "2026-12-02T12:13:12Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "TWE",
-      "exchange": "ASX",
-      "headline": "Treasury Wine Estates appoints investor Goudet to board",
-      "detail": "Source: Just Drinks",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/just_drinks_442/effcd89464f94fca2d62644e27fe8703.jpg",
-      "timestamp": "2026-12-02T13:01:18Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "STO",
-      "exchange": "ASX",
-      "headline": "Santos (ASX:STO) Shares Look Overvalued Even After MidOcean Interest",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/b21972f90d07f1bd1c37f988bf08e67d.jpg",
-      "timestamp": "2026-12-02T17:13:37Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "ARB",
-      "exchange": "ASX",
-      "headline": "ARB (ASX:ARB) Shares Could Still Trade Below Fair Value",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/d295619ca4385708381c7a943909baae.jpg",
-      "timestamp": "2026-12-02T18:11:14Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "RSG",
-      "exchange": "ASX",
-      "headline": "Our Pick Of The Best Australian Growth Stocks In December 2026",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/e534ebe600797f5d6213f823dd0fd425.jpg",
-      "timestamp": "2026-12-02T19:17:55Z"
     },
     {
       "type": "INSIDER_BUY",
@@ -1003,29 +926,7 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "BHP",
-      "exchange": "ASX",
-      "headline": "BHP awards engineering contract to Worley for Australian assets",
-      "detail": "Source: Mining Technology",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/mining_technology_700/d9d58ff2eabfd2a6ad64fdf993d6c97e.jpg",
-      "timestamp": "2026-12-08T13:20:05Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "ARB",
-      "exchange": "ASX",
-      "headline": "Macquarie Group And 2 Other Australian Dividend Stocks To Watch",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/2783699b56e864bbcd8d785d9a878bd0.jpg",
-      "timestamp": "2026-12-08T14:11:47Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "BHP",
       "exchange": "ASX",
       "headline": "Macquarie Group And 2 Other Australian Dividend Stocks To Watch",
       "detail": "Source: Simply Wall St.",
@@ -1234,17 +1135,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "BHP",
-      "exchange": "ASX",
-      "headline": "Which ETFs Best Capture China’s Gold Buying Without Just Chasing Bullion?",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/05b2f4551ab73ea67b15e17c10719313.jpg",
-      "timestamp": "2026-12-09T17:14:12Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "HVN",
       "exchange": "ASX",
       "headline": "Top 3 Australian Penny Stocks To Watch In December 2026",
@@ -1274,6 +1164,28 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/2b74acdf1217cc63befaad7f3c06b455.jpg",
       "timestamp": "2026-12-09T17:16:34Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "BPT",
+      "exchange": "ASX",
+      "headline": "Beach Bolsters Taroom Trough Position as Santos Exits Southern Part",
+      "detail": "Source: Rigzone.com",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "timestamp": "2026-12-09T17:49:42Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "STO",
+      "exchange": "ASX",
+      "headline": "Beach Bolsters Taroom Trough Position as Santos Exits Southern Part",
+      "detail": "Source: Rigzone.com",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "timestamp": "2026-12-09T17:49:42Z"
     },
     {
       "type": "NEWS",
@@ -1344,17 +1256,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "RIO",
-      "exchange": "ASX",
-      "headline": "Basic Materials Roundup: Market Talk",
-      "detail": "Source: The Wall Street Journal",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/wsj.com/2fbd7c1371a5bd5fec7fd0f7047a3632.jpg_up.jpg",
-      "timestamp": "2026-12-09T21:53:00Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "PNI",
       "exchange": "ASX",
       "headline": "3 Australian Founder Led Stocks With Earnings Growth Over 29%",
@@ -1410,17 +1311,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "RIO",
-      "exchange": "ASX",
-      "headline": "Franco Nevada (TSX:FNV) Stock May Trade At A Discount As Its 171% Run Continues",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/458559082245f3e3e142761485ce89d1.jpg",
-      "timestamp": "2026-12-10T08:10:23Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "RMD",
       "exchange": "ASX",
       "headline": "3 Cash Flow Stocks With Up To 48% Discount To Fair Value",
@@ -1428,6 +1318,193 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1a75f8118a94cc749e08180b97df6af0.jpg",
       "timestamp": "2026-12-10T08:13:37Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "ILU",
+      "exchange": "ASX",
+      "headline": "VHM advances Goschen with major offtake deals and international funding backing",
+      "detail": "Source: Proactive",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/proactive_video_751/70cf72c3403a4ff904afbf280924f61a.jpg",
+      "timestamp": "2026-12-10T10:05:36Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "BHP",
+      "exchange": "ASX",
+      "headline": "5 Copper Stocks to Watch as Power Grid Demand Shapes the 2027 Outlook",
+      "detail": "Source: Zacks",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/8c0875a4bf57e5d529599ec96b8edb27.jpg_up.jpg",
+      "timestamp": "2026-12-10T13:29:00Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "BHP",
+      "exchange": "ASX",
+      "headline": "The Landlords of the Gold Rush: How Royalty Companies Collect on Gold Without Running a Single Mine",
+      "detail": "Source: 24/7 Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/e570dafefabb47f702193f1da796398f.jpg",
+      "timestamp": "2026-12-10T15:00:48Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "RIO",
+      "exchange": "ASX",
+      "headline": "The Landlords of the Gold Rush: How Royalty Companies Collect on Gold Without Running a Single Mine",
+      "detail": "Source: 24/7 Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/e570dafefabb47f702193f1da796398f.jpg",
+      "timestamp": "2026-12-10T15:00:48Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "BHP",
+      "exchange": "ASX",
+      "headline": "The Iron Ore and Copper Inside Every Skyscraper and Wire: $90,000 Across These 3 Mining Giants Pays More Than $4,800 a Year",
+      "detail": "Source: 24/7 Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/a1932b613fc1755f7b78e10c089da48e.jpg",
+      "timestamp": "2026-12-10T15:37:22Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "RIO",
+      "exchange": "ASX",
+      "headline": "The Iron Ore and Copper Inside Every Skyscraper and Wire: $90,000 Across These 3 Mining Giants Pays More Than $4,800 a Year",
+      "detail": "Source: 24/7 Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/a1932b613fc1755f7b78e10c089da48e.jpg",
+      "timestamp": "2026-12-10T15:37:22Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "RSG",
+      "exchange": "ASX",
+      "headline": "Supply Network And 2 Other Australian Quality Stocks To Watch",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/0ab87db46e0e86db9494549e2252b5e4.jpg",
+      "timestamp": "2026-12-10T16:11:40Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "JBH",
+      "exchange": "ASX",
+      "headline": "Supply Network And 2 Other Australian Quality Stocks To Watch",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/0ab87db46e0e86db9494549e2252b5e4.jpg",
+      "timestamp": "2026-12-10T16:11:40Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "PMV",
+      "exchange": "ASX",
+      "headline": "Australian Stock Market Today: ASX Futures Drop On Softer US CPI And Vol Spike",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/b2fc1054c8c4ceaedb1eb91bb340fb9b.jpg",
+      "timestamp": "2026-12-10T21:09:49Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "XRO",
+      "exchange": "ASX",
+      "headline": "Australian Stock Market Today: ASX Futures Drop On Softer US CPI And Vol Spike",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/b2fc1054c8c4ceaedb1eb91bb340fb9b.jpg",
+      "timestamp": "2026-12-10T21:09:49Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "RIO",
+      "exchange": "ASX",
+      "headline": "Basic Materials Roundup: Market Talk",
+      "detail": "Source: The Wall Street Journal",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/wsj.com/2fbd7c1371a5bd5fec7fd0f7047a3632.jpg_up.jpg",
+      "timestamp": "2026-12-10T21:52:00Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "CQR",
+      "exchange": "ASX",
+      "headline": "Charter Hall Retail REIT (ASX:CQR) Shares Look Reasonable Against Cash Flow",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/f5a210760908d97935771220324a42ed.jpg",
+      "timestamp": "2026-12-10T23:16:17Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "MND",
+      "exchange": "ASX",
+      "headline": "Monadelphous Group (ASX:MND) Shares Could Look Stretched Against Cash Flow Expectations",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/67b2b004d6b6fbb0c05d4d086193e833.jpg",
+      "timestamp": "2026-12-10T23:17:02Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "RSG",
+      "exchange": "ASX",
+      "headline": "Emerald Resources Stock And 2 Australian Defensive Stocks",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/a804a82b740daf6b6ceae753a2922fc3.jpg",
+      "timestamp": "2026-12-10T23:20:51Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "MND",
+      "exchange": "ASX",
+      "headline": "Emerald Resources Stock And 2 Australian Defensive Stocks",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/a804a82b740daf6b6ceae753a2922fc3.jpg",
+      "timestamp": "2026-12-10T23:20:51Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "SCG",
+      "exchange": "ASX",
+      "headline": "Scentre Group (ASX:SCG) Shares Could Be 25% Below Fair Value",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/f5a210760908d97935771220324a42ed.jpg",
+      "timestamp": "2026-12-10T23:22:18Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "AUB",
+      "exchange": "ASX",
+      "headline": "Is AUB Group (ASX:AUB) Already Priced For Its Capital Returns?",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/a8efa0136d067f130df51c04f68fa4dd.jpg",
+      "timestamp": "2026-12-10T23:23:18Z"
     }
   ]
 }

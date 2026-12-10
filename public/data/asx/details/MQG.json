@@ -1,9 +1,9 @@
 {
   "ticker": "MQG",
   "name": "MACQ GROUP FPO [MQG]",
-  "price": 238.79,
-  "valuationScore": 2.2,
-  "marketCap": "91.0B",
+  "price": 233.2,
+  "valuationScore": 2.1,
+  "marketCap": "88.9B",
   "sector": "Financials",
   "domain": "macquarie.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 238.79
+      "price": 233.2
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 24.59,
-      "threshold": 16.44,
-      "label": "24.6x vs 16.4x sector"
+      "value": 24.02,
+      "threshold": 16.26,
+      "label": "24.0x vs 16.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.53,
+      "value": 2.47,
       "threshold": 1.5,
-      "label": "2.53x vs 1.5x"
+      "label": "2.47x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.45,
-      "threshold": 24.59,
-      "label": "Fwd 19.4x vs Trail 24.6x"
+      "value": 18.99,
+      "threshold": 24.02,
+      "label": "Fwd 19.0x vs Trail 24.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.88,
+      "value": 0.86,
       "threshold": 0.5,
-      "label": "P/S 5.1x ÷ Growth 5.8% = 0.88"
+      "label": "P/S 5.0x ÷ Growth 5.8% = 0.86"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 24.59,
-    "sectorPe": 19.34,
-    "pb": 2.53,
-    "ps": 5.12,
+    "pe": 24.02,
+    "sectorPe": 19.13,
+    "pb": 2.47,
+    "ps": 5.0,
     "evEbitda": null,
     "fcfYield": null,
-    "forwardPe": 19.45,
+    "forwardPe": 18.99,
     "dividendYield": 3.43,
     "revenueGrowth": 5.8,
     "profitMargin": 21.12,
