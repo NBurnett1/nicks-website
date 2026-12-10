@@ -1,9 +1,9 @@
 {
   "ticker": "NXT",
   "name": "NEXTDC FPO [NXT]",
-  "price": 10.37,
-  "valuationScore": 48.3,
-  "marketCap": "7.9B",
+  "price": 12.1,
+  "valuationScore": 43.3,
+  "marketCap": "9.2B",
   "sector": "Technology",
   "domain": "nextdc.com",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-13",
-      "price": 10.37
+      "price": 12.1
     }
   ],
-  "testsPassed": 2,
+  "testsPassed": 1,
   "grade": "D",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 86.42,
-      "threshold": 43.41,
-      "label": "86.4x vs 43.4x sector"
+      "value": 100.83,
+      "threshold": 42.95,
+      "label": "100.8x vs 43.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
-      "passed": true,
-      "value": 1.29,
+      "passed": false,
+      "value": 1.51,
       "threshold": 1.5,
-      "label": "1.29x vs 1.5x"
+      "label": "1.51x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -21.84,
+      "value": -18.71,
       "threshold": 5.0,
-      "label": "-21.8% vs 5%"
+      "label": "-18.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": -34.99,
-      "threshold": 86.42,
+      "value": -38.62,
+      "threshold": 100.83,
       "label": "Insufficient data"
     },
     "profitabilityCheck": {
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.82,
+      "value": 0.96,
       "threshold": 0.5,
-      "label": "P/S 15.9x ÷ Growth 19.4% = 0.82"
+      "label": "P/S 18.5x ÷ Growth 19.4% = 0.96"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 86.42,
-    "sectorPe": 51.06,
-    "pb": 1.29,
-    "ps": 15.89,
+    "pe": 100.83,
+    "sectorPe": 50.53,
+    "pb": 1.51,
+    "ps": 18.54,
     "evEbitda": 54.84,
-    "fcfYield": -21.84,
-    "forwardPe": -34.99,
+    "fcfYield": -18.71,
+    "forwardPe": -38.62,
     "dividendYield": 0.0,
     "revenueGrowth": 19.4,
     "profitMargin": 16.53,

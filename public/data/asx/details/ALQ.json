@@ -1,8 +1,8 @@
 {
   "ticker": "ALQ",
   "name": "ALS FPO [ALQ]",
-  "price": 17.44,
-  "valuationScore": 2.3,
+  "price": 17.6,
+  "valuationScore": 2.5,
   "marketCap": "8.9B",
   "sector": "Industrials",
   "domain": "alsglobal.com",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 17.44
+      "price": 17.6
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 18.55,
-      "threshold": 18.99,
-      "label": "18.6x vs 19.0x sector"
+      "value": 18.72,
+      "threshold": 19.15,
+      "label": "18.7x vs 19.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.81,
+      "value": 4.85,
       "threshold": 1.5,
-      "label": "4.81x vs 1.5x"
+      "label": "4.85x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.14,
+      "value": 3.11,
       "threshold": 5.0,
       "label": "3.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 18.34,
-      "threshold": 18.55,
-      "label": "Fwd 18.3x vs Trail 18.6x"
+      "value": 18.51,
+      "threshold": 18.72,
+      "label": "Fwd 18.5x vs Trail 18.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.77,
+      "value": 0.78,
       "threshold": 0.5,
-      "label": "P/S 2.6x ÷ Growth 3.4% = 0.77"
+      "label": "P/S 2.6x ÷ Growth 3.4% = 0.78"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 18.55,
-    "sectorPe": 22.34,
-    "pb": 4.81,
-    "ps": 2.62,
+    "pe": 18.72,
+    "sectorPe": 22.53,
+    "pb": 4.85,
+    "ps": 2.65,
     "evEbitda": 13.66,
-    "fcfYield": 3.14,
-    "forwardPe": 18.34,
-    "dividendYield": 2.65,
+    "fcfYield": 3.11,
+    "forwardPe": 18.51,
+    "dividendYield": 2.67,
     "revenueGrowth": 3.4,
     "profitMargin": 14.06,
     "operatingMargin": 18.41,

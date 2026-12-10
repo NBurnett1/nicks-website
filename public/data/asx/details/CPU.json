@@ -1,9 +1,9 @@
 {
   "ticker": "CPU",
   "name": "CSHARE FPO [CPU]",
-  "price": 50.13,
-  "valuationScore": 12.3,
-  "marketCap": "—",
+  "price": 49.46,
+  "valuationScore": 12.5,
+  "marketCap": "28.6B",
   "sector": "Financial Services",
   "domain": "computershare.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 50.13
+      "price": 49.46
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 31.73,
-      "threshold": 22.26,
-      "label": "31.7x vs 22.3x sector"
+      "value": 30.34,
+      "threshold": 22.38,
+      "label": "30.3x vs 22.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 8.92,
+      "value": 8.8,
       "threshold": 1.5,
-      "label": "8.92x vs 1.5x"
+      "label": "8.80x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -246,17 +246,17 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": null,
-      "value": null,
+      "passed": false,
+      "value": 2.52,
       "threshold": 5.0,
-      "label": "No FCF data"
+      "label": "2.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 21.15,
-      "threshold": 31.73,
-      "label": "Fwd 21.2x vs Trail 31.7x"
+      "value": 20.87,
+      "threshold": 30.34,
+      "label": "Fwd 20.9x vs Trail 30.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": null,
-      "value": null,
+      "passed": false,
+      "value": 1.99,
       "threshold": 0.5,
-      "label": "No P/S or growth data"
+      "label": "P/S 8.8x ÷ Growth 4.4% = 1.99"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 31.73,
-    "sectorPe": 26.19,
-    "pb": 8.92,
-    "ps": null,
+    "pe": 30.34,
+    "sectorPe": 26.33,
+    "pb": 8.8,
+    "ps": 8.75,
     "evEbitda": 27.23,
-    "fcfYield": null,
-    "forwardPe": 21.15,
-    "dividendYield": 2.61,
+    "fcfYield": 2.52,
+    "forwardPe": 20.87,
+    "dividendYield": 2.59,
     "revenueGrowth": 4.4,
     "profitMargin": 18.93,
     "operatingMargin": 28.48,

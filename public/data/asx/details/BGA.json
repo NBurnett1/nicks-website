@@ -1,8 +1,8 @@
 {
   "ticker": "BGA",
   "name": "BEGA FPO [BGA]",
-  "price": 6.79,
-  "valuationScore": 2.3,
+  "price": 6.75,
+  "valuationScore": 2.6,
   "marketCap": "2.1B",
   "sector": "Consumer Staples",
   "domain": "begagroup.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-13",
-      "price": 6.79
+      "price": 6.75
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 37.72,
-      "threshold": 23.59,
-      "label": "37.7x vs 23.6x sector"
+      "value": 37.5,
+      "threshold": 23.36,
+      "label": "37.5x vs 23.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.08,
+      "value": 2.07,
       "threshold": 1.5,
-      "label": "2.08x vs 1.5x"
+      "label": "2.07x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 1.53,
+      "value": 1.54,
       "threshold": 5.0,
       "label": "1.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 22.71,
-      "threshold": 37.72,
-      "label": "Fwd 22.7x vs Trail 37.7x"
+      "value": 22.57,
+      "threshold": 37.5,
+      "label": "Fwd 22.6x vs Trail 37.5x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.07,
       "threshold": 0.5,
-      "label": "P/S 0.6x ÷ Growth 8.3% = 0.07"
+      "label": "P/S 0.5x ÷ Growth 8.3% = 0.07"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 37.72,
-    "sectorPe": 27.75,
-    "pb": 2.08,
+    "pe": 37.5,
+    "sectorPe": 27.48,
+    "pb": 2.07,
     "ps": 0.55,
     "evEbitda": 13.53,
-    "fcfYield": 1.53,
-    "forwardPe": 22.71,
-    "dividendYield": 2.19,
+    "fcfYield": 1.54,
+    "forwardPe": 22.57,
+    "dividendYield": 2.21,
     "revenueGrowth": 8.3,
     "profitMargin": 1.45,
     "operatingMargin": 3.3,
