@@ -1,9 +1,9 @@
 {
   "ticker": "PRU",
   "name": "PERSEUS FPO [PRU]",
-  "price": 6.73,
+  "price": 6.66,
   "valuationScore": 1.1,
-  "marketCap": "8.9B",
+  "marketCap": "8.8B",
   "sector": "Basic Materials",
   "domain": "perseusmining.com",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-13",
-      "price": 6.73
+      "price": 6.66
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 4,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
-      "value": 14.32,
-      "threshold": 14.33,
-      "label": "14.3x vs 14.3x sector"
+      "passed": false,
+      "value": 14.17,
+      "threshold": 14.1,
+      "label": "14.2x vs 14.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.73,
+      "value": 2.7,
       "threshold": 1.5,
-      "label": "2.73x vs 1.5x"
+      "label": "2.70x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 1.61,
+      "value": 1.63,
       "threshold": 5.0,
       "label": "1.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 7.98,
-      "threshold": 14.32,
-      "label": "Fwd 8.0x vs Trail 14.3x"
+      "value": 7.9,
+      "threshold": 14.17,
+      "label": "Fwd 7.9x vs Trail 14.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.19,
       "threshold": 0.5,
-      "label": "P/S 6.0x ÷ Growth 31.4% = 0.19"
+      "label": "P/S 5.9x ÷ Growth 31.4% = 0.19"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 14.32,
-    "sectorPe": 16.86,
-    "pb": 2.73,
-    "ps": 6.0,
+    "pe": 14.17,
+    "sectorPe": 16.58,
+    "pb": 2.7,
+    "ps": 5.94,
     "evEbitda": 10.27,
-    "fcfYield": 1.61,
-    "forwardPe": 7.98,
-    "dividendYield": 2.04,
+    "fcfYield": 1.63,
+    "forwardPe": 7.9,
+    "dividendYield": 2.01,
     "revenueGrowth": 31.4,
     "profitMargin": 28.86,
     "operatingMargin": 47.96,
