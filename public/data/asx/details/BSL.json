@@ -2,8 +2,8 @@
   "ticker": "BSL",
   "name": "BLUESCOPE FPO [BSL]",
   "price": 32.88,
-  "valuationScore": 1.4,
-  "marketCap": "14.4B",
+  "valuationScore": -0.1,
+  "marketCap": "—",
   "sector": "Basic Materials",
   "domain": "bluescope.com",
   "chartData": [
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 18.58,
-      "threshold": 14.69,
-      "label": "18.6x vs 14.7x sector"
+      "value": 18.17,
+      "threshold": 14.15,
+      "label": "18.2x vs 14.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -246,17 +246,17 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": false,
-      "value": 0.76,
+      "passed": null,
+      "value": null,
       "threshold": 5.0,
-      "label": "0.8% vs 5%"
+      "label": "No FCF data"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
       "value": 11.69,
-      "threshold": 18.58,
-      "label": "Fwd 11.7x vs Trail 18.6x"
+      "threshold": 18.17,
+      "label": "Fwd 11.7x vs Trail 18.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 1.44,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 0.9x ÷ Growth 0.6% = 1.44"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 18.58,
-    "sectorPe": 17.29,
+    "pe": 18.17,
+    "sectorPe": 16.65,
     "pb": 1.4,
-    "ps": 0.86,
+    "ps": null,
     "evEbitda": 9.42,
-    "fcfYield": 0.76,
+    "fcfYield": null,
     "forwardPe": 11.69,
-    "dividendYield": 3.87,
+    "dividendYield": 3.95,
     "revenueGrowth": 0.6,
     "profitMargin": 4.81,
     "operatingMargin": 6.57,
