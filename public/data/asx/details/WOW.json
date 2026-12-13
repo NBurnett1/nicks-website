@@ -3,7 +3,7 @@
   "name": "WOOLWORTHS FPO [WOW]",
   "price": 39.17,
   "valuationScore": 10.4,
-  "marketCap": "—",
+  "marketCap": "47.9B",
   "sector": "Consumer Staples",
   "domain": "woolworthsgroup.com.au",
   "chartData": [
@@ -220,8 +220,8 @@
       "price": 39.17
     }
   ],
-  "testsPassed": 2,
-  "grade": "D",
+  "testsPassed": 3,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
@@ -246,10 +246,10 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": null,
-      "value": null,
+      "passed": false,
+      "value": 4.52,
       "threshold": 5.0,
-      "label": "No FCF data"
+      "label": "4.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": null,
-      "value": null,
+      "passed": true,
+      "value": 0.18,
       "threshold": 0.5,
-      "label": "No P/S or growth data"
+      "label": "P/S 0.7x ÷ Growth 3.8% = 0.18"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -284,9 +284,9 @@
     "pe": 42.58,
     "sectorPe": 27.51,
     "pb": 9.96,
-    "ps": null,
+    "ps": 0.67,
     "evEbitda": 18.03,
-    "fcfYield": null,
+    "fcfYield": 4.52,
     "forwardPe": 24.28,
     "dividendYield": 2.48,
     "revenueGrowth": 3.8,
