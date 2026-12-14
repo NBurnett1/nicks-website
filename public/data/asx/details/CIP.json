@@ -2,15 +2,11 @@
   "ticker": "CIP",
   "name": "CEN I REIT ORD UNITS [CIP]",
   "price": 2.92,
-  "valuationScore": 2.3,
+  "valuationScore": 2.2,
   "marketCap": "1.8B",
   "sector": "Real Estate",
   "domain": "centuria.com.au",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 3.17
-    },
     {
       "date": "2025-12-21",
       "price": 3.17
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 2.92
+    },
+    {
+      "date": "2026-12-20",
+      "price": 2.92
     }
   ],
   "testsPassed": 2,
@@ -227,8 +227,8 @@
       "name": "P/E Discount",
       "passed": false,
       "value": 11.23,
-      "threshold": 8.77,
-      "label": "11.2x vs 8.8x sector"
+      "threshold": 8.94,
+      "label": "11.2x vs 8.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -282,7 +282,7 @@
   },
   "metrics": {
     "pe": 11.23,
-    "sectorPe": 10.32,
+    "sectorPe": 10.51,
     "pb": 0.73,
     "ps": 7.11,
     "evEbitda": null,

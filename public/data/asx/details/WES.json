@@ -1,16 +1,12 @@
 {
   "ticker": "WES",
   "name": "WESFARMER FPO [WES]",
-  "price": 73.33,
+  "price": 73.87,
   "valuationScore": 15.8,
-  "marketCap": "83.3B",
+  "marketCap": "83.9B",
   "sector": "Consumer Discretionary",
   "domain": "wesfarmers.com.au",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 78.42
-    },
     {
       "date": "2025-12-21",
       "price": 78.81
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 73.33
+    },
+    {
+      "date": "2026-12-20",
+      "price": 73.87
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 28.98,
-      "threshold": 13.35,
-      "label": "29.0x vs 13.3x sector"
+      "value": 29.2,
+      "threshold": 13.5,
+      "label": "29.2x vs 13.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 10.44,
+      "value": 10.51,
       "threshold": 1.5,
-      "label": "10.44x vs 1.5x"
+      "label": "10.51x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.31,
+      "value": 4.27,
       "threshold": 5.0,
       "label": "4.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 25.47,
-      "threshold": 28.98,
-      "label": "Fwd 25.5x vs Trail 29.0x"
+      "value": 25.66,
+      "threshold": 29.2,
+      "label": "Fwd 25.7x vs Trail 29.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.46,
+      "value": 0.47,
       "threshold": 0.5,
-      "label": "P/S 1.8x ÷ Growth 3.8% = 0.46"
+      "label": "P/S 1.8x ÷ Growth 3.8% = 0.47"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 28.98,
-    "sectorPe": 15.71,
-    "pb": 10.44,
-    "ps": 1.76,
+    "pe": 29.2,
+    "sectorPe": 15.89,
+    "pb": 10.51,
+    "ps": 1.77,
     "evEbitda": 19.84,
-    "fcfYield": 4.31,
-    "forwardPe": 25.47,
+    "fcfYield": 4.27,
+    "forwardPe": 25.66,
     "dividendYield": 3.03,
     "revenueGrowth": 3.8,
     "profitMargin": 6.08,

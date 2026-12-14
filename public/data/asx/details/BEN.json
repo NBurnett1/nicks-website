@@ -2,15 +2,11 @@
   "ticker": "BEN",
   "name": "BEN ADE BK FPO [BEN]",
   "price": 10.31,
-  "valuationScore": -2.1,
+  "valuationScore": -2.0,
   "marketCap": "6.0B",
   "sector": "Financials",
   "domain": "bendigoadelaide.com.au",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 9.85
-    },
     {
       "date": "2025-12-21",
       "price": 9.68
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 10.31
+    },
+    {
+      "date": "2026-12-20",
+      "price": 10.31
     }
   ],
   "testsPassed": 3,
@@ -227,8 +227,8 @@
       "name": "P/E Discount",
       "passed": false,
       "value": 16.37,
-      "threshold": 16.01,
-      "label": "16.4x vs 16.0x sector"
+      "threshold": 15.76,
+      "label": "16.4x vs 15.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -282,7 +282,7 @@
   },
   "metrics": {
     "pe": 16.37,
-    "sectorPe": 18.83,
+    "sectorPe": 18.54,
     "pb": 0.88,
     "ps": 3.05,
     "evEbitda": null,

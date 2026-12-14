@@ -1,16 +1,12 @@
 {
   "ticker": "PRU",
   "name": "PERSEUS FPO [PRU]",
-  "price": 6.66,
-  "valuationScore": 0.8,
-  "marketCap": "8.8B",
+  "price": 6.5,
+  "valuationScore": 2.3,
+  "marketCap": "8.6B",
   "sector": "Basic Materials",
   "domain": "perseusmining.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 5.32
-    },
     {
       "date": "2025-12-21",
       "price": 5.43
@@ -218,24 +214,28 @@
     {
       "date": "2026-12-13",
       "price": 6.66
+    },
+    {
+      "date": "2026-12-20",
+      "price": 6.5
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 6,
+  "grade": "A",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": false,
-      "value": 14.17,
-      "threshold": 14.1,
-      "label": "14.2x vs 14.1x sector"
+      "passed": true,
+      "value": 13.83,
+      "threshold": 14.13,
+      "label": "13.8x vs 14.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.7,
+      "value": 2.64,
       "threshold": 1.5,
-      "label": "2.70x vs 1.5x"
+      "label": "2.64x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 1.63,
+      "value": 1.67,
       "threshold": 5.0,
-      "label": "1.6% vs 5%"
+      "label": "1.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 7.9,
-      "threshold": 14.17,
-      "label": "Fwd 7.9x vs Trail 14.2x"
+      "value": 7.71,
+      "threshold": 13.83,
+      "label": "Fwd 7.7x vs Trail 13.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.19,
+      "value": 0.18,
       "threshold": 0.5,
-      "label": "P/S 5.9x ÷ Growth 31.4% = 0.19"
+      "label": "P/S 5.8x ÷ Growth 31.4% = 0.18"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 14.17,
-    "sectorPe": 16.58,
-    "pb": 2.7,
-    "ps": 5.94,
+    "pe": 13.83,
+    "sectorPe": 16.63,
+    "pb": 2.64,
+    "ps": 5.79,
     "evEbitda": 9.76,
-    "fcfYield": 1.63,
-    "forwardPe": 7.9,
+    "fcfYield": 1.67,
+    "forwardPe": 7.71,
     "dividendYield": 2.1,
     "revenueGrowth": 31.4,
     "profitMargin": 28.86,

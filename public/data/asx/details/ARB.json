@@ -1,16 +1,12 @@
 {
   "ticker": "ARB",
   "name": "ARB CORP FPO [ARB]",
-  "price": 17.7,
-  "valuationScore": -0.2,
+  "price": 17.95,
+  "valuationScore": -0.1,
   "marketCap": "1.5B",
   "sector": "Consumer Discretionary",
   "domain": "arb.com.au",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 30.5
-    },
     {
       "date": "2025-12-21",
       "price": 30.46
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 17.7
+    },
+    {
+      "date": "2026-12-20",
+      "price": 17.95
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 15.95,
-      "threshold": 13.35,
-      "label": "15.9x vs 13.3x sector"
+      "value": 16.17,
+      "threshold": 13.5,
+      "label": "16.2x vs 13.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.0,
+      "value": 2.02,
       "threshold": 1.5,
-      "label": "2.00x vs 1.5x"
+      "label": "2.02x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.33,
+      "value": 4.27,
       "threshold": 5.0,
       "label": "4.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.75,
-      "threshold": 15.95,
-      "label": "Fwd 14.8x vs Trail 15.9x"
+      "value": 14.96,
+      "threshold": 16.17,
+      "label": "Fwd 15.0x vs Trail 16.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 15.95,
-    "sectorPe": 15.71,
-    "pb": 2.0,
-    "ps": 2.1,
+    "pe": 16.17,
+    "sectorPe": 15.89,
+    "pb": 2.02,
+    "ps": 2.13,
     "evEbitda": 10.61,
-    "fcfYield": 4.33,
-    "forwardPe": 14.75,
+    "fcfYield": 4.27,
+    "forwardPe": 14.96,
     "dividendYield": 3.95,
     "revenueGrowth": -6.3,
     "profitMargin": 13.08,

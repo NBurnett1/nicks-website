@@ -1,16 +1,12 @@
 {
   "ticker": "RIO",
   "name": "RIO TINTO FPO [RIO]",
-  "price": 146.92,
+  "price": 147.68,
   "valuationScore": 2.4,
-  "marketCap": "239.0B",
+  "marketCap": "240.2B",
   "sector": "Materials",
   "domain": "riotinto.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 137.85
-    },
     {
       "date": "2025-12-21",
       "price": 137.53
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 146.92
+    },
+    {
+      "date": "2026-12-20",
+      "price": 147.68
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.48,
-      "threshold": 15.3,
-      "label": "13.5x vs 15.3x sector"
+      "value": 13.55,
+      "threshold": 15.42,
+      "label": "13.5x vs 15.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.56,
+      "value": 2.58,
       "threshold": 1.5,
-      "label": "2.56x vs 1.5x"
+      "label": "2.58x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,8 +254,8 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 13.57,
-      "threshold": 13.48,
+      "value": 13.64,
+      "threshold": 13.55,
       "label": "Fwd 13.6x vs Trail 13.5x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 13.48,
-    "sectorPe": 18.0,
-    "pb": 2.56,
-    "ps": 3.87,
+    "pe": 13.55,
+    "sectorPe": 18.15,
+    "pb": 2.58,
+    "ps": 3.89,
     "evEbitda": 11.28,
     "fcfYield": 1.5,
-    "forwardPe": 13.57,
+    "forwardPe": 13.64,
     "dividendYield": 4.52,
     "revenueGrowth": 15.5,
     "profitMargin": 19.58,

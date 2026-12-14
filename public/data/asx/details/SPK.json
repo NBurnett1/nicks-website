@@ -1,16 +1,12 @@
 {
   "ticker": "SPK",
   "name": "SPARK NZ FPO NZX [SPK]",
-  "price": 1.84,
-  "valuationScore": -22.1,
+  "price": 1.85,
+  "valuationScore": -22.0,
   "marketCap": "3.5B",
   "sector": "Communication Services",
   "domain": "sparknz.co.nz",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 1.84
-    },
     {
       "date": "2025-12-21",
       "price": 1.82
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 1.84
+    },
+    {
+      "date": "2026-12-20",
+      "price": 1.85
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.36,
-      "threshold": 35.0,
+      "value": 8.41,
+      "threshold": 35.02,
       "label": "8.4x vs 35.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.6,
+      "value": 2.62,
       "threshold": 1.5,
-      "label": "2.60x vs 1.5x"
+      "label": "2.62x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 27.96,
+      "value": 27.81,
       "threshold": 5.0,
-      "label": "28.0% vs 5%"
+      "label": "27.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 15.55,
-      "threshold": 8.36,
-      "label": "Fwd 15.5x vs Trail 8.4x"
+      "value": 15.63,
+      "threshold": 8.41,
+      "label": "Fwd 15.6x vs Trail 8.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.36,
-    "sectorPe": 41.18,
-    "pb": 2.6,
-    "ps": 0.88,
+    "pe": 8.41,
+    "sectorPe": 41.2,
+    "pb": 2.62,
+    "ps": 0.89,
     "evEbitda": 5.23,
-    "fcfYield": 27.96,
-    "forwardPe": 15.55,
+    "fcfYield": 27.81,
+    "forwardPe": 15.63,
     "dividendYield": 6.61,
     "revenueGrowth": null,
     "profitMargin": 12.64,

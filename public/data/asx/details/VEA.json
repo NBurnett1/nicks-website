@@ -1,16 +1,12 @@
 {
   "ticker": "VEA",
   "name": "VIVA E GRP FPO [VEA]",
-  "price": 2.52,
-  "valuationScore": -36.1,
-  "marketCap": "4.2B",
+  "price": 2.49,
+  "valuationScore": -7.6,
+  "marketCap": "4.1B",
   "sector": "Energy",
   "domain": "vivaenergy.com.au",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 2.09
-    },
     {
       "date": "2025-12-21",
       "price": 1.98
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 2.52
+    },
+    {
+      "date": "2026-12-20",
+      "price": 2.49
     }
   ],
   "testsPassed": 5,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 19.38,
-      "threshold": 17.84,
-      "label": "19.4x vs 17.8x sector"
+      "value": 19.15,
+      "threshold": 17.73,
+      "label": "19.2x vs 17.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.23,
+      "value": 2.21,
       "threshold": 1.5,
-      "label": "2.23x vs 1.5x"
+      "label": "2.21x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 12.86,
+      "value": 13.02,
       "threshold": 5.0,
-      "label": "12.9% vs 5%"
+      "label": "13.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 9.64,
-      "threshold": 19.38,
-      "label": "Fwd 9.6x vs Trail 19.4x"
+      "value": 9.52,
+      "threshold": 19.15,
+      "label": "Fwd 9.5x vs Trail 19.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 19.38,
-    "sectorPe": 20.99,
-    "pb": 2.23,
+    "pe": 19.15,
+    "sectorPe": 20.85,
+    "pb": 2.21,
     "ps": 0.14,
     "evEbitda": 6.38,
-    "fcfYield": 12.86,
-    "forwardPe": 9.64,
+    "fcfYield": 13.02,
+    "forwardPe": 9.52,
     "dividendYield": 6.13,
     "revenueGrowth": 10.2,
     "profitMargin": 0.75,

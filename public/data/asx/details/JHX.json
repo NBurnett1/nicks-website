@@ -1,16 +1,12 @@
 {
   "ticker": "JHX",
   "name": "J HARDIE CDI 1:1 [JHX]",
-  "price": 38.54,
-  "valuationScore": 14.5,
-  "marketCap": "22.4B",
+  "price": 39.49,
+  "valuationScore": 15.6,
+  "marketCap": "23.0B",
   "sector": "Basic Materials",
   "domain": "jameshardie.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 30.43
-    },
     {
       "date": "2025-12-21",
       "price": 30.12
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 38.54
+    },
+    {
+      "date": "2026-12-20",
+      "price": 39.49
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 45.88,
-      "threshold": 14.1,
-      "label": "45.9x vs 14.1x sector"
+      "value": 47.01,
+      "threshold": 14.13,
+      "label": "47.0x vs 14.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.34,
+      "value": 2.4,
       "threshold": 1.5,
-      "label": "2.34x vs 1.5x"
+      "label": "2.40x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 0.61,
+      "value": 0.59,
       "threshold": 5.0,
       "label": "0.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 17.8,
-      "threshold": 45.88,
-      "label": "Fwd 17.8x vs Trail 45.9x"
+      "value": 18.34,
+      "threshold": 47.01,
+      "label": "Fwd 18.3x vs Trail 47.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.17,
       "threshold": 0.5,
-      "label": "P/S 4.0x ÷ Growth 23.7% = 0.17"
+      "label": "P/S 4.1x ÷ Growth 23.7% = 0.17"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 45.88,
-    "sectorPe": 16.58,
-    "pb": 2.34,
-    "ps": 3.96,
+    "pe": 47.01,
+    "sectorPe": 16.63,
+    "pb": 2.4,
+    "ps": 4.06,
     "evEbitda": 16.7,
-    "fcfYield": 0.61,
-    "forwardPe": 17.8,
+    "fcfYield": 0.59,
+    "forwardPe": 18.34,
     "dividendYield": 0.0,
     "revenueGrowth": 23.7,
     "profitMargin": 6.22,

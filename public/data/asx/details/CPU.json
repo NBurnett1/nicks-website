@@ -1,16 +1,12 @@
 {
   "ticker": "CPU",
   "name": "CSHARE FPO [CPU]",
-  "price": 49.09,
-  "valuationScore": 12.5,
-  "marketCap": "28.4B",
+  "price": 48.51,
+  "valuationScore": 12.0,
+  "marketCap": "—",
   "sector": "Financial Services",
   "domain": "computershare.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 32.71
-    },
     {
       "date": "2025-12-21",
       "price": 33.15
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 49.09
+    },
+    {
+      "date": "2026-12-20",
+      "price": 48.51
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 30.12,
-      "threshold": 22.27,
-      "label": "30.1x vs 22.3x sector"
+      "value": 30.7,
+      "threshold": 22.09,
+      "label": "30.7x vs 22.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 8.74,
+      "value": 8.63,
       "threshold": 1.5,
-      "label": "8.74x vs 1.5x"
+      "label": "8.63x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -246,17 +246,17 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": false,
-      "value": 2.53,
+      "passed": null,
+      "value": null,
       "threshold": 5.0,
-      "label": "2.5% vs 5%"
+      "label": "No FCF data"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 20.71,
-      "threshold": 30.12,
-      "label": "Fwd 20.7x vs Trail 30.1x"
+      "value": 20.47,
+      "threshold": 30.7,
+      "label": "Fwd 20.5x vs Trail 30.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 1.97,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 8.7x ÷ Growth 4.4% = 1.97"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 30.12,
-    "sectorPe": 26.19,
-    "pb": 8.74,
-    "ps": 8.69,
+    "pe": 30.7,
+    "sectorPe": 25.98,
+    "pb": 8.63,
+    "ps": null,
     "evEbitda": 26.67,
-    "fcfYield": 2.53,
-    "forwardPe": 20.71,
+    "fcfYield": null,
+    "forwardPe": 20.47,
     "dividendYield": 2.65,
     "revenueGrowth": 4.4,
     "profitMargin": 18.93,

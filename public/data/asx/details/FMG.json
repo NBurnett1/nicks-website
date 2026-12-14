@@ -1,16 +1,12 @@
 {
   "ticker": "FMG",
   "name": "FORTESCUE FPO [FMG]",
-  "price": 13.69,
-  "valuationScore": -8.4,
-  "marketCap": "42.2B",
+  "price": 13.37,
+  "valuationScore": -8.7,
+  "marketCap": "41.2B",
   "sector": "Materials",
   "domain": "fortescue.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 21.73
-    },
     {
       "date": "2025-12-21",
       "price": 20.69
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 13.69
+    },
+    {
+      "date": "2026-12-20",
+      "price": 13.37
     }
   ],
   "testsPassed": 7,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 9.99,
-      "threshold": 15.3,
-      "label": "10.0x vs 15.3x sector"
+      "value": 9.76,
+      "threshold": 15.42,
+      "label": "9.8x vs 15.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.46,
+      "value": 1.42,
       "threshold": 1.5,
-      "label": "1.46x vs 1.5x"
+      "label": "1.42x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.52,
+      "value": 7.7,
       "threshold": 5.0,
-      "label": "7.5% vs 5%"
+      "label": "7.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 14.96,
-      "threshold": 9.99,
-      "label": "Fwd 15.0x vs Trail 10.0x"
+      "value": 14.75,
+      "threshold": 9.76,
+      "label": "Fwd 14.7x vs Trail 9.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.31,
       "threshold": 0.5,
-      "label": "P/S 2.5x ÷ Growth 7.9% = 0.31"
+      "label": "P/S 2.4x ÷ Growth 7.9% = 0.31"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 9.99,
-    "sectorPe": 18.0,
-    "pb": 1.46,
-    "ps": 2.48,
+    "pe": 9.76,
+    "sectorPe": 18.15,
+    "pb": 1.42,
+    "ps": 2.43,
     "evEbitda": 5.26,
-    "fcfYield": 7.52,
-    "forwardPe": 14.96,
+    "fcfYield": 7.7,
+    "forwardPe": 14.75,
     "dividendYield": 7.89,
     "revenueGrowth": 7.9,
     "profitMargin": 16.92,

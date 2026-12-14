@@ -1,16 +1,12 @@
 {
   "ticker": "SHL",
   "name": "SONIC HLTH FPO [SHL]",
-  "price": 22.13,
-  "valuationScore": -8.8,
-  "marketCap": "10.9B",
+  "price": 22.69,
+  "valuationScore": -8.9,
+  "marketCap": "11.2B",
   "sector": "Healthcare",
   "domain": "sonichealthcare.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 22.02
-    },
     {
       "date": "2025-12-21",
       "price": 21.44
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 22.13
+    },
+    {
+      "date": "2026-12-20",
+      "price": 22.69
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 17.99,
-      "threshold": 26.43,
-      "label": "18.0x vs 26.4x sector"
+      "value": 18.45,
+      "threshold": 26.83,
+      "label": "18.4x vs 26.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.31,
+      "value": 1.34,
       "threshold": 1.5,
-      "label": "1.31x vs 1.5x"
+      "label": "1.34x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.05,
+      "value": 6.88,
       "threshold": 5.0,
-      "label": "7.0% vs 5%"
+      "label": "6.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 16.82,
-      "threshold": 17.99,
-      "label": "Fwd 16.8x vs Trail 18.0x"
+      "value": 17.35,
+      "threshold": 18.45,
+      "label": "Fwd 17.3x vs Trail 18.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.11,
+      "value": 0.12,
       "threshold": 0.5,
-      "label": "P/S 1.0x ÷ Growth 8.9% = 0.11"
+      "label": "P/S 1.0x ÷ Growth 8.9% = 0.12"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 17.99,
-    "sectorPe": 31.09,
-    "pb": 1.31,
-    "ps": 1.01,
+    "pe": 18.45,
+    "sectorPe": 31.56,
+    "pb": 1.34,
+    "ps": 1.03,
     "evEbitda": 12.12,
-    "fcfYield": 7.05,
-    "forwardPe": 16.82,
+    "fcfYield": 6.88,
+    "forwardPe": 17.35,
     "dividendYield": 4.88,
     "revenueGrowth": 8.9,
     "profitMargin": 5.6,

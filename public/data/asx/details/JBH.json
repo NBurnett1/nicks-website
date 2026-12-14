@@ -1,16 +1,12 @@
 {
   "ticker": "JBH",
   "name": "JB HI-FI FPO [JBH]",
-  "price": 69.79,
+  "price": 69.74,
   "valuationScore": 0.6,
   "marketCap": "7.6B",
   "sector": "Consumer Discretionary",
   "domain": "jbhifi.com.au",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 87.87
-    },
     {
       "date": "2025-12-21",
       "price": 90.91
@@ -218,24 +214,28 @@
     {
       "date": "2026-12-13",
       "price": 69.79
+    },
+    {
+      "date": "2026-12-20",
+      "price": 69.74
     }
   ],
-  "testsPassed": 3,
+  "testsPassed": 4,
   "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 15.47,
-      "threshold": 13.35,
-      "label": "15.5x vs 13.3x sector"
+      "value": 15.6,
+      "threshold": 13.5,
+      "label": "15.6x vs 13.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.66,
+      "value": 4.65,
       "threshold": 1.5,
-      "label": "4.66x vs 1.5x"
+      "label": "4.65x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -253,10 +253,10 @@
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
-      "passed": false,
-      "value": 15.54,
-      "threshold": 15.47,
-      "label": "Fwd 15.5x vs Trail 15.5x"
+      "passed": true,
+      "value": 15.56,
+      "threshold": 15.6,
+      "label": "Fwd 15.6x vs Trail 15.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 15.47,
-    "sectorPe": 15.71,
-    "pb": 4.66,
+    "pe": 15.6,
+    "sectorPe": 15.89,
+    "pb": 4.65,
     "ps": 0.69,
     "evEbitda": 10.23,
     "fcfYield": 7.22,
-    "forwardPe": 15.54,
+    "forwardPe": 15.56,
     "dividendYield": 4.83,
     "revenueGrowth": 1.9,
     "profitMargin": 4.43,

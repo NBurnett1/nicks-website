@@ -2,15 +2,11 @@
   "ticker": "SLC",
   "name": "SUPERLOOP FPO [SLC]",
   "price": 2.22,
-  "valuationScore": 4.8,
+  "valuationScore": 4.7,
   "marketCap": "1.1B",
   "sector": "Communication Services",
   "domain": "superloop.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 2.57
-    },
     {
       "date": "2025-12-21",
       "price": 2.52
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 2.22
+    },
+    {
+      "date": "2026-12-20",
+      "price": 2.22
     }
   ],
   "testsPassed": 3,
@@ -227,7 +227,7 @@
       "name": "P/E Discount",
       "passed": false,
       "value": 74.0,
-      "threshold": 35.0,
+      "threshold": 35.02,
       "label": "74.0x vs 35.0x sector"
     },
     "pbBelowBook": {
@@ -282,7 +282,7 @@
   },
   "metrics": {
     "pe": 74.0,
-    "sectorPe": 41.18,
+    "sectorPe": 41.2,
     "pb": 2.78,
     "ps": 1.73,
     "evEbitda": 14.42,

@@ -1,16 +1,12 @@
 {
   "ticker": "NUF",
   "name": "NUFARM FPO [NUF]",
-  "price": 3.13,
-  "valuationScore": -29.6,
+  "price": 3.09,
+  "valuationScore": -13.2,
   "marketCap": "1.2B",
   "sector": "Basic Materials",
   "domain": "nufarm.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 2.2
-    },
     {
       "date": "2025-12-21",
       "price": 2.2
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 3.13
+    },
+    {
+      "date": "2026-12-20",
+      "price": 3.09
     }
   ],
   "testsPassed": 3,
@@ -233,9 +233,9 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.73,
+      "value": 0.72,
       "threshold": 1.5,
-      "label": "0.73x vs 1.5x"
+      "label": "0.72x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,14 +247,14 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 16.64,
+      "value": 16.86,
       "threshold": 5.0,
-      "label": "16.6% vs 5%"
+      "label": "16.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 14.69,
+      "value": 14.5,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 16.58,
-    "pb": 0.73,
+    "sectorPe": 16.63,
+    "pb": 0.72,
     "ps": 0.37,
     "evEbitda": 8.33,
-    "fcfYield": 16.64,
-    "forwardPe": 14.69,
+    "fcfYield": 16.86,
+    "forwardPe": 14.5,
     "dividendYield": 0.0,
     "revenueGrowth": -8.3,
     "profitMargin": -2.48,

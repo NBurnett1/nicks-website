@@ -1,16 +1,12 @@
 {
   "ticker": "WOR",
   "name": "WORLEY FPO [WOR]",
-  "price": 10.62,
-  "valuationScore": -24.8,
+  "price": 10.6,
+  "valuationScore": -4.4,
   "marketCap": "5.2B",
   "sector": "Energy",
   "domain": "worley.com",
   "chartData": [
-    {
-      "date": "2025-12-14",
-      "price": 11.97
-    },
     {
       "date": "2025-12-21",
       "price": 11.99
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-13",
       "price": 10.62
+    },
+    {
+      "date": "2026-12-20",
+      "price": 10.6
     }
   ],
   "testsPassed": 3,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 22.6,
-      "threshold": 17.84,
-      "label": "22.6x vs 17.8x sector"
+      "value": 22.55,
+      "threshold": 17.73,
+      "label": "22.6x vs 17.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 9.16,
+      "value": 9.18,
       "threshold": 5.0,
       "label": "9.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.97,
-      "threshold": 22.6,
+      "value": 11.99,
+      "threshold": 22.55,
       "label": "Fwd 12.0x vs Trail 22.6x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 22.6,
-    "sectorPe": 20.99,
+    "pe": 22.55,
+    "sectorPe": 20.85,
     "pb": 1.06,
     "ps": 0.48,
     "evEbitda": 11.72,
-    "fcfYield": 9.16,
-    "forwardPe": 11.97,
+    "fcfYield": 9.18,
+    "forwardPe": 11.99,
     "dividendYield": 4.71,
     "revenueGrowth": -7.9,
     "profitMargin": 2.22,
