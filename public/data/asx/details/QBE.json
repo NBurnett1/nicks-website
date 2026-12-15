@@ -1,9 +1,9 @@
 {
   "ticker": "QBE",
   "name": "QBE INSUR. FPO [QBE]",
-  "price": 27.57,
-  "valuationScore": -1.5,
-  "marketCap": "41.2B",
+  "price": 27.44,
+  "valuationScore": -1.4,
+  "marketCap": "41.0B",
   "sector": "Financials",
   "domain": "qbe.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 27.57
+      "price": 27.44
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.32,
-      "threshold": 15.72,
-      "label": "13.3x vs 15.7x sector"
+      "value": 13.0,
+      "threshold": 15.31,
+      "label": "13.0x vs 15.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.49,
+      "value": 2.48,
       "threshold": 1.5,
-      "label": "2.49x vs 1.5x"
+      "label": "2.48x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 8.36,
+      "value": 8.4,
       "threshold": 5.0,
       "label": "8.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.77,
-      "threshold": 13.32,
-      "label": "Fwd 12.8x vs Trail 13.3x"
+      "value": 12.71,
+      "threshold": 13.0,
+      "label": "Fwd 12.7x vs Trail 13.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.26,
+      "value": 0.25,
       "threshold": 0.5,
-      "label": "P/S 2.1x ÷ Growth 8.3% = 0.26"
+      "label": "P/S 2.1x ÷ Growth 8.3% = 0.25"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 13.32,
-    "sectorPe": 18.49,
-    "pb": 2.49,
-    "ps": 2.12,
+    "pe": 13.0,
+    "sectorPe": 18.01,
+    "pb": 2.48,
+    "ps": 2.11,
     "evEbitda": 12.39,
-    "fcfYield": 8.36,
-    "forwardPe": 12.77,
-    "dividendYield": 3.92,
+    "fcfYield": 8.4,
+    "forwardPe": 12.71,
+    "dividendYield": 4.01,
     "revenueGrowth": 8.3,
     "profitMargin": 11.15,
     "operatingMargin": 16.4,

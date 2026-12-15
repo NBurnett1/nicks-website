@@ -1,9 +1,9 @@
 {
   "ticker": "ANZ",
   "name": "ANZ GROUP FPO [ANZ]",
-  "price": 37.95,
-  "valuationScore": -0.9,
-  "marketCap": "114.3B",
+  "price": 37.9,
+  "valuationScore": -0.7,
+  "marketCap": "—",
   "sector": "Financials",
   "domain": "anz.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 37.95
+      "price": 37.9
     }
   ],
   "testsPassed": 3,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 15.95,
-      "threshold": 15.72,
-      "label": "15.9x vs 15.7x sector"
+      "value": 15.86,
+      "threshold": 15.31,
+      "label": "15.9x vs 15.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -254,8 +254,8 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.4,
-      "threshold": 15.95,
+      "value": 14.38,
+      "threshold": 15.86,
       "label": "Fwd 14.4x vs Trail 15.9x"
     },
     "profitabilityCheck": {
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 26.53,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 5.3x ÷ Growth 0.2% = 26.53"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 15.95,
-    "sectorPe": 18.49,
+    "pe": 15.86,
+    "sectorPe": 18.01,
     "pb": 1.6,
-    "ps": 5.31,
+    "ps": null,
     "evEbitda": null,
     "fcfYield": null,
-    "forwardPe": 14.4,
-    "dividendYield": 4.29,
+    "forwardPe": 14.38,
+    "dividendYield": 4.3,
     "revenueGrowth": 0.2,
     "profitMargin": 33.76,
     "operatingMargin": 49.46,

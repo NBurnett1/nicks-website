@@ -2,8 +2,8 @@
   "ticker": "MTS",
   "name": "METCASHLTD FPO [MTS]",
   "price": 2.97,
-  "valuationScore": -7.8,
-  "marketCap": "3.3B",
+  "valuationScore": -2.9,
+  "marketCap": "—",
   "sector": "Consumer Defensive",
   "domain": "metcash.com",
   "chartData": [
@@ -220,14 +220,14 @@
       "price": 2.97
     }
   ],
-  "testsPassed": 6,
-  "grade": "A",
+  "testsPassed": 4,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
       "value": 13.5,
-      "threshold": 17.84,
+      "threshold": 17.79,
       "label": "13.5x vs 17.8x sector"
     },
     "pbBelowBook": {
@@ -246,10 +246,10 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": true,
-      "value": 10.03,
+      "passed": null,
+      "value": null,
       "threshold": 5.0,
-      "label": "10.0% vs 5%"
+      "label": "No FCF data"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": true,
-      "value": 0.04,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 0.2x ÷ Growth 4.7% = 0.04"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -282,13 +282,13 @@
   },
   "metrics": {
     "pe": 13.5,
-    "sectorPe": 20.99,
+    "sectorPe": 20.93,
     "pb": 1.91,
-    "ps": 0.18,
+    "ps": null,
     "evEbitda": 9.42,
-    "fcfYield": 10.03,
+    "fcfYield": null,
     "forwardPe": 11.66,
-    "dividendYield": 6.25,
+    "dividendYield": 6.16,
     "revenueGrowth": 4.7,
     "profitMargin": 1.38,
     "operatingMargin": 2.63,
