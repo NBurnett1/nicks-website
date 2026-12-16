@@ -1,9 +1,9 @@
 {
   "ticker": "ANZ",
   "name": "ANZ GROUP FPO [ANZ]",
-  "price": 36.86,
-  "valuationScore": -0.9,
-  "marketCap": "111.0B",
+  "price": 36.81,
+  "valuationScore": -1.0,
+  "marketCap": "110.8B",
   "sector": "Financials",
   "domain": "anz.com.au",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-20",
-      "price": 36.86
+      "price": 36.81
     }
   ],
-  "testsPassed": 3,
+  "testsPassed": 4,
   "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": false,
-      "value": 15.69,
-      "threshold": 15.37,
-      "label": "15.7x vs 15.4x sector"
+      "passed": true,
+      "value": 15.4,
+      "threshold": 15.48,
+      "label": "15.4x vs 15.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.56,
+      "value": 1.55,
       "threshold": 1.5,
-      "label": "1.56x vs 1.5x"
+      "label": "1.55x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.99,
-      "threshold": 15.69,
-      "label": "Fwd 14.0x vs Trail 15.7x"
+      "value": 13.97,
+      "threshold": 15.4,
+      "label": "Fwd 14.0x vs Trail 15.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 25.77,
+      "value": 25.74,
       "threshold": 0.5,
-      "label": "P/S 5.2x ÷ Growth 0.2% = 25.77"
+      "label": "P/S 5.1x ÷ Growth 0.2% = 25.74"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 15.69,
-    "sectorPe": 18.08,
-    "pb": 1.56,
+    "pe": 15.4,
+    "sectorPe": 18.21,
+    "pb": 1.55,
     "ps": 5.15,
     "evEbitda": null,
     "fcfYield": null,
-    "forwardPe": 13.99,
-    "dividendYield": 4.3,
+    "forwardPe": 13.97,
+    "dividendYield": 4.38,
     "revenueGrowth": 0.2,
     "profitMargin": 33.76,
     "operatingMargin": 49.46,

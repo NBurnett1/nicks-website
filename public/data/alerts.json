@@ -1,16 +1,43 @@
 {
-  "lastUpdated": "2026-12-16T13:51:52.262347+11:00",
+  "lastUpdated": "2026-12-16T20:04:06.107411+11:00",
   "stocksScanned": 129,
-  "totalAlerts": 139,
+  "totalAlerts": 150,
   "alerts": [
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "critical",
+      "ticker": "VEA",
+      "exchange": "ASX",
+      "headline": "5.6x average volume detected",
+      "detail": "Volume: 25,662,380 vs 20-day avg: 4,582,768 | Price down 15.1%",
+      "timestamp": "2026-12-16T09:03:07.063976+00:00"
+    },
     {
       "type": "PRICE_MOVE",
       "severity": "critical",
       "ticker": "VEA",
       "exchange": "ASX",
-      "headline": "Stock plunged 15.5% in one session",
-      "detail": "$2.51 → $2.12",
-      "timestamp": "2026-12-16T02:50:34.278151+00:00"
+      "headline": "Stock plunged 15.1% in one session",
+      "detail": "$2.51 → $2.13",
+      "timestamp": "2026-12-16T09:03:07.162045+00:00"
+    },
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "critical",
+      "ticker": "INA",
+      "exchange": "ASX",
+      "headline": "6.1x average volume detected",
+      "detail": "Volume: 39,012,877 vs 20-day avg: 6,400,280 | Price down 3.6%",
+      "timestamp": "2026-12-16T09:03:21.641332+00:00"
+    },
+    {
+      "type": "PRICE_MOVE",
+      "severity": "high",
+      "ticker": "PLS",
+      "exchange": "ASX",
+      "headline": "Stock surged 8.1% in one session",
+      "detail": "$2.46 → $2.66",
+      "timestamp": "2026-12-16T09:03:11.641279+00:00"
     },
     {
       "type": "PRICE_MOVE",
@@ -19,34 +46,43 @@
       "exchange": "ASX",
       "headline": "Stock plunged 7.0% in one session",
       "detail": "$0.86 → $0.80",
-      "timestamp": "2026-12-16T02:50:49.772684+00:00"
+      "timestamp": "2026-12-16T09:03:18.231797+00:00"
     },
     {
       "type": "PRICE_MOVE",
       "severity": "high",
-      "ticker": "A2M",
+      "ticker": "WBC",
       "exchange": "ASX",
-      "headline": "Stock surged 6.0% in one session",
-      "detail": "$5.87 → $6.22",
-      "timestamp": "2026-12-16T02:51:04.931776+00:00"
+      "headline": "Stock plunged 5.3% in one session",
+      "detail": "$34.69 → $32.86",
+      "timestamp": "2026-12-16T09:03:28.148277+00:00"
     },
     {
       "type": "PRICE_MOVE",
       "severity": "high",
       "ticker": "PNI",
       "exchange": "ASX",
-      "headline": "Stock plunged 6.8% in one session",
-      "detail": "$14.33 → $13.36",
-      "timestamp": "2026-12-16T02:51:11.419609+00:00"
+      "headline": "Stock plunged 6.1% in one session",
+      "detail": "$14.33 → $13.45",
+      "timestamp": "2026-12-16T09:03:33.906688+00:00"
     },
     {
       "type": "PRICE_MOVE",
       "severity": "high",
       "ticker": "IGO",
       "exchange": "ASX",
-      "headline": "Stock surged 5.1% in one session",
-      "detail": "$4.68 → $4.92",
-      "timestamp": "2026-12-16T02:51:13.253408+00:00"
+      "headline": "Stock surged 5.6% in one session",
+      "detail": "$4.68 → $4.94",
+      "timestamp": "2026-12-16T09:03:35.056940+00:00"
+    },
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "high",
+      "ticker": "BGA",
+      "exchange": "ASX",
+      "headline": "3.5x average volume detected",
+      "detail": "Volume: 2,679,990 vs 20-day avg: 770,548 | Price down 2.4%",
+      "timestamp": "2026-12-16T09:03:58.635404+00:00"
     },
     {
       "type": "INSIDER_BUY",
@@ -164,13 +200,15 @@
       "timestamp": "2026-12-16T02:32:45Z"
     },
     {
-      "type": "VOLUME SPIKE",
+      "type": "NEWS",
       "severity": "medium",
       "ticker": "VEA",
       "exchange": "ASX",
-      "headline": "2.4x average volume detected",
-      "detail": "Volume: 11,165,099 vs 20-day avg: 4,582,768 | Price down 15.5%",
-      "timestamp": "2026-12-16T02:50:34.125806+00:00"
+      "headline": "Viva Energy Warns of Q4 Loss as Geelong Refining Margins Plunge 51%",
+      "detail": "Source: Oilprice.com",
+      "sentiment": "negative",
+      "thumbnail": "https://media.zenfs.com/en/oilprice.com/6d5e6927efa18256d35e844f83fe780d.jpg_up.jpg",
+      "timestamp": "2026-12-16T05:00:00Z"
     },
     {
       "type": "INSIDER_BUY",
@@ -206,6 +244,15 @@
       "exchange": "ASX",
       "headline": "Pearson (Brendan) (Director (Non-Executive)) purchased 3,700 shares ($16,672)",
       "detail": "Purchase at price 4.51 per share.",
+      "timestamp": "2026-11-19 00:00:00"
+    },
+    {
+      "type": "INSIDER_BUY",
+      "severity": "low",
+      "ticker": "PDN",
+      "exchange": "ASX",
+      "headline": "Main (Peter Robert) (Independent Non-Executive Director) purchased 3,000 shares ($12,759)",
+      "detail": "Purchase at price 4.25 per share.",
       "timestamp": "2026-11-19 00:00:00"
     },
     {
@@ -278,6 +325,15 @@
       "exchange": "ASX",
       "headline": "Kitchen (Alison Mary) (Director (Non-Executive)) purchased 1,023 shares ($6,412)",
       "detail": "Purchase at price 6.27 per share.",
+      "timestamp": "2026-11-23 00:00:00"
+    },
+    {
+      "type": "INSIDER_BUY",
+      "severity": "low",
+      "ticker": "PDN",
+      "exchange": "ASX",
+      "headline": "Lawrenson (Cliff) (Independent Non-Executive Chairman) purchased 8,361 shares ($33,154)",
+      "detail": "Purchase at price 3.97 per share.",
       "timestamp": "2026-11-23 00:00:00"
     },
     {
@@ -364,6 +420,15 @@
     {
       "type": "INSIDER_BUY",
       "severity": "low",
+      "ticker": "LYC",
+      "exchange": "ASX",
+      "headline": "Bozanic (Kathleen) (Director (Non-Executive)) purchased 3,333 shares ($9)",
+      "detail": "Purchase at price 0.00 per share.",
+      "timestamp": "2026-12-03 00:00:00"
+    },
+    {
+      "type": "INSIDER_BUY",
+      "severity": "low",
       "ticker": "WEB",
       "exchange": "ASX",
       "headline": "Scurrah (Paul) (Director (Non-Executive)) purchased 11,030 shares ($19,719)",
@@ -387,6 +452,33 @@
       "headline": "Sharp (Roger Keith) (Independent Non-Executive Chairman) purchased 35,355 shares ($62,839)",
       "detail": "Purchase at price 1.78 per share.",
       "timestamp": "2026-12-04 00:00:00"
+    },
+    {
+      "type": "INSIDER_BUY",
+      "severity": "low",
+      "ticker": "LYC",
+      "exchange": "ASX",
+      "headline": "Bozanic (Kathleen) (Director (Non-Executive)) purchased 1,724 shares ($9)",
+      "detail": "Purchase at price 0.01 per share.",
+      "timestamp": "2026-12-07 00:00:00"
+    },
+    {
+      "type": "INSIDER_BUY",
+      "severity": "low",
+      "ticker": "LYC",
+      "exchange": "ASX",
+      "headline": "Bozanic (Kathleen) (Director (Non-Executive)) purchased 1,785 shares ($9)",
+      "detail": "Purchase at price 0.01 per share.",
+      "timestamp": "2026-12-08 00:00:00"
+    },
+    {
+      "type": "INSIDER_BUY",
+      "severity": "low",
+      "ticker": "LYC",
+      "exchange": "ASX",
+      "headline": "Guthrie (Vanessa Ann) (Director (Non-Executive)) purchased 5,000 shares ($45,486)",
+      "detail": "Purchase at price 9.10 per share.",
+      "timestamp": "2026-12-08 00:00:00"
     },
     {
       "type": "NEWS",
@@ -413,7 +505,7 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "ARB",
+      "ticker": "MQG",
       "exchange": "ASX",
       "headline": "Macquarie Group And 2 Other Australian Dividend Stocks To Watch",
       "detail": "Source: Simply Wall St.",
@@ -424,7 +516,7 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "MQG",
+      "ticker": "ARB",
       "exchange": "ASX",
       "headline": "Macquarie Group And 2 Other Australian Dividend Stocks To Watch",
       "detail": "Source: Simply Wall St.",
@@ -1465,6 +1557,17 @@
       "sentiment": "positive",
       "thumbnail": null,
       "timestamp": "2026-12-16T00:18:07Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "CBA",
+      "exchange": "ASX",
+      "headline": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move",
+      "detail": "Source: The Wall Street Journal",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/wsj.com/e6f343468cfc3f0dd6c5ebc7218db39b.jpg_up.jpg",
+      "timestamp": "2026-12-16T06:28:00Z"
     }
   ]
 }

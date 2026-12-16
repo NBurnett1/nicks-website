@@ -1,7 +1,7 @@
 {
   "ticker": "AMP",
   "name": "AMP FPO [AMP]",
-  "price": 2.02,
+  "price": 2.03,
   "valuationScore": 3.4,
   "marketCap": "4.8B",
   "sector": "Financials",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 2.02
+      "price": 2.03
     }
   ],
   "testsPassed": 3,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 25.25,
-      "threshold": 15.37,
-      "label": "25.2x vs 15.4x sector"
+      "value": 25.38,
+      "threshold": 15.48,
+      "label": "25.4x vs 15.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 4.69,
+      "value": 4.67,
       "threshold": 5.0,
       "label": "4.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.87,
-      "threshold": 25.25,
-      "label": "Fwd 13.9x vs Trail 25.2x"
+      "value": 13.94,
+      "threshold": 25.38,
+      "label": "Fwd 13.9x vs Trail 25.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.6,
+      "value": 0.61,
       "threshold": 0.5,
-      "label": "P/S 1.7x ÷ Growth 2.8% = 0.60"
+      "label": "P/S 1.7x ÷ Growth 2.8% = 0.61"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 25.25,
-    "sectorPe": 18.08,
+    "pe": 25.38,
+    "sectorPe": 18.21,
     "pb": 1.33,
-    "ps": 1.69,
+    "ps": 1.7,
     "evEbitda": 18.15,
-    "fcfYield": 4.69,
-    "forwardPe": 13.87,
+    "fcfYield": 4.67,
+    "forwardPe": 13.94,
     "dividendYield": 2.44,
     "revenueGrowth": 2.8,
     "profitMargin": 6.67,

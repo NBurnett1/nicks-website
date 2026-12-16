@@ -1,8 +1,8 @@
 {
   "ticker": "LNW",
   "name": "LIGHT & WO CDI 1:1 [LNW]",
-  "price": 120.77,
-  "valuationScore": 32.5,
+  "price": 120.0,
+  "valuationScore": 32.1,
   "marketCap": "9.2B",
   "sector": "Consumer Cyclical",
   "domain": "lnw.com",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 120.77
+      "price": 120.0
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 22.12,
-      "threshold": 18.8,
-      "label": "22.1x vs 18.8x sector"
+      "value": 21.98,
+      "threshold": 18.68,
+      "label": "22.0x vs 18.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 15.31,
+      "value": 15.21,
       "threshold": 1.5,
-      "label": "15.31x vs 1.5x"
+      "label": "15.21x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.55,
+      "value": 7.59,
       "threshold": 5.0,
-      "label": "7.5% vs 5%"
+      "label": "7.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 9.59,
-      "threshold": 22.12,
-      "label": "Fwd 9.6x vs Trail 22.1x"
+      "value": 9.53,
+      "threshold": 21.98,
+      "label": "Fwd 9.5x vs Trail 22.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 22.12,
-    "sectorPe": 22.12,
-    "pb": 15.31,
-    "ps": 2.77,
+    "pe": 21.98,
+    "sectorPe": 21.98,
+    "pb": 15.21,
+    "ps": 2.75,
     "evEbitda": 11.42,
-    "fcfYield": 7.55,
-    "forwardPe": 9.59,
+    "fcfYield": 7.59,
+    "forwardPe": 9.53,
     "dividendYield": 0.0,
     "revenueGrowth": -2.0,
     "profitMargin": 8.71,

@@ -1,9 +1,9 @@
 {
   "ticker": "SUL",
   "name": "SUPARETAIL FPO [SUL]",
-  "price": 12.18,
-  "valuationScore": -6.6,
-  "marketCap": "2.8B",
+  "price": 12.15,
+  "valuationScore": -6.7,
+  "marketCap": "2.7B",
   "sector": "Consumer Discretionary",
   "domain": "superretailgroup.com.au",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-20",
-      "price": 12.18
+      "price": 12.15
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 6,
+  "grade": "A",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": false,
-      "value": 13.38,
-      "threshold": 13.21,
-      "label": "13.4x vs 13.2x sector"
+      "passed": true,
+      "value": 13.35,
+      "threshold": 13.37,
+      "label": "13.4x vs 13.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.12,
+      "value": 2.11,
       "threshold": 1.5,
-      "label": "2.12x vs 1.5x"
+      "label": "2.11x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 14.44,
+      "value": 14.48,
       "threshold": 5.0,
-      "label": "14.4% vs 5%"
+      "label": "14.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.73,
-      "threshold": 13.38,
+      "value": 11.7,
+      "threshold": 13.35,
       "label": "Fwd 11.7x vs Trail 13.4x"
     },
     "profitabilityCheck": {
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 13.38,
-    "sectorPe": 15.55,
-    "pb": 2.12,
+    "pe": 13.35,
+    "sectorPe": 15.73,
+    "pb": 2.11,
     "ps": 0.65,
     "evEbitda": 9.12,
-    "fcfYield": 14.44,
-    "forwardPe": 11.73,
-    "dividendYield": 5.28,
+    "fcfYield": 14.48,
+    "forwardPe": 11.7,
+    "dividendYield": 5.21,
     "revenueGrowth": 2.1,
     "profitMargin": 4.9,
     "operatingMargin": 8.51,
