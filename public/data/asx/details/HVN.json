@@ -1,9 +1,9 @@
 {
   "ticker": "HVN",
   "name": "HARVEY FPO [HVN]",
-  "price": 3.97,
+  "price": 3.87,
   "valuationScore": -7.6,
-  "marketCap": "4.9B",
+  "marketCap": "4.8B",
   "sector": "Consumer Discretionary",
   "domain": "harveynormanholdings.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 3.97
+      "price": 3.87
     }
   ],
   "testsPassed": 6,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 9.45,
-      "threshold": 13.79,
-      "label": "9.5x vs 13.8x sector"
+      "value": 9.2,
+      "threshold": 13.21,
+      "label": "9.2x vs 13.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.01,
+      "value": 0.98,
       "threshold": 1.5,
-      "label": "1.01x vs 1.5x"
+      "label": "0.98x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 8.54,
+      "value": 8.57,
       "threshold": 10.0,
-      "label": "8.5x vs 10x"
+      "label": "8.6x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 11.0,
+      "value": 11.3,
       "threshold": 5.0,
-      "label": "11.0% vs 5%"
+      "label": "11.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 11.05,
-      "threshold": 9.45,
-      "label": "Fwd 11.0x vs Trail 9.5x"
+      "value": 12.02,
+      "threshold": 9.2,
+      "label": "Fwd 12.0x vs Trail 9.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 9.45,
-    "sectorPe": 16.22,
-    "pb": 1.01,
-    "ps": 1.62,
-    "evEbitda": 8.54,
-    "fcfYield": 11.0,
-    "forwardPe": 11.05,
+    "pe": 9.2,
+    "sectorPe": 15.55,
+    "pb": 0.98,
+    "ps": 1.58,
+    "evEbitda": 8.57,
+    "fcfYield": 11.3,
+    "forwardPe": 12.02,
     "dividendYield": 6.96,
     "revenueGrowth": -2.9,
     "profitMargin": 17.32,

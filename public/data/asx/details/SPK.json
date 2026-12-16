@@ -1,9 +1,9 @@
 {
   "ticker": "SPK",
   "name": "SPARK NZ FPO NZX [SPK]",
-  "price": 1.88,
-  "valuationScore": -22.4,
-  "marketCap": "3.6B",
+  "price": 1.86,
+  "valuationScore": -22.0,
+  "marketCap": "3.5B",
   "sector": "Communication Services",
   "domain": "sparknz.co.nz",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 1.88
+      "price": 1.87
     }
   ],
   "testsPassed": 4,
@@ -226,36 +226,36 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.52,
-      "threshold": 36.06,
-      "label": "8.5x vs 36.1x sector"
+      "value": 8.48,
+      "threshold": 35.34,
+      "label": "8.5x vs 35.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.65,
+      "value": 2.64,
       "threshold": 1.5,
-      "label": "2.65x vs 1.5x"
+      "label": "2.64x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 5.25,
+      "value": 5.3,
       "threshold": 10.0,
       "label": "5.3x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 27.44,
+      "value": 27.59,
       "threshold": 5.0,
-      "label": "27.4% vs 5%"
+      "label": "27.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 15.84,
-      "threshold": 8.52,
+      "value": 15.76,
+      "threshold": 8.48,
       "label": "Fwd 15.8x vs Trail 8.5x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.52,
-    "sectorPe": 42.43,
-    "pb": 2.65,
+    "pe": 8.48,
+    "sectorPe": 41.57,
+    "pb": 2.64,
     "ps": 0.9,
-    "evEbitda": 5.25,
-    "fcfYield": 27.44,
-    "forwardPe": 15.84,
+    "evEbitda": 5.3,
+    "fcfYield": 27.59,
+    "forwardPe": 15.76,
     "dividendYield": 6.58,
     "revenueGrowth": null,
     "profitMargin": 12.64,

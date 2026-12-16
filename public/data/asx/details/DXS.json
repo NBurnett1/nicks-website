@@ -1,9 +1,9 @@
 {
   "ticker": "DXS",
   "name": "DEXUS STAPLED [DXS]",
-  "price": 6.42,
-  "valuationScore": -3.1,
-  "marketCap": "6.8B",
+  "price": 6.34,
+  "valuationScore": -3.2,
+  "marketCap": "6.7B",
   "sector": "Real Estate",
   "domain": "dexus.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 6.42
+      "price": 6.34
     }
   ],
   "testsPassed": 3,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 11.67,
+      "value": 11.53,
       "threshold": 9.0,
-      "label": "11.7x vs 9.0x sector"
+      "label": "11.5x vs 9.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.69,
+      "value": 0.68,
       "threshold": 1.5,
-      "label": "0.69x vs 1.5x"
+      "label": "0.68x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 12.55,
+      "value": 12.57,
       "threshold": 10.0,
       "label": "12.6x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.55,
+      "value": 7.65,
       "threshold": 5.0,
-      "label": "7.5% vs 5%"
+      "label": "7.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.2,
-      "threshold": 11.67,
-      "label": "Fwd 11.2x vs Trail 11.7x"
+      "value": 11.06,
+      "threshold": 11.53,
+      "label": "Fwd 11.1x vs Trail 11.5x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 11.67,
+    "pe": 11.53,
     "sectorPe": 10.58,
-    "pb": 0.69,
-    "ps": 5.15,
-    "evEbitda": 12.55,
-    "fcfYield": 7.55,
-    "forwardPe": 11.2,
+    "pb": 0.68,
+    "ps": 5.09,
+    "evEbitda": 12.57,
+    "fcfYield": 7.65,
+    "forwardPe": 11.06,
     "dividendYield": 5.77,
     "revenueGrowth": -12.1,
     "profitMargin": 46.1,

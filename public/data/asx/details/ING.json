@@ -1,9 +1,9 @@
 {
   "ticker": "ING",
   "name": "INGHAMS FPO [ING]",
-  "price": 1.91,
-  "valuationScore": -17.8,
-  "marketCap": "708M",
+  "price": 1.93,
+  "valuationScore": -12.8,
+  "marketCap": "716M",
   "sector": "Consumer Staples",
   "domain": "inghams.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 1.9
+      "price": 1.92
     }
   ],
   "testsPassed": 6,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 21.17,
-      "threshold": 24.48,
-      "label": "21.2x vs 24.5x sector"
+      "value": 24.06,
+      "threshold": 24.78,
+      "label": "24.1x vs 24.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.81,
+      "value": 2.84,
       "threshold": 1.5,
-      "label": "2.81x vs 1.5x"
+      "label": "2.84x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.83,
+      "value": 9.46,
       "threshold": 10.0,
-      "label": "9.8x vs 10x"
+      "label": "9.5x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 22.08,
+      "value": 21.85,
       "threshold": 5.0,
-      "label": "22.1% vs 5%"
+      "label": "21.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 10.02,
-      "threshold": 21.17,
-      "label": "Fwd 10.0x vs Trail 21.2x"
+      "value": 10.68,
+      "threshold": 24.06,
+      "label": "Fwd 10.7x vs Trail 24.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.04,
+      "value": 0.05,
       "threshold": 0.5,
-      "label": "P/S 0.2x ÷ Growth 4.9% = 0.04"
+      "label": "P/S 0.2x ÷ Growth 4.9% = 0.05"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 21.17,
-    "sectorPe": 28.8,
-    "pb": 2.81,
+    "pe": 24.06,
+    "sectorPe": 29.15,
+    "pb": 2.84,
     "ps": 0.22,
-    "evEbitda": 9.83,
-    "fcfYield": 22.08,
-    "forwardPe": 10.02,
+    "evEbitda": 9.46,
+    "fcfYield": 21.85,
+    "forwardPe": 10.68,
     "dividendYield": 4.76,
     "revenueGrowth": 4.9,
     "profitMargin": 1.07,

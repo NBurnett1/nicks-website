@@ -1,9 +1,9 @@
 {
   "ticker": "FLT",
   "name": "FLIGHT CTR FPO [FLT]",
-  "price": 11.16,
-  "valuationScore": 2.2,
-  "marketCap": "2.3B",
+  "price": 10.8,
+  "valuationScore": 2.1,
+  "marketCap": "2.2B",
   "sector": "Consumer Cyclical",
   "domain": "fctgl.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 11.16
+      "price": 10.8
     }
   ],
   "testsPassed": 5,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 15.94,
-      "threshold": 18.78,
-      "label": "15.9x vs 18.8x sector"
+      "value": 15.21,
+      "threshold": 18.8,
+      "label": "15.2x vs 18.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.08,
+      "value": 2.01,
       "threshold": 1.5,
-      "label": "2.08x vs 1.5x"
+      "label": "2.01x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 12.52,
+      "value": 12.69,
       "threshold": 10.0,
-      "label": "12.5x vs 10x"
+      "label": "12.7x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.8,
+      "value": 5.99,
       "threshold": 5.0,
-      "label": "5.8% vs 5%"
+      "label": "6.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 9.19,
-      "threshold": 15.94,
-      "label": "Fwd 9.2x vs Trail 15.9x"
+      "value": 8.89,
+      "threshold": 15.21,
+      "label": "Fwd 8.9x vs Trail 15.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 15.94,
-    "sectorPe": 22.09,
-    "pb": 2.08,
-    "ps": 0.79,
-    "evEbitda": 12.52,
-    "fcfYield": 5.8,
-    "forwardPe": 9.19,
+    "pe": 15.21,
+    "sectorPe": 22.12,
+    "pb": 2.01,
+    "ps": 0.76,
+    "evEbitda": 12.69,
+    "fcfYield": 5.99,
+    "forwardPe": 8.89,
     "dividendYield": 3.83,
     "revenueGrowth": -0.7,
     "profitMargin": 5.22,
