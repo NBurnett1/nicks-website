@@ -1,8 +1,8 @@
 {
   "ticker": "HVN",
   "name": "HARVEY FPO [HVN]",
-  "price": 3.87,
-  "valuationScore": -7.6,
+  "price": 3.85,
+  "valuationScore": -7.8,
   "marketCap": "4.8B",
   "sector": "Consumer Discretionary",
   "domain": "harveynormanholdings.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 3.87
+      "price": 3.86
     }
   ],
   "testsPassed": 6,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 9.21,
-      "threshold": 13.37,
-      "label": "9.2x vs 13.4x sector"
+      "value": 9.18,
+      "threshold": 13.8,
+      "label": "9.2x vs 13.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 11.28,
+      "value": 11.33,
       "threshold": 5.0,
       "label": "11.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 12.03,
-      "threshold": 9.21,
-      "label": "Fwd 12.0x vs Trail 9.2x"
+      "value": 12.21,
+      "threshold": 9.18,
+      "label": "Fwd 12.2x vs Trail 9.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 9.21,
-    "sectorPe": 15.73,
+    "pe": 9.18,
+    "sectorPe": 16.23,
     "pb": 0.98,
-    "ps": 1.58,
+    "ps": 1.57,
     "evEbitda": 8.42,
-    "fcfYield": 11.28,
-    "forwardPe": 12.03,
+    "fcfYield": 11.33,
+    "forwardPe": 12.21,
     "dividendYield": 6.93,
     "revenueGrowth": -2.9,
     "profitMargin": 17.32,

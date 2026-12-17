@@ -2,8 +2,8 @@
   "ticker": "ING",
   "name": "INGHAMS FPO [ING]",
   "price": 1.91,
-  "valuationScore": -12.9,
-  "marketCap": "708M",
+  "valuationScore": -18.0,
+  "marketCap": "711M",
   "sector": "Consumer Staples",
   "domain": "inghams.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 1.9
+      "price": 1.91
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 23.81,
-      "threshold": 24.63,
-      "label": "23.8x vs 24.6x sector"
+      "value": 21.24,
+      "threshold": 24.87,
+      "label": "21.2x vs 24.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.81,
+      "value": 2.82,
       "threshold": 1.5,
-      "label": "2.81x vs 1.5x"
+      "label": "2.82x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 22.08,
+      "value": 22.0,
       "threshold": 5.0,
-      "label": "22.1% vs 5%"
+      "label": "22.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 10.57,
-      "threshold": 23.81,
-      "label": "Fwd 10.6x vs Trail 23.8x"
+      "value": 10.05,
+      "threshold": 21.24,
+      "label": "Fwd 10.1x vs Trail 21.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 23.81,
-    "sectorPe": 28.98,
-    "pb": 2.81,
+    "pe": 21.24,
+    "sectorPe": 29.26,
+    "pb": 2.82,
     "ps": 0.22,
     "evEbitda": 9.46,
-    "fcfYield": 22.08,
-    "forwardPe": 10.57,
+    "fcfYield": 22.0,
+    "forwardPe": 10.05,
     "dividendYield": 5.3,
     "revenueGrowth": 4.9,
     "profitMargin": 1.07,

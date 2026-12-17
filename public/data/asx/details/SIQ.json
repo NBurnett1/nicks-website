@@ -1,8 +1,8 @@
 {
   "ticker": "SIQ",
   "name": "SMARTGROUP FPO [SIQ]",
-  "price": 12.0,
-  "valuationScore": 2.7,
+  "price": 12.35,
+  "valuationScore": 2.9,
   "marketCap": "1.7B",
   "sector": "Industrials",
   "domain": "smartgroup.com.au",
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-20",
-      "price": 12.0
+      "price": 12.35
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 4,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
-      "value": 18.75,
-      "threshold": 19.21,
-      "label": "18.8x vs 19.2x sector"
+      "passed": false,
+      "value": 19.6,
+      "threshold": 19.58,
+      "label": "19.6x vs 19.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 5.53,
+      "value": 5.69,
       "threshold": 1.5,
-      "label": "5.53x vs 1.5x"
+      "label": "5.69x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.4,
+      "value": 3.3,
       "threshold": 5.0,
-      "label": "3.4% vs 5%"
+      "label": "3.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 16.16,
-      "threshold": 18.75,
-      "label": "Fwd 16.2x vs Trail 18.8x"
+      "value": 16.63,
+      "threshold": 19.6,
+      "label": "Fwd 16.6x vs Trail 19.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.37,
+      "value": 0.38,
       "threshold": 0.5,
-      "label": "P/S 4.7x ÷ Growth 12.8% = 0.37"
+      "label": "P/S 4.9x ÷ Growth 12.8% = 0.38"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 18.75,
-    "sectorPe": 22.6,
-    "pb": 5.53,
-    "ps": 4.73,
+    "pe": 19.6,
+    "sectorPe": 23.04,
+    "pb": 5.69,
+    "ps": 4.86,
     "evEbitda": 11.74,
-    "fcfYield": 3.4,
-    "forwardPe": 16.16,
+    "fcfYield": 3.3,
+    "forwardPe": 16.63,
     "dividendYield": 3.52,
     "revenueGrowth": 12.8,
     "profitMargin": 23.94,
