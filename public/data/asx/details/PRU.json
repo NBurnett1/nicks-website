@@ -1,9 +1,9 @@
 {
   "ticker": "PRU",
   "name": "PERSEUS FPO [PRU]",
-  "price": 6.37,
-  "valuationScore": 1.7,
-  "marketCap": "8.4B",
+  "price": 6.18,
+  "valuationScore": 1.3,
+  "marketCap": "8.2B",
   "sector": "Basic Materials",
   "domain": "perseusmining.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "price": 6.37
+      "price": 6.18
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.85,
-      "threshold": 14.72,
-      "label": "13.8x vs 14.7x sector"
+      "value": 13.15,
+      "threshold": 15.22,
+      "label": "13.1x vs 15.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.59,
+      "value": 2.51,
       "threshold": 1.5,
-      "label": "2.59x vs 1.5x"
+      "label": "2.51x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 1.7,
+      "value": 1.76,
       "threshold": 5.0,
-      "label": "1.7% vs 5%"
+      "label": "1.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 7.9,
-      "threshold": 13.85,
-      "label": "Fwd 7.9x vs Trail 13.8x"
+      "value": 7.66,
+      "threshold": 13.15,
+      "label": "Fwd 7.7x vs Trail 13.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.18,
       "threshold": 0.5,
-      "label": "P/S 5.7x ÷ Growth 31.4% = 0.18"
+      "label": "P/S 5.5x ÷ Growth 31.4% = 0.18"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 13.85,
-    "sectorPe": 17.31,
-    "pb": 2.59,
-    "ps": 5.68,
+    "pe": 13.15,
+    "sectorPe": 17.91,
+    "pb": 2.51,
+    "ps": 5.51,
     "evEbitda": 9.29,
-    "fcfYield": 1.7,
-    "forwardPe": 7.9,
-    "dividendYield": 2.18,
+    "fcfYield": 1.76,
+    "forwardPe": 7.66,
+    "dividendYield": 2.2,
     "revenueGrowth": 31.4,
     "profitMargin": 28.86,
     "operatingMargin": 47.96,

@@ -1,9 +1,9 @@
 {
   "ticker": "VEA",
   "name": "VIVA E GRP FPO [VEA]",
-  "price": 2.12,
-  "valuationScore": -10.5,
-  "marketCap": "3.5B",
+  "price": 2.18,
+  "valuationScore": -10.1,
+  "marketCap": "3.6B",
   "sector": "Energy",
   "domain": "vivaenergy.com.au",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-20",
-      "price": 2.12
+      "price": 2.18
     }
   ],
-  "testsPassed": 6,
-  "grade": "A",
+  "testsPassed": 5,
+  "grade": "B",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
-      "value": 16.31,
-      "threshold": 16.35,
-      "label": "16.3x vs 16.4x sector"
+      "passed": false,
+      "value": 16.77,
+      "threshold": 16.74,
+      "label": "16.8x vs 16.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.88,
+      "value": 1.93,
       "threshold": 1.5,
-      "label": "1.88x vs 1.5x"
+      "label": "1.93x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 15.29,
+      "value": 14.87,
       "threshold": 5.0,
-      "label": "15.3% vs 5%"
+      "label": "14.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 9.76,
-      "threshold": 16.31,
-      "label": "Fwd 9.8x vs Trail 16.3x"
+      "value": 10.04,
+      "threshold": 16.77,
+      "label": "Fwd 10.0x vs Trail 16.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 16.31,
-    "sectorPe": 19.24,
-    "pb": 1.88,
+    "pe": 16.77,
+    "sectorPe": 19.69,
+    "pb": 1.93,
     "ps": 0.12,
     "evEbitda": 5.94,
-    "fcfYield": 15.29,
-    "forwardPe": 9.76,
-    "dividendYield": 7.26,
+    "fcfYield": 14.87,
+    "forwardPe": 10.04,
+    "dividendYield": 7.29,
     "revenueGrowth": 10.2,
     "profitMargin": 0.75,
     "operatingMargin": 4.02,
