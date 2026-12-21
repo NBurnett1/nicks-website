@@ -1,16 +1,12 @@
 {
   "ticker": "IMD",
   "name": "IMDEX FPO [IMD]",
-  "price": 3.73,
+  "price": 3.76,
   "valuationScore": 2.1,
-  "marketCap": "1.9B",
+  "marketCap": "2.0B",
   "sector": "Industrials",
   "domain": "imdex.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 3.4
-    },
     {
       "date": "2025-12-28",
       "price": 3.44
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 3.73
+    },
+    {
+      "date": "2026-12-27",
+      "price": 3.76
     }
   ],
   "testsPassed": 4,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 24.87,
-      "threshold": 19.53,
-      "label": "24.9x vs 19.5x sector"
+      "value": 25.07,
+      "threshold": 19.62,
+      "label": "25.1x vs 19.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.79,
+      "value": 2.81,
       "threshold": 1.5,
-      "label": "2.79x vs 1.5x"
+      "label": "2.81x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 16.67,
+      "value": 16.79,
       "threshold": 10.0,
-      "label": "16.7x vs 10x"
+      "label": "16.8x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.57,
+      "value": 3.54,
       "threshold": 5.0,
-      "label": "3.6% vs 5%"
+      "label": "3.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 22.58,
-      "threshold": 24.87,
-      "label": "Fwd 22.6x vs Trail 24.9x"
+      "value": 22.76,
+      "threshold": 25.07,
+      "label": "Fwd 22.8x vs Trail 25.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.15,
       "threshold": 0.5,
-      "label": "P/S 3.7x ÷ Growth 24.7% = 0.15"
+      "label": "P/S 3.8x ÷ Growth 24.7% = 0.15"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 24.87,
-    "sectorPe": 22.97,
-    "pb": 2.79,
-    "ps": 3.73,
-    "evEbitda": 16.67,
-    "fcfYield": 3.57,
-    "forwardPe": 22.58,
+    "pe": 25.07,
+    "sectorPe": 23.09,
+    "pb": 2.81,
+    "ps": 3.76,
+    "evEbitda": 16.79,
+    "fcfYield": 3.54,
+    "forwardPe": 22.76,
     "dividendYield": 0.94,
     "revenueGrowth": 24.7,
     "profitMargin": 15.28,

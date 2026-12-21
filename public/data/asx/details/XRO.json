@@ -1,16 +1,12 @@
 {
   "ticker": "XRO",
   "name": "XERO FPO [XRO]",
-  "price": 82.33,
+  "price": 84.58,
   "valuationScore": 2.6,
-  "marketCap": "14.6B",
+  "marketCap": "15.0B",
   "sector": "Technology",
   "domain": "xero.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 115.64
-    },
     {
       "date": "2025-12-28",
       "price": 112.78
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 82.33
+    },
+    {
+      "date": "2026-12-27",
+      "price": 84.58
     }
   ],
   "testsPassed": 2,
@@ -233,28 +233,28 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.34,
+      "value": 3.43,
       "threshold": 1.5,
-      "label": "3.34x vs 1.5x"
+      "label": "3.43x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 40.09,
+      "value": 41.14,
       "threshold": 10.0,
-      "label": "40.1x vs 10x"
+      "label": "41.1x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 1.04,
+      "value": 1.01,
       "threshold": 5.0,
       "label": "1.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 39.24,
+      "value": 40.47,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.1,
       "threshold": 0.5,
-      "label": "P/S 4.4x ÷ Growth 46.1% = 0.10"
+      "label": "P/S 4.5x ÷ Growth 46.1% = 0.10"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 53.3,
-    "pb": 3.34,
-    "ps": 4.41,
-    "evEbitda": 40.09,
-    "fcfYield": 1.04,
-    "forwardPe": 39.24,
+    "sectorPe": 54.93,
+    "pb": 3.43,
+    "ps": 4.53,
+    "evEbitda": 41.14,
+    "fcfYield": 1.01,
+    "forwardPe": 40.47,
     "dividendYield": 0.0,
     "revenueGrowth": 46.1,
     "profitMargin": 1.55,

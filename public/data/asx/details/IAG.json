@@ -1,16 +1,12 @@
 {
   "ticker": "IAG",
   "name": "INSUR.AUST FPO [IAG]",
-  "price": 9.06,
-  "valuationScore": 3.2,
-  "marketCap": "21.2B",
+  "price": 9.23,
+  "valuationScore": 3.0,
+  "marketCap": "21.6B",
   "sector": "Financials",
   "domain": "iag.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 7.55
-    },
     {
       "date": "2025-12-28",
       "price": 7.59
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 9.06
+    },
+    {
+      "date": "2026-12-27",
+      "price": 9.23
     }
   ],
   "testsPassed": 3,
@@ -233,28 +233,28 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.92,
+      "value": 2.97,
       "threshold": 1.5,
-      "label": "2.92x vs 1.5x"
+      "label": "2.97x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 11.51,
+      "value": 11.71,
       "threshold": 10.0,
-      "label": "11.5x vs 10x"
+      "label": "11.7x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.09,
+      "value": 3.03,
       "threshold": 5.0,
-      "label": "3.1% vs 5%"
+      "label": "3.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 18.11,
+      "value": 18.47,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 17.45,
-    "pb": 2.92,
-    "ps": 1.11,
-    "evEbitda": 11.51,
-    "fcfYield": 3.09,
-    "forwardPe": 18.11,
+    "sectorPe": 18.37,
+    "pb": 2.97,
+    "ps": 1.13,
+    "evEbitda": 11.71,
+    "fcfYield": 3.03,
+    "forwardPe": 18.47,
     "dividendYield": 3.53,
     "revenueGrowth": 10.3,
     "profitMargin": 5.34,

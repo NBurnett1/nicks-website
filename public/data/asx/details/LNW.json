@@ -1,16 +1,12 @@
 {
   "ticker": "LNW",
   "name": "LIGHT & WO CDI 1:1 [LNW]",
-  "price": 119.47,
-  "valuationScore": 31.6,
-  "marketCap": "9.1B",
+  "price": 117.36,
+  "valuationScore": 31.0,
+  "marketCap": "9.0B",
   "sector": "Consumer Cyclical",
   "domain": "lnw.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 152.25
-    },
     {
       "date": "2025-12-28",
       "price": 158.0
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 119.47
+    },
+    {
+      "date": "2026-12-27",
+      "price": 117.36
     }
   ],
   "testsPassed": 4,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 21.37,
-      "threshold": 18.17,
-      "label": "21.4x vs 18.2x sector"
+      "value": 21.49,
+      "threshold": 18.27,
+      "label": "21.5x vs 18.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 15.15,
+      "value": 14.88,
       "threshold": 1.5,
-      "label": "15.15x vs 1.5x"
+      "label": "14.88x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 11.17,
+      "value": 11.04,
       "threshold": 10.0,
-      "label": "11.2x vs 10x"
+      "label": "11.0x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.63,
+      "value": 7.76,
       "threshold": 5.0,
-      "label": "7.6% vs 5%"
+      "label": "7.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 9.47,
-      "threshold": 21.37,
-      "label": "Fwd 9.5x vs Trail 21.4x"
+      "value": 9.34,
+      "threshold": 21.49,
+      "label": "Fwd 9.3x vs Trail 21.5x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 21.37,
-    "sectorPe": 21.37,
-    "pb": 15.15,
-    "ps": 2.74,
-    "evEbitda": 11.17,
-    "fcfYield": 7.63,
-    "forwardPe": 9.47,
+    "pe": 21.49,
+    "sectorPe": 21.49,
+    "pb": 14.88,
+    "ps": 2.69,
+    "evEbitda": 11.04,
+    "fcfYield": 7.76,
+    "forwardPe": 9.34,
     "dividendYield": 0.0,
     "revenueGrowth": -2.0,
     "profitMargin": 8.71,

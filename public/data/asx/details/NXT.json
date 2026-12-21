@@ -1,16 +1,12 @@
 {
   "ticker": "NXT",
   "name": "NEXTDC FPO [NXT]",
-  "price": 13.16,
-  "valuationScore": 43.2,
-  "marketCap": "10.0B",
+  "price": 13.37,
+  "valuationScore": 44.7,
+  "marketCap": "10.2B",
   "sector": "Technology",
   "domain": "nextdc.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 11.94
-    },
     {
       "date": "2025-12-28",
       "price": 12.97
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 13.16
+    },
+    {
+      "date": "2026-12-27",
+      "price": 13.37
     }
   ],
   "testsPassed": 1,
@@ -226,36 +226,36 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 94.0,
-      "threshold": 45.31,
-      "label": "94.0x vs 45.3x sector"
+      "value": 111.42,
+      "threshold": 46.69,
+      "label": "111.4x vs 46.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.64,
+      "value": 1.67,
       "threshold": 1.5,
-      "label": "1.64x vs 1.5x"
+      "label": "1.67x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 66.04,
+      "value": 66.89,
       "threshold": 10.0,
-      "label": "66.0x vs 10x"
+      "label": "66.9x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -17.21,
+      "value": -16.94,
       "threshold": 5.0,
-      "label": "-17.2% vs 5%"
+      "label": "-16.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": -47.29,
-      "threshold": 94.0,
+      "value": -42.67,
+      "threshold": 111.42,
       "label": "Insufficient data"
     },
     "profitabilityCheck": {
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 1.04,
+      "value": 1.06,
       "threshold": 0.5,
-      "label": "P/S 20.2x ÷ Growth 19.4% = 1.04"
+      "label": "P/S 20.5x ÷ Growth 19.4% = 1.06"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 94.0,
-    "sectorPe": 53.3,
-    "pb": 1.64,
-    "ps": 20.16,
-    "evEbitda": 66.04,
-    "fcfYield": -17.21,
-    "forwardPe": -47.29,
+    "pe": 111.42,
+    "sectorPe": 54.93,
+    "pb": 1.67,
+    "ps": 20.48,
+    "evEbitda": 66.89,
+    "fcfYield": -16.94,
+    "forwardPe": -42.67,
     "dividendYield": 0.0,
     "revenueGrowth": 19.4,
     "profitMargin": 16.53,

@@ -1,16 +1,12 @@
 {
   "ticker": "CLW",
   "name": "CHTR H LWR STAPLED [CLW]",
-  "price": 3.7,
+  "price": 3.71,
   "valuationScore": 3.8,
   "marketCap": "2.7B",
   "sector": "Real Estate",
   "domain": "charterhall.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 3.9
-    },
     {
       "date": "2025-12-28",
       "price": 3.95
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 3.7
+    },
+    {
+      "date": "2026-12-27",
+      "price": 3.71
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 9.49,
-      "threshold": 8.85,
-      "label": "9.5x vs 8.8x sector"
+      "value": 9.51,
+      "threshold": 8.92,
+      "label": "9.5x vs 8.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.78,
+      "value": 0.79,
       "threshold": 1.5,
-      "label": "0.78x vs 1.5x"
+      "label": "0.79x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,8 +254,8 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 14.8,
-      "threshold": 9.49,
+      "value": 14.82,
+      "threshold": 9.51,
       "label": "Fwd 14.8x vs Trail 9.5x"
     },
     "profitabilityCheck": {
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.85,
+      "value": 0.86,
       "threshold": 0.5,
-      "label": "P/S 13.8x ÷ Growth 16.2% = 0.85"
+      "label": "P/S 13.9x ÷ Growth 16.2% = 0.86"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 9.49,
-    "sectorPe": 10.42,
-    "pb": 0.78,
-    "ps": 13.82,
+    "pe": 9.51,
+    "sectorPe": 10.5,
+    "pb": 0.79,
+    "ps": 13.86,
     "evEbitda": null,
     "fcfYield": -2.62,
-    "forwardPe": 14.8,
+    "forwardPe": 14.82,
     "dividendYield": 6.89,
     "revenueGrowth": 16.2,
     "profitMargin": 141.96,

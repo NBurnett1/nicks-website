@@ -1,16 +1,12 @@
 {
   "ticker": "MP1",
   "name": "MEGAPORT FPO [MP1]",
-  "price": 15.5,
+  "price": 15.92,
   "valuationScore": 60.0,
-  "marketCap": "3.9B",
+  "marketCap": "4.0B",
   "sector": "Technology",
   "domain": "megaport.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 12.59
-    },
     {
       "date": "2025-12-28",
       "price": 12.55
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 15.5
+    },
+    {
+      "date": "2026-12-27",
+      "price": 15.92
     }
   ],
   "testsPassed": 2,
@@ -233,28 +233,28 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.32,
+      "value": 3.41,
       "threshold": 1.5,
-      "label": "3.32x vs 1.5x"
+      "label": "3.41x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 746.6,
+      "value": 768.84,
       "threshold": 10.0,
-      "label": "746.6x vs 10x"
+      "label": "768.8x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -3.57,
+      "value": -3.47,
       "threshold": 5.0,
-      "label": "-3.6% vs 5%"
+      "label": "-3.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 17.23,
+      "value": 17.7,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.27,
       "threshold": 0.5,
-      "label": "P/S 12.6x ÷ Growth 47.4% = 0.27"
+      "label": "P/S 12.9x ÷ Growth 47.4% = 0.27"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 53.3,
-    "pb": 3.32,
-    "ps": 12.57,
-    "evEbitda": 746.6,
-    "fcfYield": -3.57,
-    "forwardPe": 17.23,
+    "sectorPe": 54.93,
+    "pb": 3.41,
+    "ps": 12.91,
+    "evEbitda": 768.84,
+    "fcfYield": -3.47,
+    "forwardPe": 17.7,
     "dividendYield": 0.0,
     "revenueGrowth": 47.4,
     "profitMargin": -12.49,

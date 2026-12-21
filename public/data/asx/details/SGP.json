@@ -1,16 +1,12 @@
 {
   "ticker": "SGP",
   "name": "STOCKLAND. STAPLED [SGP]",
-  "price": 4.55,
+  "price": 4.57,
   "valuationScore": 1.6,
   "marketCap": "11.1B",
   "sector": "Real Estate",
   "domain": "stockland.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 5.57
-    },
     {
       "date": "2025-12-28",
       "price": 5.54
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 4.55
+    },
+    {
+      "date": "2026-12-27",
+      "price": 4.57
     }
   ],
   "testsPassed": 4,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 11.1,
-      "threshold": 8.85,
-      "label": "11.1x vs 8.8x sector"
+      "value": 11.15,
+      "threshold": 8.92,
+      "label": "11.1x vs 8.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -240,14 +240,14 @@
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 15.81,
+      "value": 15.86,
       "threshold": 10.0,
-      "label": "15.8x vs 10x"
+      "label": "15.9x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 2.78,
+      "value": 2.76,
       "threshold": 5.0,
       "label": "2.8% vs 5%"
     },
@@ -255,7 +255,7 @@
       "name": "Forward P/E Re-rating",
       "passed": false,
       "value": 11.92,
-      "threshold": 11.1,
+      "threshold": 11.15,
       "label": "Fwd 11.9x vs Trail 11.1x"
     },
     "profitabilityCheck": {
@@ -281,12 +281,12 @@
     }
   },
   "metrics": {
-    "pe": 11.1,
-    "sectorPe": 10.42,
+    "pe": 11.15,
+    "sectorPe": 10.5,
     "pb": 1.03,
-    "ps": 2.89,
-    "evEbitda": 15.81,
-    "fcfYield": 2.78,
+    "ps": 2.91,
+    "evEbitda": 15.86,
+    "fcfYield": 2.76,
     "forwardPe": 11.92,
     "dividendYield": 5.54,
     "revenueGrowth": 14.1,

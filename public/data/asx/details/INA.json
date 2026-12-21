@@ -1,16 +1,12 @@
 {
   "ticker": "INA",
   "name": "INGENIA STAPLED [INA]",
-  "price": 3.74,
-  "valuationScore": -1.9,
+  "price": 3.67,
+  "valuationScore": -2.2,
   "marketCap": "2.1B",
   "sector": "Real Estate",
   "domain": "ingeniacommunities.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 5.22
-    },
     {
       "date": "2025-12-28",
       "price": 5.14
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 3.74
+    },
+    {
+      "date": "2026-12-27",
+      "price": 3.67
     }
   ],
   "testsPassed": 6,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.31,
-      "threshold": 8.85,
-      "label": "8.3x vs 8.8x sector"
+      "value": 8.16,
+      "threshold": 8.92,
+      "label": "8.2x vs 8.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.87,
+      "value": 0.86,
       "threshold": 1.5,
-      "label": "0.87x vs 1.5x"
+      "label": "0.86x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 14.4,
+      "value": 14.23,
       "threshold": 10.0,
-      "label": "14.4x vs 10x"
+      "label": "14.2x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.04,
+      "value": 5.14,
       "threshold": 5.0,
-      "label": "5.0% vs 5%"
+      "label": "5.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 9.19,
-      "threshold": 8.31,
-      "label": "Fwd 9.2x vs Trail 8.3x"
+      "value": 9.02,
+      "threshold": 8.16,
+      "label": "Fwd 9.0x vs Trail 8.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": true,
-      "value": 0.28,
+      "value": 0.27,
       "threshold": 0.5,
-      "label": "P/S 3.7x ÷ Growth 13.3% = 0.28"
+      "label": "P/S 3.6x ÷ Growth 13.3% = 0.27"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.31,
-    "sectorPe": 10.42,
-    "pb": 0.87,
-    "ps": 3.67,
-    "evEbitda": 14.4,
-    "fcfYield": 5.04,
-    "forwardPe": 9.19,
+    "pe": 8.16,
+    "sectorPe": 10.5,
+    "pb": 0.86,
+    "ps": 3.61,
+    "evEbitda": 14.23,
+    "fcfYield": 5.14,
+    "forwardPe": 9.02,
     "dividendYield": 2.57,
     "revenueGrowth": 13.3,
     "profitMargin": 32.35,

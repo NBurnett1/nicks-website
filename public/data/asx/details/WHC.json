@@ -1,16 +1,12 @@
 {
   "ticker": "WHC",
   "name": "WHITEHAVEN FPO [WHC]",
-  "price": 8.14,
-  "valuationScore": -23.9,
-  "marketCap": "6.7B",
+  "price": 8.32,
+  "valuationScore": -23.5,
+  "marketCap": "6.8B",
   "sector": "Materials",
   "domain": "whitehavencoal.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 7.73
-    },
     {
       "date": "2025-12-28",
       "price": 7.77
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 8.14
+    },
+    {
+      "date": "2026-12-27",
+      "price": 8.32
     }
   ],
   "testsPassed": 6,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 16.96,
-      "threshold": 15.1,
-      "label": "17.0x vs 15.1x sector"
+      "value": 17.33,
+      "threshold": 15.28,
+      "label": "17.3x vs 15.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.13,
+      "value": 1.16,
       "threshold": 1.5,
-      "label": "1.13x vs 1.5x"
+      "label": "1.16x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 3.07,
+      "value": 3.13,
       "threshold": 10.0,
       "label": "3.1x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 24.73,
+      "value": 24.19,
       "threshold": 5.0,
-      "label": "24.7% vs 5%"
+      "label": "24.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.65,
-      "threshold": 16.96,
-      "label": "Fwd 12.7x vs Trail 17.0x"
+      "value": 12.93,
+      "threshold": 17.33,
+      "label": "Fwd 12.9x vs Trail 17.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.06,
       "threshold": 0.5,
-      "label": "P/S 1.2x ÷ Growth 21.6% = 0.06"
+      "label": "P/S 1.3x ÷ Growth 21.6% = 0.06"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 16.96,
-    "sectorPe": 17.76,
-    "pb": 1.13,
-    "ps": 1.23,
-    "evEbitda": 3.07,
-    "fcfYield": 24.73,
-    "forwardPe": 12.65,
+    "pe": 17.33,
+    "sectorPe": 17.98,
+    "pb": 1.16,
+    "ps": 1.26,
+    "evEbitda": 3.13,
+    "fcfYield": 24.19,
+    "forwardPe": 12.93,
     "dividendYield": 1.47,
     "revenueGrowth": 21.6,
     "profitMargin": 7.13,

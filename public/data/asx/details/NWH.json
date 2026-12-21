@@ -1,16 +1,12 @@
 {
   "ticker": "NWH",
   "name": "NRWHOLDLTD FPO [NWH]",
-  "price": 7.35,
-  "valuationScore": -0.7,
-  "marketCap": "3.4B",
+  "price": 7.51,
+  "valuationScore": -0.5,
+  "marketCap": "3.5B",
   "sector": "Industrials",
   "domain": "nrw.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 4.9
-    },
     {
       "date": "2025-12-28",
       "price": 4.98
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 7.35
+    },
+    {
+      "date": "2026-12-27",
+      "price": 7.51
     }
   ],
   "testsPassed": 5,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 22.27,
-      "threshold": 19.53,
-      "label": "22.3x vs 19.5x sector"
+      "value": 22.76,
+      "threshold": 19.62,
+      "label": "22.8x vs 19.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.9,
+      "value": 5.0,
       "threshold": 1.5,
-      "label": "4.90x vs 1.5x"
+      "label": "5.00x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 8.45,
+      "value": 8.62,
       "threshold": 10.0,
-      "label": "8.4x vs 10x"
+      "label": "8.6x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 6.22,
+      "value": 6.09,
       "threshold": 5.0,
-      "label": "6.2% vs 5%"
+      "label": "6.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.24,
-      "threshold": 22.27,
-      "label": "Fwd 15.2x vs Trail 22.3x"
+      "value": 15.55,
+      "threshold": 22.76,
+      "label": "Fwd 15.5x vs Trail 22.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 22.27,
-    "sectorPe": 22.97,
-    "pb": 4.9,
-    "ps": 0.79,
-    "evEbitda": 8.45,
-    "fcfYield": 6.22,
-    "forwardPe": 15.24,
+    "pe": 22.76,
+    "sectorPe": 23.09,
+    "pb": 5.0,
+    "ps": 0.81,
+    "evEbitda": 8.62,
+    "fcfYield": 6.09,
+    "forwardPe": 15.55,
     "dividendYield": 3.13,
     "revenueGrowth": 43.6,
     "profitMargin": 3.57,

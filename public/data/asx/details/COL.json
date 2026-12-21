@@ -1,16 +1,12 @@
 {
   "ticker": "COL",
   "name": "COLESGROUP FPO [COL]",
-  "price": 23.31,
-  "valuationScore": 4.4,
+  "price": 23.28,
+  "valuationScore": 5.7,
   "marketCap": "31.3B",
   "sector": "Consumer Staples",
   "domain": "colesgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 20.79
-    },
     {
       "date": "2025-12-28",
       "price": 20.56
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 23.31
+    },
+    {
+      "date": "2026-12-27",
+      "price": 23.28
     }
   ],
   "testsPassed": 4,
@@ -226,21 +226,21 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 28.78,
-      "threshold": 24.46,
-      "label": "28.8x vs 24.5x sector"
+      "value": 28.74,
+      "threshold": 24.43,
+      "label": "28.7x vs 24.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 7.91,
+      "value": 7.9,
       "threshold": 1.5,
-      "label": "7.91x vs 1.5x"
+      "label": "7.90x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 15.32,
+      "value": 15.31,
       "threshold": 10.0,
       "label": "15.3x vs 10x"
     },
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 23.28,
-      "threshold": 28.78,
-      "label": "Fwd 23.3x vs Trail 28.8x"
+      "value": 23.21,
+      "threshold": 28.74,
+      "label": "Fwd 23.2x vs Trail 28.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 28.78,
-    "sectorPe": 28.78,
-    "pb": 7.91,
-    "ps": 0.69,
-    "evEbitda": 15.32,
+    "pe": 28.74,
+    "sectorPe": 28.74,
+    "pb": 7.9,
+    "ps": 0.68,
+    "evEbitda": 15.31,
     "fcfYield": 5.65,
-    "forwardPe": 23.28,
+    "forwardPe": 23.21,
     "dividendYield": 3.17,
     "revenueGrowth": 3.0,
     "profitMargin": 2.38,

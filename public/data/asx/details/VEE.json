@@ -2,15 +2,11 @@
   "ticker": "VEE",
   "name": "VEEM LTD FPO [VEE]",
   "price": 0.47,
-  "valuationScore": 6.8,
-  "marketCap": "69M",
+  "valuationScore": 6.9,
+  "marketCap": "70M",
   "sector": "Industrials",
   "domain": "veem.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 0.78
-    },
     {
       "date": "2025-12-28",
       "price": 0.78
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 0.47
+    },
+    {
+      "date": "2026-12-27",
+      "price": 0.47
     }
   ],
   "testsPassed": 2,
@@ -233,28 +233,28 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.39,
+      "value": 1.41,
       "threshold": 1.5,
-      "label": "1.39x vs 1.5x"
+      "label": "1.41x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 42.67,
+      "value": 43.08,
       "threshold": 10.0,
-      "label": "42.7x vs 10x"
+      "label": "43.1x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 6.81,
+      "value": 6.74,
       "threshold": 5.0,
-      "label": "6.8% vs 5%"
+      "label": "6.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 17.6,
+      "value": 17.79,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 22.97,
-    "pb": 1.39,
-    "ps": 1.33,
-    "evEbitda": 42.67,
-    "fcfYield": 6.81,
-    "forwardPe": 17.6,
+    "sectorPe": 23.09,
+    "pb": 1.41,
+    "ps": 1.35,
+    "evEbitda": 43.08,
+    "fcfYield": 6.74,
+    "forwardPe": 17.79,
     "dividendYield": 0.0,
     "revenueGrowth": -19.3,
     "profitMargin": -34.44,

@@ -1,16 +1,12 @@
 {
   "ticker": "FLT",
   "name": "FLIGHT CTR FPO [FLT]",
-  "price": 10.93,
-  "valuationScore": 2.4,
+  "price": 11.11,
+  "valuationScore": 2.5,
   "marketCap": "2.2B",
   "sector": "Consumer Cyclical",
   "domain": "fctgl.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 14.83
-    },
     {
       "date": "2025-12-28",
       "price": 14.66
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 10.93
+    },
+    {
+      "date": "2026-12-27",
+      "price": 11.11
     }
   ],
   "testsPassed": 5,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 15.84,
-      "threshold": 18.17,
-      "label": "15.8x vs 18.2x sector"
+      "value": 16.1,
+      "threshold": 18.27,
+      "label": "16.1x vs 18.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.04,
+      "value": 2.07,
       "threshold": 1.5,
-      "label": "2.04x vs 1.5x"
+      "label": "2.07x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 12.48,
+      "value": 12.64,
       "threshold": 10.0,
-      "label": "12.5x vs 10x"
+      "label": "12.6x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.92,
+      "value": 5.82,
       "threshold": 5.0,
-      "label": "5.9% vs 5%"
+      "label": "5.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 9.0,
-      "threshold": 15.84,
-      "label": "Fwd 9.0x vs Trail 15.8x"
+      "value": 9.15,
+      "threshold": 16.1,
+      "label": "Fwd 9.1x vs Trail 16.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 15.84,
-    "sectorPe": 21.37,
-    "pb": 2.04,
-    "ps": 0.77,
-    "evEbitda": 12.48,
-    "fcfYield": 5.92,
-    "forwardPe": 9.0,
+    "pe": 16.1,
+    "sectorPe": 21.49,
+    "pb": 2.07,
+    "ps": 0.79,
+    "evEbitda": 12.64,
+    "fcfYield": 5.82,
+    "forwardPe": 9.15,
     "dividendYield": 3.84,
     "revenueGrowth": -0.7,
     "profitMargin": 5.22,

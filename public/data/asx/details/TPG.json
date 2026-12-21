@@ -1,16 +1,12 @@
 {
   "ticker": "TPG",
   "name": "TPGLIMITED FPO [TPG]",
-  "price": 4.33,
-  "valuationScore": -15.8,
+  "price": 4.35,
+  "valuationScore": -16.4,
   "marketCap": "8.5B",
   "sector": "Telecom",
   "domain": "tpgtelecom.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 3.59
-    },
     {
       "date": "2025-12-28",
       "price": 3.67
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 4.33
+    },
+    {
+      "date": "2026-12-27",
+      "price": 4.35
     }
   ],
   "testsPassed": 5,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 144.33,
-      "threshold": 17.48,
-      "label": "144.3x vs 17.5x sector"
+      "value": 145.0,
+      "threshold": 17.74,
+      "label": "145.0x vs 17.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.99,
+      "value": 1.0,
       "threshold": 1.5,
-      "label": "0.99x vs 1.5x"
+      "label": "1.00x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.79,
+      "value": 9.82,
       "threshold": 10.0,
       "label": "9.8x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 56.5,
+      "value": 56.24,
       "threshold": 5.0,
-      "label": "56.5% vs 5%"
+      "label": "56.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 41.93,
-      "threshold": 144.33,
-      "label": "Fwd 41.9x vs Trail 144.3x"
+      "value": 42.13,
+      "threshold": 145.0,
+      "label": "Fwd 42.1x vs Trail 145.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 144.33,
-    "sectorPe": 20.56,
-    "pb": 0.99,
-    "ps": 1.69,
-    "evEbitda": 9.79,
-    "fcfYield": 56.5,
-    "forwardPe": 41.93,
+    "pe": 145.0,
+    "sectorPe": 20.88,
+    "pb": 1.0,
+    "ps": 1.7,
+    "evEbitda": 9.82,
+    "fcfYield": 56.24,
+    "forwardPe": 42.13,
     "dividendYield": 4.62,
     "revenueGrowth": -0.7,
     "profitMargin": 8.64,

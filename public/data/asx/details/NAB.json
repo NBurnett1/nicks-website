@@ -1,16 +1,12 @@
 {
   "ticker": "NAB",
   "name": "NAT. BANK FPO [NAB]",
-  "price": 34.55,
-  "valuationScore": 0.1,
-  "marketCap": "107.5B",
+  "price": 35.14,
+  "valuationScore": -0.2,
+  "marketCap": "109.3B",
   "sector": "Financials",
   "domain": "nab.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 40.36
-    },
     {
       "date": "2025-12-28",
       "price": 40.63
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 34.55
+    },
+    {
+      "date": "2026-12-27",
+      "price": 35.14
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 17.45,
-      "threshold": 14.83,
-      "label": "17.4x vs 14.8x sector"
+      "value": 17.75,
+      "threshold": 15.62,
+      "label": "17.7x vs 15.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.72,
+      "value": 1.75,
       "threshold": 1.5,
-      "label": "1.72x vs 1.5x"
+      "label": "1.75x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.74,
-      "threshold": 17.45,
-      "label": "Fwd 14.7x vs Trail 17.4x"
+      "value": 14.99,
+      "threshold": 17.75,
+      "label": "Fwd 15.0x vs Trail 17.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 17.45,
-    "sectorPe": 17.45,
-    "pb": 1.72,
-    "ps": 5.19,
+    "pe": 17.75,
+    "sectorPe": 18.37,
+    "pb": 1.75,
+    "ps": 5.28,
     "evEbitda": null,
     "fcfYield": null,
-    "forwardPe": 14.74,
+    "forwardPe": 14.99,
     "dividendYield": 4.92,
     "revenueGrowth": -3.1,
     "profitMargin": 29.68,

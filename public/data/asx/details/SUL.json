@@ -1,16 +1,12 @@
 {
   "ticker": "SUL",
   "name": "SUPARETAIL FPO [SUL]",
-  "price": 12.35,
-  "valuationScore": -6.9,
+  "price": 12.49,
+  "valuationScore": -6.8,
   "marketCap": "2.8B",
   "sector": "Consumer Discretionary",
   "domain": "superretailgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 15.16
-    },
     {
       "date": "2025-12-28",
       "price": 15.2
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 12.35
+    },
+    {
+      "date": "2026-12-27",
+      "price": 12.49
     }
   ],
   "testsPassed": 6,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.57,
-      "threshold": 13.77,
-      "label": "13.6x vs 13.8x sector"
+      "value": 13.73,
+      "threshold": 13.8,
+      "label": "13.7x vs 13.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.15,
+      "value": 2.17,
       "threshold": 1.5,
-      "label": "2.15x vs 1.5x"
+      "label": "2.17x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.06,
+      "value": 9.13,
       "threshold": 10.0,
       "label": "9.1x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 14.24,
+      "value": 14.08,
       "threshold": 5.0,
-      "label": "14.2% vs 5%"
+      "label": "14.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.89,
-      "threshold": 13.57,
-      "label": "Fwd 11.9x vs Trail 13.6x"
+      "value": 12.03,
+      "threshold": 13.73,
+      "label": "Fwd 12.0x vs Trail 13.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 13.57,
-    "sectorPe": 16.19,
-    "pb": 2.15,
-    "ps": 0.66,
-    "evEbitda": 9.06,
-    "fcfYield": 14.24,
-    "forwardPe": 11.89,
+    "pe": 13.73,
+    "sectorPe": 16.23,
+    "pb": 2.17,
+    "ps": 0.67,
+    "evEbitda": 9.13,
+    "fcfYield": 14.08,
+    "forwardPe": 12.03,
     "dividendYield": 5.26,
     "revenueGrowth": 2.1,
     "profitMargin": 4.9,

@@ -1,16 +1,12 @@
 {
   "ticker": "DOW",
   "name": "DOWNER EDI FPO [DOW]",
-  "price": 8.05,
-  "valuationScore": -3.4,
+  "price": 8.13,
+  "valuationScore": -3.3,
   "marketCap": "5.2B",
   "sector": "Industrials",
   "domain": "downergroup.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 7.63
-    },
     {
       "date": "2025-12-28",
       "price": 7.7
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 8.05
+    },
+    {
+      "date": "2026-12-27",
+      "price": 8.13
     }
   ],
   "testsPassed": 2,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 24.39,
-      "threshold": 19.53,
-      "label": "24.4x vs 19.5x sector"
+      "value": 24.64,
+      "threshold": 19.62,
+      "label": "24.6x vs 19.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.7,
+      "value": 2.73,
       "threshold": 1.5,
-      "label": "2.70x vs 1.5x"
+      "label": "2.73x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 10.74,
+      "value": 10.83,
       "threshold": 10.0,
-      "label": "10.7x vs 10x"
+      "label": "10.8x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 8.4,
+      "value": 8.32,
       "threshold": 5.0,
-      "label": "8.4% vs 5%"
+      "label": "8.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.79,
-      "threshold": 24.39,
-      "label": "Fwd 15.8x vs Trail 24.4x"
+      "value": 15.83,
+      "threshold": 24.64,
+      "label": "Fwd 15.8x vs Trail 24.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 24.39,
-    "sectorPe": 22.97,
-    "pb": 2.7,
-    "ps": 0.53,
-    "evEbitda": 10.74,
-    "fcfYield": 8.4,
-    "forwardPe": 15.79,
+    "pe": 24.64,
+    "sectorPe": 23.09,
+    "pb": 2.73,
+    "ps": 0.54,
+    "evEbitda": 10.83,
+    "fcfYield": 8.32,
+    "forwardPe": 15.83,
     "dividendYield": 3.63,
     "revenueGrowth": -7.7,
     "profitMargin": 2.23,

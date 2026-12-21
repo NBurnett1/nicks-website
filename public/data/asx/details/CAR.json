@@ -1,16 +1,12 @@
 {
   "ticker": "CAR",
   "name": "CAR GROUP FPO [CAR]",
-  "price": 27.56,
-  "valuationScore": -7.0,
-  "marketCap": "10.5B",
+  "price": 27.99,
+  "valuationScore": -7.2,
+  "marketCap": "10.6B",
   "sector": "Technology",
   "domain": "cargroup.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 29.27
-    },
     {
       "date": "2025-12-28",
       "price": 29.44
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 27.56
+    },
+    {
+      "date": "2026-12-27",
+      "price": 27.99
     }
   ],
   "testsPassed": 4,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 33.2,
-      "threshold": 45.31,
-      "label": "33.2x vs 45.3x sector"
+      "value": 34.13,
+      "threshold": 46.69,
+      "label": "34.1x vs 46.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.81,
+      "value": 3.87,
       "threshold": 1.5,
-      "label": "3.81x vs 1.5x"
+      "label": "3.87x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 20.53,
+      "value": 20.81,
       "threshold": 10.0,
-      "label": "20.5x vs 10x"
+      "label": "20.8x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.82,
+      "value": 3.77,
       "threshold": 5.0,
       "label": "3.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 21.08,
-      "threshold": 33.2,
-      "label": "Fwd 21.1x vs Trail 33.2x"
+      "value": 21.38,
+      "threshold": 34.13,
+      "label": "Fwd 21.4x vs Trail 34.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 2.2,
+      "value": 2.23,
       "threshold": 0.5,
-      "label": "P/S 8.3x ÷ Growth 3.8% = 2.20"
+      "label": "P/S 8.5x ÷ Growth 3.8% = 2.23"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 33.2,
-    "sectorPe": 53.3,
-    "pb": 3.81,
-    "ps": 8.34,
-    "evEbitda": 20.53,
-    "fcfYield": 3.82,
-    "forwardPe": 21.08,
+    "pe": 34.13,
+    "sectorPe": 54.93,
+    "pb": 3.87,
+    "ps": 8.47,
+    "evEbitda": 20.81,
+    "fcfYield": 3.77,
+    "forwardPe": 21.38,
     "dividendYield": 3.16,
     "revenueGrowth": 3.8,
     "profitMargin": 25.03,

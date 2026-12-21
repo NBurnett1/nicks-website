@@ -1,16 +1,12 @@
 {
   "ticker": "WOW",
   "name": "WOOLWORTHS FPO [WOW]",
-  "price": 35.69,
-  "valuationScore": 9.4,
-  "marketCap": "—",
+  "price": 36.1,
+  "valuationScore": 9.6,
+  "marketCap": "44.1B",
   "sector": "Consumer Staples",
   "domain": "woolworthsgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 28.59
-    },
     {
       "date": "2025-12-28",
       "price": 28.57
@@ -218,45 +214,49 @@
     {
       "date": "2026-12-20",
       "price": 35.69
+    },
+    {
+      "date": "2026-12-27",
+      "price": 36.1
     }
   ],
-  "testsPassed": 2,
-  "grade": "D",
+  "testsPassed": 3,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 38.38,
-      "threshold": 24.46,
-      "label": "38.4x vs 24.5x sector"
+      "value": 38.82,
+      "threshold": 24.43,
+      "label": "38.8x vs 24.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 9.07,
+      "value": 9.18,
       "threshold": 1.5,
-      "label": "9.07x vs 1.5x"
+      "label": "9.18x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 16.81,
+      "value": 16.96,
       "threshold": 10.0,
-      "label": "16.8x vs 10x"
+      "label": "17.0x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": null,
-      "value": null,
+      "passed": false,
+      "value": 4.9,
       "threshold": 5.0,
-      "label": "No FCF data"
+      "label": "4.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 22.55,
-      "threshold": 38.38,
-      "label": "Fwd 22.5x vs Trail 38.4x"
+      "value": 22.92,
+      "threshold": 38.82,
+      "label": "Fwd 22.9x vs Trail 38.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": null,
-      "value": null,
+      "passed": true,
+      "value": 0.16,
       "threshold": 0.5,
-      "label": "No P/S or growth data"
+      "label": "P/S 0.6x ÷ Growth 3.8% = 0.16"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 38.38,
-    "sectorPe": 28.78,
-    "pb": 9.07,
-    "ps": null,
-    "evEbitda": 16.81,
-    "fcfYield": null,
-    "forwardPe": 22.55,
+    "pe": 38.82,
+    "sectorPe": 28.74,
+    "pb": 9.18,
+    "ps": 0.62,
+    "evEbitda": 16.96,
+    "fcfYield": 4.9,
+    "forwardPe": 22.92,
     "dividendYield": 2.72,
     "revenueGrowth": 3.8,
     "profitMargin": 1.59,

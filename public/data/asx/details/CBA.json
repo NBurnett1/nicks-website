@@ -1,16 +1,12 @@
 {
   "ticker": "CBA",
   "name": "CWLTH BANK FPO [CBA]",
-  "price": 156.58,
-  "valuationScore": 4.8,
-  "marketCap": "261.8B",
+  "price": 159.39,
+  "valuationScore": 4.3,
+  "marketCap": "266.5B",
   "sector": "Financials",
   "domain": "commbank.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 153.08
-    },
     {
       "date": "2025-12-28",
       "price": 156.62
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 156.58
+    },
+    {
+      "date": "2026-12-27",
+      "price": 159.39
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 24.02,
-      "threshold": 14.83,
-      "label": "24.0x vs 14.8x sector"
+      "value": 24.45,
+      "threshold": 15.62,
+      "label": "24.4x vs 15.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.33,
+      "value": 3.39,
       "threshold": 1.5,
-      "label": "3.33x vs 1.5x"
+      "label": "3.39x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 23.15,
-      "threshold": 24.02,
-      "label": "Fwd 23.2x vs Trail 24.0x"
+      "value": 23.67,
+      "threshold": 24.45,
+      "label": "Fwd 23.7x vs Trail 24.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 1.37,
+      "value": 1.4,
       "threshold": 0.5,
-      "label": "P/S 8.9x ÷ Growth 6.5% = 1.37"
+      "label": "P/S 9.1x ÷ Growth 6.5% = 1.40"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 24.02,
-    "sectorPe": 17.45,
-    "pb": 3.33,
-    "ps": 8.91,
+    "pe": 24.45,
+    "sectorPe": 18.37,
+    "pb": 3.39,
+    "ps": 9.08,
     "evEbitda": null,
     "fcfYield": null,
-    "forwardPe": 23.15,
+    "forwardPe": 23.67,
     "dividendYield": 3.23,
     "revenueGrowth": 6.5,
     "profitMargin": 37.0,

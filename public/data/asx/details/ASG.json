@@ -1,16 +1,12 @@
 {
   "ticker": "ASG",
   "name": "AUTOSPORTS FPO [ASG]",
-  "price": 0.79,
-  "valuationScore": 47.6,
-  "marketCap": "169M",
+  "price": 0.81,
+  "valuationScore": 46.8,
+  "marketCap": "173M",
   "sector": "Consumer Cyclical",
   "domain": "autosportsgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 3.63
-    },
     {
       "date": "2025-12-28",
       "price": 3.71
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 0.79
+    },
+    {
+      "date": "2026-12-27",
+      "price": 0.81
     }
   ],
   "testsPassed": 4,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 6.08,
-      "threshold": 18.17,
-      "label": "6.1x vs 18.2x sector"
+      "value": 6.23,
+      "threshold": 18.27,
+      "label": "6.2x vs 18.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.31,
+      "value": 0.32,
       "threshold": 1.5,
-      "label": "0.31x vs 1.5x"
+      "label": "0.32x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 8.51,
+      "value": 8.54,
       "threshold": 10.0,
       "label": "8.5x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -111.77,
+      "value": -109.01,
       "threshold": 5.0,
-      "label": "-111.8% vs 5%"
+      "label": "-109.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 4.25,
-      "threshold": 6.08,
-      "label": "Fwd 4.2x vs Trail 6.1x"
+      "value": 4.36,
+      "threshold": 6.23,
+      "label": "Fwd 4.4x vs Trail 6.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 6.08,
-    "sectorPe": 21.37,
-    "pb": 0.31,
+    "pe": 6.23,
+    "sectorPe": 21.49,
+    "pb": 0.32,
     "ps": 0.05,
-    "evEbitda": 8.51,
-    "fcfYield": -111.77,
-    "forwardPe": 4.25,
+    "evEbitda": 8.54,
+    "fcfYield": -109.01,
+    "forwardPe": 4.36,
     "dividendYield": 10.13,
     "revenueGrowth": null,
     "profitMargin": 0.81,

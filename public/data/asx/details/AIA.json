@@ -1,16 +1,12 @@
 {
   "ticker": "AIA",
   "name": "AUCK AIRPT FPO NZX [AIA]",
-  "price": 7.56,
-  "valuationScore": 11.8,
+  "price": 7.54,
+  "valuationScore": 11.6,
   "marketCap": "12.9B",
   "sector": "Industrials",
   "domain": "aucklandairport.co.nz",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 6.99
-    },
     {
       "date": "2025-12-28",
       "price": 7.06
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 7.56
+    },
+    {
+      "date": "2026-12-27",
+      "price": 7.54
     }
   ],
   "testsPassed": 3,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 44.47,
-      "threshold": 19.53,
-      "label": "44.5x vs 19.5x sector"
+      "value": 44.35,
+      "threshold": 19.62,
+      "label": "44.4x vs 19.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -240,23 +240,23 @@
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 21.98,
+      "value": 21.93,
       "threshold": 10.0,
-      "label": "22.0x vs 10x"
+      "label": "21.9x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -4.51,
+      "value": -4.53,
       "threshold": 5.0,
       "label": "-4.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 41.91,
-      "threshold": 44.47,
-      "label": "Fwd 41.9x vs Trail 44.5x"
+      "value": 41.8,
+      "threshold": 44.35,
+      "label": "Fwd 41.8x vs Trail 44.4x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 4.8,
+      "value": 4.78,
       "threshold": 0.5,
-      "label": "P/S 12.9x ÷ Growth 2.7% = 4.80"
+      "label": "P/S 12.9x ÷ Growth 2.7% = 4.78"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 44.47,
-    "sectorPe": 22.97,
+    "pe": 44.35,
+    "sectorPe": 23.09,
     "pb": 1.46,
-    "ps": 12.95,
-    "evEbitda": 21.98,
-    "fcfYield": -4.51,
-    "forwardPe": 41.91,
+    "ps": 12.91,
+    "evEbitda": 21.93,
+    "fcfYield": -4.53,
+    "forwardPe": 41.8,
     "dividendYield": 1.57,
     "revenueGrowth": 2.7,
     "profitMargin": 33.63,

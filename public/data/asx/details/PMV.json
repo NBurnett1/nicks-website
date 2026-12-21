@@ -1,16 +1,12 @@
 {
   "ticker": "PMV",
   "name": "PREM INV. FPO [PMV]",
-  "price": 10.93,
-  "valuationScore": -7.9,
-  "marketCap": "1.7B",
+  "price": 11.12,
+  "valuationScore": -7.6,
+  "marketCap": "1.8B",
   "sector": "Consumer Discretionary",
   "domain": "premierinvestments.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 12.9
-    },
     {
       "date": "2025-12-28",
       "price": 13.18
@@ -218,45 +214,49 @@
     {
       "date": "2026-12-20",
       "price": 10.93
+    },
+    {
+      "date": "2026-12-27",
+      "price": 11.12
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 4,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
-      "value": 13.66,
-      "threshold": 13.77,
-      "label": "13.7x vs 13.8x sector"
+      "passed": false,
+      "value": 13.9,
+      "threshold": 13.8,
+      "label": "13.9x vs 13.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.81,
+      "value": 1.84,
       "threshold": 1.5,
-      "label": "1.81x vs 1.5x"
+      "label": "1.84x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 8.74,
+      "value": 8.91,
       "threshold": 10.0,
-      "label": "8.7x vs 10x"
+      "label": "8.9x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 15.3,
+      "value": 15.03,
       "threshold": 5.0,
-      "label": "15.3% vs 5%"
+      "label": "15.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.72,
-      "threshold": 13.66,
-      "label": "Fwd 11.7x vs Trail 13.7x"
+      "value": 11.93,
+      "threshold": 13.9,
+      "label": "Fwd 11.9x vs Trail 13.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 13.66,
-    "sectorPe": 16.19,
-    "pb": 1.81,
-    "ps": 2.16,
-    "evEbitda": 8.74,
-    "fcfYield": 15.3,
-    "forwardPe": 11.72,
+    "pe": 13.9,
+    "sectorPe": 16.23,
+    "pb": 1.84,
+    "ps": 2.2,
+    "evEbitda": 8.91,
+    "fcfYield": 15.03,
+    "forwardPe": 11.93,
     "dividendYield": 7.41,
     "revenueGrowth": null,
     "profitMargin": 15.98,

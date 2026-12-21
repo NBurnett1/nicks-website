@@ -1,16 +1,12 @@
 {
   "ticker": "CSL",
   "name": "CSL FPO [CSL]",
-  "price": 196.94,
-  "valuationScore": 3.3,
-  "marketCap": "94.5B",
+  "price": 194.65,
+  "valuationScore": 3.1,
+  "marketCap": "93.4B",
   "sector": "Healthcare",
   "domain": "csl.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 170.63
-    },
     {
       "date": "2025-12-28",
       "price": 167.12
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 196.94
+    },
+    {
+      "date": "2026-12-27",
+      "price": 194.65
     }
   ],
   "testsPassed": 1,
@@ -233,28 +233,28 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.48,
+      "value": 4.43,
       "threshold": 1.5,
-      "label": "4.48x vs 1.5x"
+      "label": "4.43x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 20.72,
+      "value": 20.5,
       "threshold": 10.0,
-      "label": "20.7x vs 10x"
+      "label": "20.5x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 2.0,
+      "value": 2.03,
       "threshold": 5.0,
       "label": "2.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 20.76,
+      "value": 20.49,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 1.09,
+      "value": 1.08,
       "threshold": 0.5,
-      "label": "P/S 6.0x ÷ Growth 5.5% = 1.09"
+      "label": "P/S 5.9x ÷ Growth 5.5% = 1.08"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 32.31,
-    "pb": 4.48,
-    "ps": 5.98,
-    "evEbitda": 20.72,
-    "fcfYield": 2.0,
-    "forwardPe": 20.76,
+    "sectorPe": 32.44,
+    "pb": 4.43,
+    "ps": 5.91,
+    "evEbitda": 20.5,
+    "fcfYield": 2.03,
+    "forwardPe": 20.49,
     "dividendYield": 2.06,
     "revenueGrowth": 5.5,
     "profitMargin": -16.33,

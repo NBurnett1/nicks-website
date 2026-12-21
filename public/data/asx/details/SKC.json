@@ -1,16 +1,12 @@
 {
   "ticker": "SKC",
   "name": "SKYCITY FPO NZX [SKC]",
-  "price": 0.54,
-  "valuationScore": 29.7,
-  "marketCap": "596M",
+  "price": 0.56,
+  "valuationScore": 29.3,
+  "marketCap": "612M",
   "sector": "Consumer Cyclical",
   "domain": "skycityentertainmentgroup.com",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 0.77
-    },
     {
       "date": "2025-12-28",
       "price": 0.79
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 0.54
+    },
+    {
+      "date": "2026-12-27",
+      "price": 0.56
     }
   ],
   "testsPassed": 4,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 27.0,
-      "threshold": 18.17,
-      "label": "27.0x vs 18.2x sector"
+      "value": 27.75,
+      "threshold": 18.27,
+      "label": "27.8x vs 18.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.47,
+      "value": 0.49,
       "threshold": 1.5,
-      "label": "0.47x vs 1.5x"
+      "label": "0.49x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.21,
+      "value": 9.33,
       "threshold": 10.0,
-      "label": "9.2x vs 10x"
+      "label": "9.3x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -60.67,
+      "value": -59.03,
       "threshold": 5.0,
-      "label": "-60.7% vs 5%"
+      "label": "-59.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.84,
-      "threshold": 27.0,
-      "label": "Fwd 15.8x vs Trail 27.0x"
+      "value": 16.29,
+      "threshold": 27.75,
+      "label": "Fwd 16.3x vs Trail 27.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 1.04,
+      "value": 1.07,
       "threshold": 0.5,
-      "label": "P/S 0.7x ÷ Growth 0.7% = 1.04"
+      "label": "P/S 0.7x ÷ Growth 0.7% = 1.07"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 27.0,
-    "sectorPe": 21.37,
-    "pb": 0.47,
-    "ps": 0.73,
-    "evEbitda": 9.21,
-    "fcfYield": -60.67,
-    "forwardPe": 15.84,
+    "pe": 27.75,
+    "sectorPe": 21.49,
+    "pb": 0.49,
+    "ps": 0.75,
+    "evEbitda": 9.33,
+    "fcfYield": -59.03,
+    "forwardPe": 16.29,
     "dividendYield": 0.0,
     "revenueGrowth": 0.7,
     "profitMargin": 2.23,

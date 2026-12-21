@@ -2,15 +2,11 @@
   "ticker": "HVN",
   "name": "HARVEY FPO [HVN]",
   "price": 3.87,
-  "valuationScore": -7.9,
+  "valuationScore": -8.0,
   "marketCap": "4.8B",
   "sector": "Consumer Discretionary",
   "domain": "harveynormanholdings.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 6.54
-    },
     {
       "date": "2025-12-28",
       "price": 6.71
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 3.87
+    },
+    {
+      "date": "2026-12-27",
+      "price": 3.87
     }
   ],
   "testsPassed": 6,
@@ -227,7 +227,7 @@
       "name": "P/E Discount",
       "passed": true,
       "value": 9.21,
-      "threshold": 13.77,
+      "threshold": 13.8,
       "label": "9.2x vs 13.8x sector"
     },
     "pbBelowBook": {
@@ -282,7 +282,7 @@
   },
   "metrics": {
     "pe": 9.21,
-    "sectorPe": 16.19,
+    "sectorPe": 16.23,
     "pb": 0.98,
     "ps": 1.58,
     "evEbitda": 8.42,

@@ -1,16 +1,12 @@
 {
   "ticker": "NEC",
   "name": "NINE ENT FPO [NEC]",
-  "price": 0.86,
-  "valuationScore": 5.8,
+  "price": 0.88,
+  "valuationScore": 5.9,
   "marketCap": "1.4B",
   "sector": "Communication Services",
   "domain": "nineforbrands.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 1.04
-    },
     {
       "date": "2025-12-28",
       "price": 1.05
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 0.87
+    },
+    {
+      "date": "2026-12-27",
+      "price": 0.88
     }
   ],
   "testsPassed": 3,
@@ -233,28 +233,28 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.16,
+      "value": 1.18,
       "threshold": 1.5,
-      "label": "1.16x vs 1.5x"
+      "label": "1.18x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 11.61,
+      "value": 11.7,
       "threshold": 10.0,
-      "label": "11.6x vs 10x"
+      "label": "11.7x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -6.56,
+      "value": -6.45,
       "threshold": 5.0,
-      "label": "-6.6% vs 5%"
+      "label": "-6.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 8.57,
+      "value": 8.72,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 41.97,
-    "pb": 1.16,
-    "ps": 0.62,
-    "evEbitda": 11.61,
-    "fcfYield": -6.56,
-    "forwardPe": 8.57,
+    "sectorPe": 42.8,
+    "pb": 1.18,
+    "ps": 0.63,
+    "evEbitda": 11.7,
+    "fcfYield": -6.45,
+    "forwardPe": 8.72,
     "dividendYield": 8.67,
     "revenueGrowth": 11.3,
     "profitMargin": 23.25,

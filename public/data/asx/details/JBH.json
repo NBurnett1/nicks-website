@@ -1,16 +1,12 @@
 {
   "ticker": "JBH",
   "name": "JB HI-FI FPO [JBH]",
-  "price": 71.29,
-  "valuationScore": 0.7,
+  "price": 71.68,
+  "valuationScore": 0.6,
   "marketCap": "7.8B",
   "sector": "Consumer Discretionary",
   "domain": "jbhifi.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 90.91
-    },
     {
       "date": "2025-12-28",
       "price": 92.45
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 71.29
+    },
+    {
+      "date": "2026-12-27",
+      "price": 71.68
     }
   ],
   "testsPassed": 3,
@@ -226,36 +226,36 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 15.95,
-      "threshold": 13.77,
+      "value": 15.89,
+      "threshold": 13.8,
       "label": "15.9x vs 13.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.76,
+      "value": 4.78,
       "threshold": 1.5,
-      "label": "4.76x vs 1.5x"
+      "label": "4.78x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 10.43,
+      "value": 10.49,
       "threshold": 10.0,
-      "label": "10.4x vs 10x"
+      "label": "10.5x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.06,
+      "value": 7.03,
       "threshold": 5.0,
-      "label": "7.1% vs 5%"
+      "label": "7.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 15.95,
-      "threshold": 15.95,
+      "value": 15.96,
+      "threshold": 15.89,
       "label": "Fwd 16.0x vs Trail 15.9x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 15.95,
-    "sectorPe": 16.19,
-    "pb": 4.76,
-    "ps": 0.7,
-    "evEbitda": 10.43,
-    "fcfYield": 7.06,
-    "forwardPe": 15.95,
+    "pe": 15.89,
+    "sectorPe": 16.23,
+    "pb": 4.78,
+    "ps": 0.71,
+    "evEbitda": 10.49,
+    "fcfYield": 7.03,
+    "forwardPe": 15.96,
     "dividendYield": 4.73,
     "revenueGrowth": 1.9,
     "profitMargin": 4.43,

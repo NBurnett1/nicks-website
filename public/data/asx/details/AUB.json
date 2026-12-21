@@ -1,16 +1,12 @@
 {
   "ticker": "AUB",
   "name": "AUB GROUP FPO [AUB]",
-  "price": 32.98,
-  "valuationScore": 2.6,
+  "price": 32.99,
+  "valuationScore": 1.9,
   "marketCap": "4.3B",
   "sector": "Financial Services",
   "domain": "aubgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 29.68
-    },
     {
       "date": "2025-12-28",
       "price": 29.47
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 32.98
+    },
+    {
+      "date": "2026-12-27",
+      "price": 32.99
     }
   ],
   "testsPassed": 2,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 42.28,
-      "threshold": 22.49,
-      "label": "42.3x vs 22.5x sector"
+      "value": 42.29,
+      "threshold": 22.59,
+      "label": "42.3x vs 22.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,7 +247,7 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.61,
+      "value": 3.6,
       "threshold": 5.0,
       "label": "3.6% vs 5%"
     },
@@ -255,7 +255,7 @@
       "name": "Forward P/E Re-rating",
       "passed": true,
       "value": 15.41,
-      "threshold": 42.28,
+      "threshold": 42.29,
       "label": "Fwd 15.4x vs Trail 42.3x"
     },
     "profitabilityCheck": {
@@ -281,12 +281,12 @@
     }
   },
   "metrics": {
-    "pe": 42.28,
-    "sectorPe": 26.46,
+    "pe": 42.29,
+    "sectorPe": 26.58,
     "pb": 2.29,
     "ps": 3.5,
     "evEbitda": 13.89,
-    "fcfYield": 3.61,
+    "fcfYield": 3.6,
     "forwardPe": 15.41,
     "dividendYield": 2.97,
     "revenueGrowth": 5.2,

@@ -1,16 +1,12 @@
 {
   "ticker": "MIN",
   "name": "MINERALRES FPO [MIN]",
-  "price": 43.47,
-  "valuationScore": -6.9,
-  "marketCap": "8.6B",
+  "price": 44.44,
+  "valuationScore": -6.7,
+  "marketCap": "8.8B",
   "sector": "Materials",
   "domain": "mineralresources.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 51.96
-    },
     {
       "date": "2025-12-28",
       "price": 55.24
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 43.47
+    },
+    {
+      "date": "2026-12-27",
+      "price": 44.44
     }
   ],
   "testsPassed": 6,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.14,
-      "threshold": 15.1,
-      "label": "8.1x vs 15.1x sector"
+      "value": 8.32,
+      "threshold": 15.28,
+      "label": "8.3x vs 15.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.97,
+      "value": 2.01,
       "threshold": 1.5,
-      "label": "1.97x vs 1.5x"
+      "label": "2.01x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 5.43,
+      "value": 5.51,
       "threshold": 10.0,
-      "label": "5.4x vs 10x"
+      "label": "5.5x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 6.26,
+      "value": 6.13,
       "threshold": 5.0,
-      "label": "6.3% vs 5%"
+      "label": "6.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 16.38,
-      "threshold": 8.14,
-      "label": "Fwd 16.4x vs Trail 8.1x"
+      "value": 16.75,
+      "threshold": 8.32,
+      "label": "Fwd 16.7x vs Trail 8.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.02,
       "threshold": 0.5,
-      "label": "P/S 1.3x ÷ Growth 56.2% = 0.02"
+      "label": "P/S 1.4x ÷ Growth 56.2% = 0.02"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.14,
-    "sectorPe": 17.76,
-    "pb": 1.97,
-    "ps": 1.34,
-    "evEbitda": 5.43,
-    "fcfYield": 6.26,
-    "forwardPe": 16.38,
+    "pe": 8.32,
+    "sectorPe": 17.98,
+    "pb": 2.01,
+    "ps": 1.37,
+    "evEbitda": 5.51,
+    "fcfYield": 6.13,
+    "forwardPe": 16.75,
     "dividendYield": 1.91,
     "revenueGrowth": 56.2,
     "profitMargin": 16.42,

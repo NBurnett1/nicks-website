@@ -1,16 +1,12 @@
 {
   "ticker": "RRL",
   "name": "REGIS FPO [RRL]",
-  "price": 6.67,
-  "valuationScore": -14.3,
+  "price": 6.68,
+  "valuationScore": -26.5,
   "marketCap": "5.1B",
   "sector": "Basic Materials",
   "domain": "regisresources.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 7.13
-    },
     {
       "date": "2025-12-28",
       "price": 7.4
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 6.67
+    },
+    {
+      "date": "2026-12-27",
+      "price": 6.68
     }
   ],
   "testsPassed": 7,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 7.1,
-      "threshold": 15.22,
-      "label": "7.1x vs 15.2x sector"
+      "value": 7.11,
+      "threshold": 15.42,
+      "label": "7.1x vs 15.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.31,
+      "value": 2.32,
       "threshold": 1.5,
-      "label": "2.31x vs 1.5x"
+      "label": "2.32x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 14.02,
+      "value": 14.0,
       "threshold": 5.0,
       "label": "14.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 6.66,
-      "threshold": 7.1,
+      "value": 6.68,
+      "threshold": 7.11,
       "label": "Fwd 6.7x vs Trail 7.1x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 7.1,
-    "sectorPe": 17.91,
-    "pb": 2.31,
-    "ps": 2.15,
+    "pe": 7.11,
+    "sectorPe": 18.15,
+    "pb": 2.32,
+    "ps": 2.16,
     "evEbitda": 3.3,
-    "fcfYield": 14.02,
-    "forwardPe": 6.66,
+    "fcfYield": 14.0,
+    "forwardPe": 6.68,
     "dividendYield": 4.5,
     "revenueGrowth": 44.9,
     "profitMargin": 30.44,

@@ -1,16 +1,12 @@
 {
   "ticker": "MND",
   "name": "MONADEL FPO [MND]",
-  "price": 34.69,
-  "valuationScore": 4.8,
+  "price": 34.65,
+  "valuationScore": 4.7,
   "marketCap": "3.5B",
   "sector": "Industrials",
   "domain": "monadelphous.com.au",
   "chartData": [
-    {
-      "date": "2025-12-21",
-      "price": 25.46
-    },
     {
       "date": "2025-12-28",
       "price": 25.84
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-20",
       "price": 34.69
+    },
+    {
+      "date": "2026-12-27",
+      "price": 34.65
     }
   ],
   "testsPassed": 4,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 27.53,
-      "threshold": 19.53,
-      "label": "27.5x vs 19.5x sector"
+      "value": 27.5,
+      "threshold": 19.62,
+      "label": "27.5x vs 19.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 6.1,
+      "value": 6.09,
       "threshold": 1.5,
-      "label": "6.10x vs 1.5x"
+      "label": "6.09x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 17.33,
+      "value": 17.31,
       "threshold": 10.0,
       "label": "17.3x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.84,
+      "value": 5.85,
       "threshold": 5.0,
       "label": "5.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 23.76,
-      "threshold": 27.53,
-      "label": "Fwd 23.8x vs Trail 27.5x"
+      "value": 23.74,
+      "threshold": 27.5,
+      "label": "Fwd 23.7x vs Trail 27.5x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 27.53,
-    "sectorPe": 22.97,
-    "pb": 6.1,
+    "pe": 27.5,
+    "sectorPe": 23.09,
+    "pb": 6.09,
     "ps": 1.25,
-    "evEbitda": 17.33,
-    "fcfYield": 5.84,
-    "forwardPe": 23.76,
+    "evEbitda": 17.31,
+    "fcfYield": 5.85,
+    "forwardPe": 23.74,
     "dividendYield": 3.4,
     "revenueGrowth": 19.2,
     "profitMargin": 4.55,
