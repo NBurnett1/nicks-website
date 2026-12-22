@@ -2,8 +2,8 @@
   "ticker": "BPT",
   "name": "BEACH FPO [BPT]",
   "price": 0.94,
-  "valuationScore": 16.6,
-  "marketCap": "2.1B",
+  "valuationScore": -7.7,
+  "marketCap": "—",
   "sector": "Energy",
   "domain": "beachenergy.com.au",
   "chartData": [
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 7.83,
-      "threshold": 17.18,
-      "label": "7.8x vs 17.2x sector"
+      "value": 7.79,
+      "threshold": 17.07,
+      "label": "7.8x vs 17.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -246,16 +246,16 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": false,
-      "value": -7.18,
+      "passed": null,
+      "value": null,
       "threshold": 5.0,
-      "label": "-7.2% vs 5%"
+      "label": "No FCF data"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 5.99,
-      "threshold": 7.83,
+      "value": 5.96,
+      "threshold": 7.79,
       "label": "Fwd 6.0x vs Trail 7.8x"
     },
     "profitabilityCheck": {
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": -17.1,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "FAIL — Revenue declining -17.1%"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 7.83,
-    "sectorPe": 20.21,
+    "pe": 7.79,
+    "sectorPe": 20.08,
     "pb": 0.65,
-    "ps": 1.12,
+    "ps": null,
     "evEbitda": 2.94,
-    "fcfYield": -7.18,
-    "forwardPe": 5.99,
+    "fcfYield": null,
+    "forwardPe": 5.96,
     "dividendYield": 4.32,
     "revenueGrowth": -17.1,
     "profitMargin": 14.65,

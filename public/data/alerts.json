@@ -1,16 +1,70 @@
 {
-  "lastUpdated": "2026-12-22T12:59:50.797520+11:00",
+  "lastUpdated": "2026-12-23T01:51:53.194582+11:00",
   "stocksScanned": 129,
-  "totalAlerts": 108,
+  "totalAlerts": 118,
   "alerts": [
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "critical",
+      "ticker": "SDF",
+      "exchange": "ASX",
+      "headline": "9.2x average volume detected",
+      "detail": "Volume: 57,321,980 vs 20-day avg: 6,233,465 | Price up 0.0%",
+      "timestamp": "2026-12-22T14:50:57.502714+00:00"
+    },
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "critical",
+      "ticker": "REH",
+      "exchange": "ASX",
+      "headline": "4.0x average volume detected",
+      "detail": "Volume: 2,149,440 vs 20-day avg: 533,228 | Price down 0.1%",
+      "timestamp": "2026-12-22T14:51:33.441083+00:00"
+    },
+    {
+      "type": "INSIDER_SELL",
+      "severity": "high",
+      "ticker": "GMG",
+      "exchange": "ASX",
+      "headline": "Goodman (Gregory Leith) (Chief Executive Officer) sold 340,955 shares ($6,101,082)",
+      "detail": "Sale at price 17.89 per share.",
+      "timestamp": "2026-12-21 00:00:00"
+    },
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "high",
+      "ticker": "PPE",
+      "exchange": "ASX",
+      "headline": "3.2x average volume detected",
+      "detail": "Volume: 178,953 vs 20-day avg: 55,506 | Price up 4.2%",
+      "timestamp": "2026-12-22T14:50:29.113745+00:00"
+    },
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "high",
+      "ticker": "SKC",
+      "exchange": "ASX",
+      "headline": "3.1x average volume detected",
+      "detail": "Volume: 229,409 vs 20-day avg: 73,856 | Price down 0.9%",
+      "timestamp": "2026-12-22T14:51:11.394300+00:00"
+    },
+    {
+      "type": "EXTREME VOLUME",
+      "severity": "high",
+      "ticker": "APA",
+      "exchange": "ASX",
+      "headline": "3.0x average volume detected",
+      "detail": "Volume: 13,942,382 vs 20-day avg: 4,601,702 | Price down 0.0%",
+      "timestamp": "2026-12-22T14:51:14.019189+00:00"
+    },
     {
       "type": "PRICE_MOVE",
       "severity": "high",
       "ticker": "ALU",
       "exchange": "ASX",
-      "headline": "Stock plunged 9.4% in one session",
-      "detail": "$0.26 → $0.24",
-      "timestamp": "2026-12-22T01:59:50.156975+00:00"
+      "headline": "Stock plunged 7.5% in one session",
+      "detail": "$0.26 → $0.25",
+      "timestamp": "2026-12-22T14:51:53.194459+00:00"
     },
     {
       "type": "INSIDER_BUY",
@@ -26,7 +80,7 @@
       "severity": "medium",
       "ticker": "RHC",
       "exchange": "ASX",
-      "headline": "Drummond (Craig) (Director (Non-Executive)) purchased 10,000 shares ($343,081)",
+      "headline": "Drummond (Craig) (Independent Non-Executive Director) purchased 10,000 shares ($343,081)",
       "detail": "Purchase at price 34.31 per share.",
       "timestamp": "2026-11-30 00:00:00"
     },
@@ -163,11 +217,20 @@
     {
       "type": "VOLUME SPIKE",
       "severity": "medium",
+      "ticker": "PME",
+      "exchange": "ASX",
+      "headline": "2.6x average volume detected",
+      "detail": "Volume: 931,061 vs 20-day avg: 353,148 | Price down 1.8%",
+      "timestamp": "2026-12-22T14:51:05.493482+00:00"
+    },
+    {
+      "type": "VOLUME SPIKE",
+      "severity": "medium",
       "ticker": "ALU",
       "exchange": "ASX",
-      "headline": "2.0x average volume detected",
-      "detail": "Volume: 382,745 vs 20-day avg: 188,649 | Price down 9.4%",
-      "timestamp": "2026-12-22T01:59:49.972674+00:00"
+      "headline": "3.0x average volume detected",
+      "detail": "Volume: 562,862 vs 20-day avg: 188,649 | Price down 7.5%",
+      "timestamp": "2026-12-22T14:51:53.069815+00:00"
     },
     {
       "type": "INSIDER_BUY",
@@ -190,19 +253,19 @@
     {
       "type": "INSIDER_BUY",
       "severity": "low",
-      "ticker": "BSL",
+      "ticker": "ALQ",
       "exchange": "ASX",
-      "headline": "Morley (Michael John) (Director (Non-Executive)) purchased 3,000 shares ($63,445)",
-      "detail": "Purchase at price 21.15 per share.",
+      "headline": "Possemiers (Peter) (Independent Non-Executive Director) purchased 1,450 shares ($16,949)",
+      "detail": "Purchase at price 11.69 per share.",
       "timestamp": "2026-11-24 00:00:00"
     },
     {
       "type": "INSIDER_BUY",
       "severity": "low",
-      "ticker": "ALQ",
+      "ticker": "BSL",
       "exchange": "ASX",
-      "headline": "Possemiers (Peter) (Independent Non-Executive Director) purchased 1,450 shares ($16,949)",
-      "detail": "Purchase at price 11.69 per share.",
+      "headline": "Morley (Michael John) (Director (Non-Executive)) purchased 3,000 shares ($63,445)",
+      "detail": "Purchase at price 21.15 per share.",
       "timestamp": "2026-11-24 00:00:00"
     },
     {
@@ -334,17 +397,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "RMD",
-      "exchange": "ASX",
-      "headline": "How Is ResMed's Stock Performance Compared to Other Medical Devices Stocks?",
-      "detail": "Source: Barchart",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/82ccc888ce87f9a41c21a9abd1dc179b.jpg",
-      "timestamp": "2026-12-14T14:05:35Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "APX",
       "exchange": "ASX",
       "headline": "Top 3 Australian AI Stocks To Watch In December 2026",
@@ -435,17 +487,6 @@
       "severity": "low",
       "ticker": "APA",
       "exchange": "ASX",
-      "headline": "Australia’s APA Group shares fall after $744 mln equity raising",
-      "detail": "Source: Investing.com",
-      "sentiment": "neutral",
-      "thumbnail": null,
-      "timestamp": "2026-12-15T05:49:57Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "APA",
-      "exchange": "ASX",
       "headline": "APA Group concludes $709m placement for power generation growth",
       "detail": "Source: Power Technology",
       "sentiment": "positive",
@@ -462,17 +503,6 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/just_food_692/740028c9544cfb477f2fd0feaa374504.jpg",
       "timestamp": "2026-12-15T12:33:14Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "BHP",
-      "exchange": "ASX",
-      "headline": "Can Freeport-McMoRan's Growth Projects Power Its Next Production Boom?",
-      "detail": "Source: Zacks",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/f1ee7b920af719fafcddef8193b0f99a.jpg_up.jpg",
-      "timestamp": "2026-12-15T13:16:00Z"
     },
     {
       "type": "NEWS",
@@ -508,6 +538,15 @@
       "timestamp": "2026-12-15T19:10:39Z"
     },
     {
+      "type": "INSIDER_BUY",
+      "severity": "low",
+      "ticker": "WTC",
+      "exchange": "ASX",
+      "headline": "Ebbeck (Timothy) (Director (Non-Executive)) purchased 916 shares ($32,282)",
+      "detail": "Purchase at price 35.24 per share.",
+      "timestamp": "2026-12-16 00:00:00"
+    },
+    {
       "type": "NEWS",
       "severity": "low",
       "ticker": "LNW",
@@ -532,7 +571,7 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "ORG",
+      "ticker": "WBC",
       "exchange": "ASX",
       "headline": "Delorean targets 50-plus bioenergy projects as SA1 moves towards production",
       "detail": "Source: Proactive",
@@ -543,7 +582,7 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "WBC",
+      "ticker": "ORG",
       "exchange": "ASX",
       "headline": "Delorean targets 50-plus bioenergy projects as SA1 moves towards production",
       "detail": "Source: Proactive",
@@ -572,17 +611,6 @@
       "sentiment": "neutral",
       "thumbnail": null,
       "timestamp": "2026-12-16T13:24:47Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "WOW",
-      "exchange": "ASX",
-      "headline": "Woolworths cyberattack halts online orders until new year",
-      "detail": "Source: Retail Insight Network",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/retail_insight_network_724/7956d5bcc9bd02024287c0f4846c5cc9.jpg",
-      "timestamp": "2026-12-16T13:52:41Z"
     },
     {
       "type": "NEWS",
@@ -950,17 +978,6 @@
     {
       "type": "NEWS",
       "severity": "low",
-      "ticker": "RIO",
-      "exchange": "ASX",
-      "headline": "Rio Tinto (LSE:RIO) Stock Looks Fairly Valued As 74% Five Year Run Continues",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/71a0e9bde60fe3fe4270d59f307242be.jpg",
-      "timestamp": "2026-12-20T15:08:27Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
       "ticker": "PME",
       "exchange": "ASX",
       "headline": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
@@ -1126,6 +1143,17 @@
     {
       "type": "NEWS",
       "severity": "low",
+      "ticker": "BHP",
+      "exchange": "ASX",
+      "headline": "This High-Yield Stock Could Lower Its Dividends in 2027. You Should Still Buy It.",
+      "detail": "Source: Barchart",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/3073240fb3c9f6c91f213059bd83f4c9.jpg",
+      "timestamp": "2026-12-22T00:30:03Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
       "ticker": "NST",
       "exchange": "ASX",
       "headline": "Novo Resources targets next Hemi-style gold discovery in 2027 - ICYMI",
@@ -1144,6 +1172,72 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/proactive_ca_346/10ae8951ee0881da84a94e401a0d434a.jpg",
       "timestamp": "2026-12-22T01:19:00Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "AGL",
+      "exchange": "ASX",
+      "headline": "APA Secures Five-Year Gas Pipeline Deal With AGL Energy",
+      "detail": "Source: Oilprice.com",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/oilprice.com/ed47b4c42a53e4ef407ea20f27868315.jpg_up.jpg",
+      "timestamp": "2026-12-22T04:45:00Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "APA",
+      "exchange": "ASX",
+      "headline": "APA Secures Five-Year Gas Pipeline Deal With AGL Energy",
+      "detail": "Source: Oilprice.com",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/oilprice.com/ed47b4c42a53e4ef407ea20f27868315.jpg_up.jpg",
+      "timestamp": "2026-12-22T04:45:00Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "RIO",
+      "exchange": "ASX",
+      "headline": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto",
+      "detail": "Source: Reuters",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/reuters.com/a1bf433a9cc4aa1c5cf8985e7c453c41.jpg_up.jpg",
+      "timestamp": "2026-12-22T10:20:45Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "CHC",
+      "exchange": "ASX",
+      "headline": "Charter Hall Group (ASX:CHC) Declares Dividend As Undervalued Narrative Faces A P E Reality",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/153ebe26ce7e974739f872cf97a24d6a.jpg",
+      "timestamp": "2026-12-22T12:10:54Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "WOW",
+      "exchange": "ASX",
+      "headline": "Woolworths begins system recovery after cyber incidents disrupt sales",
+      "detail": "Source: Retail Insight Network",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/retail_insight_network_724/d6817d960b1216d0f9dfceb8d01f517d.jpg",
+      "timestamp": "2026-12-22T13:44:04Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "ILU",
+      "exchange": "ASX",
+      "headline": "McLaren Minerals completes Barossa Zircon Project acquisition",
+      "detail": "Source: Mining Technology",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/mining_technology_700/38946320cb21c9ace1e00ac96faefc53.jpg",
+      "timestamp": "2026-12-22T13:53:43Z"
     }
   ]
 }
