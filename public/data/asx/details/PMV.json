@@ -1,7 +1,7 @@
 {
   "ticker": "PMV",
   "name": "PREM INV. FPO [PMV]",
-  "price": 11.12,
+  "price": 11.2,
   "valuationScore": -7.6,
   "marketCap": "1.8B",
   "sector": "Consumer Discretionary",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-27",
-      "price": 11.12
+      "price": 11.2
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 13.9,
-      "threshold": 13.8,
-      "label": "13.9x vs 13.8x sector"
+      "value": 14.0,
+      "threshold": 13.87,
+      "label": "14.0x vs 13.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.84,
+      "value": 1.86,
       "threshold": 1.5,
-      "label": "1.84x vs 1.5x"
+      "label": "1.86x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 15.03,
+      "value": 14.93,
       "threshold": 5.0,
-      "label": "15.0% vs 5%"
+      "label": "14.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 11.93,
-      "threshold": 13.9,
-      "label": "Fwd 11.9x vs Trail 13.9x"
+      "value": 12.01,
+      "threshold": 14.0,
+      "label": "Fwd 12.0x vs Trail 14.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 13.9,
-    "sectorPe": 16.23,
-    "pb": 1.84,
-    "ps": 2.2,
+    "pe": 14.0,
+    "sectorPe": 16.31,
+    "pb": 1.86,
+    "ps": 2.21,
     "evEbitda": 8.91,
-    "fcfYield": 15.03,
-    "forwardPe": 11.93,
+    "fcfYield": 14.93,
+    "forwardPe": 12.01,
     "dividendYield": 7.41,
     "revenueGrowth": null,
     "profitMargin": 15.98,
