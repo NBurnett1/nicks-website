@@ -1,9 +1,9 @@
 {
   "ticker": "IPH",
   "name": "IPHLIMITED FPO [IPH]",
-  "price": 3.68,
-  "valuationScore": -14.0,
-  "marketCap": "945M",
+  "price": 3.64,
+  "valuationScore": -14.2,
+  "marketCap": "935M",
   "sector": "Industrials",
   "domain": "iphlimited.com",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-27",
-      "price": 3.68
+      "price": 3.64
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 6,
+  "grade": "A",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 11.87,
-      "threshold": 19.93,
-      "label": "11.9x vs 19.9x sector"
+      "value": 11.74,
+      "threshold": 19.92,
+      "label": "11.7x vs 19.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
-      "passed": false,
-      "value": 1.52,
+      "passed": true,
+      "value": 1.5,
       "threshold": 1.5,
-      "label": "1.52x vs 1.5x"
+      "label": "1.50x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 16.36,
+      "value": 16.54,
       "threshold": 5.0,
-      "label": "16.4% vs 5%"
+      "label": "16.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 7.98,
-      "threshold": 11.87,
-      "label": "Fwd 8.0x vs Trail 11.9x"
+      "value": 7.89,
+      "threshold": 11.74,
+      "label": "Fwd 7.9x vs Trail 11.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 11.87,
-    "sectorPe": 23.45,
-    "pb": 1.52,
-    "ps": 1.33,
+    "pe": 11.74,
+    "sectorPe": 23.44,
+    "pb": 1.5,
+    "ps": 1.32,
     "evEbitda": 6.94,
-    "fcfYield": 16.36,
-    "forwardPe": 7.98,
-    "dividendYield": 10.86,
+    "fcfYield": 16.54,
+    "forwardPe": 7.89,
+    "dividendYield": 10.68,
     "revenueGrowth": -5.0,
     "profitMargin": 11.32,
     "operatingMargin": 18.72,

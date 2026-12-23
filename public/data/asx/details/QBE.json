@@ -1,9 +1,9 @@
 {
   "ticker": "QBE",
   "name": "QBE INSUR. FPO [QBE]",
-  "price": 28.7,
-  "valuationScore": -1.1,
-  "marketCap": "42.9B",
+  "price": 28.85,
+  "valuationScore": -0.9,
+  "marketCap": "43.1B",
   "sector": "Financials",
   "domain": "qbe.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-27",
-      "price": 28.7
+      "price": 28.85
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.41,
-      "threshold": 15.35,
-      "label": "13.4x vs 15.3x sector"
+      "value": 13.67,
+      "threshold": 15.24,
+      "label": "13.7x vs 15.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.59,
+      "value": 2.61,
       "threshold": 1.5,
-      "label": "2.59x vs 1.5x"
+      "label": "2.61x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 8.03,
+      "value": 7.99,
       "threshold": 5.0,
       "label": "8.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 13.3,
-      "threshold": 13.41,
-      "label": "Fwd 13.3x vs Trail 13.4x"
+      "value": 13.36,
+      "threshold": 13.67,
+      "label": "Fwd 13.4x vs Trail 13.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 13.41,
-    "sectorPe": 18.06,
-    "pb": 2.59,
-    "ps": 2.21,
+    "pe": 13.67,
+    "sectorPe": 17.93,
+    "pb": 2.61,
+    "ps": 2.22,
     "evEbitda": 12.72,
-    "fcfYield": 8.03,
-    "forwardPe": 13.3,
-    "dividendYield": 4.0,
+    "fcfYield": 7.99,
+    "forwardPe": 13.36,
+    "dividendYield": 3.91,
     "revenueGrowth": 8.3,
     "profitMargin": 11.15,
     "operatingMargin": 16.4,

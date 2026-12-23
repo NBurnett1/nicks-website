@@ -1,8 +1,8 @@
 {
   "ticker": "PMV",
   "name": "PREM INV. FPO [PMV]",
-  "price": 11.24,
-  "valuationScore": -7.8,
+  "price": 11.27,
+  "valuationScore": -7.7,
   "marketCap": "1.8B",
   "sector": "Consumer Discretionary",
   "domain": "premierinvestments.com.au",
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-27",
-      "price": 11.24
+      "price": 11.27
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 4,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
-      "value": 14.06,
+      "passed": false,
+      "value": 14.09,
       "threshold": 14.08,
       "label": "14.1x vs 14.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.86,
+      "value": 1.87,
       "threshold": 1.5,
-      "label": "1.86x vs 1.5x"
+      "label": "1.87x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 14.87,
+      "value": 14.83,
       "threshold": 5.0,
-      "label": "14.9% vs 5%"
+      "label": "14.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.06,
-      "threshold": 14.06,
+      "value": 12.09,
+      "threshold": 14.09,
       "label": "Fwd 12.1x vs Trail 14.1x"
     },
     "profitabilityCheck": {
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 14.06,
-    "sectorPe": 16.57,
-    "pb": 1.86,
-    "ps": 2.22,
+    "pe": 14.09,
+    "sectorPe": 16.56,
+    "pb": 1.87,
+    "ps": 2.23,
     "evEbitda": 8.94,
-    "fcfYield": 14.87,
-    "forwardPe": 12.06,
-    "dividendYield": 7.41,
+    "fcfYield": 14.83,
+    "forwardPe": 12.09,
+    "dividendYield": 7.26,
     "revenueGrowth": null,
     "profitMargin": 15.98,
     "operatingMargin": 20.68,
