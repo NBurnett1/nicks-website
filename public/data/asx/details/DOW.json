@@ -1,9 +1,9 @@
 {
   "ticker": "DOW",
   "name": "DOWNER EDI FPO [DOW]",
-  "price": 8.16,
+  "price": 8.21,
   "valuationScore": -3.3,
-  "marketCap": "5.2B",
+  "marketCap": "5.3B",
   "sector": "Industrials",
   "domain": "downergroup.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-27",
-      "price": 8.16
+      "price": 8.22
     }
   ],
   "testsPassed": 2,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 24.73,
-      "threshold": 19.72,
-      "label": "24.7x vs 19.7x sector"
+      "value": 24.89,
+      "threshold": 19.93,
+      "label": "24.9x vs 19.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.74,
+      "value": 2.76,
       "threshold": 1.5,
-      "label": "2.74x vs 1.5x"
+      "label": "2.76x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 10.83,
+      "value": 10.86,
       "threshold": 10.0,
-      "label": "10.8x vs 10x"
+      "label": "10.9x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 8.29,
+      "value": 8.23,
       "threshold": 5.0,
-      "label": "8.3% vs 5%"
+      "label": "8.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 16.01,
-      "threshold": 24.73,
-      "label": "Fwd 16.0x vs Trail 24.7x"
+      "value": 16.12,
+      "threshold": 24.89,
+      "label": "Fwd 16.1x vs Trail 24.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 24.73,
-    "sectorPe": 23.2,
-    "pb": 2.74,
+    "pe": 24.89,
+    "sectorPe": 23.45,
+    "pb": 2.76,
     "ps": 0.54,
-    "evEbitda": 10.83,
-    "fcfYield": 8.29,
-    "forwardPe": 16.01,
+    "evEbitda": 10.86,
+    "fcfYield": 8.23,
+    "forwardPe": 16.12,
     "dividendYield": 3.63,
     "revenueGrowth": -7.7,
     "profitMargin": 2.23,
