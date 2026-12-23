@@ -1,8 +1,8 @@
 {
   "ticker": "AMC",
   "name": "AMCOR PLC CDI 1:1 [AMC]",
-  "price": 63.12,
-  "valuationScore": 1.3,
+  "price": 63.3,
+  "valuationScore": 1.2,
   "marketCap": "29.2B",
   "sector": "Materials",
   "domain": "amcor.com",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-27",
-      "price": 63.12
+      "price": 63.3
     }
   ],
   "testsPassed": 3,
@@ -226,8 +226,8 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 18.67,
-      "threshold": 15.49,
+      "value": 18.73,
+      "threshold": 15.52,
       "label": "18.7x vs 15.5x sector"
     },
     "pbBelowBook": {
@@ -240,23 +240,23 @@
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 12.63,
+      "value": 12.66,
       "threshold": 10.0,
-      "label": "12.6x vs 10x"
+      "label": "12.7x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.08,
+      "value": 3.07,
       "threshold": 5.0,
       "label": "3.1% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 10.54,
-      "threshold": 18.67,
-      "label": "Fwd 10.5x vs Trail 18.7x"
+      "value": 10.57,
+      "threshold": 18.73,
+      "label": "Fwd 10.6x vs Trail 18.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 18.67,
-    "sectorPe": 18.22,
+    "pe": 18.73,
+    "sectorPe": 18.26,
     "pb": 1.75,
     "ps": 1.22,
-    "evEbitda": 12.63,
-    "fcfYield": 3.08,
-    "forwardPe": 10.54,
+    "evEbitda": 12.66,
+    "fcfYield": 3.07,
+    "forwardPe": 10.57,
     "dividendYield": 5.98,
     "revenueGrowth": 6.7,
     "profitMargin": 4.55,

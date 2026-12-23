@@ -1,8 +1,8 @@
 {
   "ticker": "BSL",
   "name": "BLUESCOPE FPO [BSL]",
-  "price": 35.3,
-  "valuationScore": 0.2,
+  "price": 35.48,
+  "valuationScore": 0.4,
   "marketCap": "—",
   "sector": "Basic Materials",
   "domain": "bluescope.com",
@@ -217,32 +217,32 @@
     },
     {
       "date": "2026-12-27",
-      "price": 35.3
+      "price": 35.47
     }
   ],
-  "testsPassed": 4,
-  "grade": "C",
+  "testsPassed": 2,
+  "grade": "D",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 19.5,
-      "threshold": 15.78,
-      "label": "19.5x vs 15.8x sector"
+      "value": 19.49,
+      "threshold": 15.41,
+      "label": "19.5x vs 15.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
-      "passed": true,
-      "value": 1.5,
+      "passed": false,
+      "value": 1.51,
       "threshold": 1.5,
-      "label": "1.50x vs 1.5x"
+      "label": "1.51x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
-      "passed": true,
-      "value": 9.97,
+      "passed": false,
+      "value": 10.06,
       "threshold": 10.0,
-      "label": "10.0x vs 10x"
+      "label": "10.1x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
@@ -254,8 +254,8 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.56,
-      "threshold": 19.5,
+      "value": 12.62,
+      "threshold": 19.49,
       "label": "Fwd 12.6x vs Trail 19.5x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 19.5,
-    "sectorPe": 18.56,
-    "pb": 1.5,
+    "pe": 19.49,
+    "sectorPe": 18.13,
+    "pb": 1.51,
     "ps": null,
-    "evEbitda": 9.97,
+    "evEbitda": 10.06,
     "fcfYield": null,
-    "forwardPe": 12.56,
+    "forwardPe": 12.62,
     "dividendYield": 3.72,
     "revenueGrowth": 0.6,
     "profitMargin": 4.81,
