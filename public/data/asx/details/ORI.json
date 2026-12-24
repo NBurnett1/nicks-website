@@ -1,8 +1,8 @@
 {
   "ticker": "ORI",
   "name": "ORICA FPO [ORI]",
-  "price": 22.96,
-  "valuationScore": 8.8,
+  "price": 23.09,
+  "valuationScore": 5.5,
   "marketCap": "10.7B",
   "sector": "Basic Materials",
   "domain": "orica.com",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-27",
-      "price": 22.96
+      "price": 23.09
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 41.0,
-      "threshold": 15.41,
-      "label": "41.0x vs 15.4x sector"
+      "value": 41.23,
+      "threshold": 15.85,
+      "label": "41.2x vs 15.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.83,
+      "value": 2.84,
       "threshold": 1.5,
-      "label": "2.83x vs 1.5x"
+      "label": "2.84x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.44,
+      "value": 3.42,
       "threshold": 5.0,
       "label": "3.4% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.35,
-      "threshold": 41.0,
-      "label": "Fwd 15.4x vs Trail 41.0x"
+      "value": 15.44,
+      "threshold": 41.23,
+      "label": "Fwd 15.4x vs Trail 41.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 41.0,
-    "sectorPe": 18.13,
-    "pb": 2.83,
-    "ps": 1.29,
+    "pe": 41.23,
+    "sectorPe": 18.65,
+    "pb": 2.84,
+    "ps": 1.3,
     "evEbitda": 12.58,
-    "fcfYield": 3.44,
-    "forwardPe": 15.35,
-    "dividendYield": 2.81,
+    "fcfYield": 3.42,
+    "forwardPe": 15.44,
+    "dividendYield": 2.79,
     "revenueGrowth": 4.2,
     "profitMargin": 3.19,
     "operatingMargin": 7.83,

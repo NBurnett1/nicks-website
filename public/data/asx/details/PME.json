@@ -1,9 +1,9 @@
 {
   "ticker": "PME",
   "name": "PROMEDICUS FPO [PME]",
-  "price": 263.22,
+  "price": 268.73,
   "valuationScore": 60.0,
-  "marketCap": "27.5B",
+  "marketCap": "28.1B",
   "sector": "Healthcare",
   "domain": "promed.com.au",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2026-12-27",
-      "price": 263.22
+      "price": 268.73
     }
   ],
-  "testsPassed": 3,
-  "grade": "C",
+  "testsPassed": 2,
+  "grade": "D",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 107.88,
-      "threshold": 27.89,
-      "label": "107.9x vs 27.9x sector"
+      "value": 105.8,
+      "threshold": 27.64,
+      "label": "105.8x vs 27.6x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 60.99,
+      "value": 62.26,
       "threshold": 1.5,
-      "label": "60.99x vs 1.5x"
+      "label": "62.26x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 0.36,
+      "value": 0.35,
       "threshold": 5.0,
-      "label": "0.4% vs 5%"
+      "label": "0.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
-      "passed": true,
-      "value": 106.37,
-      "threshold": 107.88,
-      "label": "Fwd 106.4x vs Trail 107.9x"
+      "passed": false,
+      "value": 108.6,
+      "threshold": 105.8,
+      "label": "Fwd 108.6x vs Trail 105.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 5.77,
+      "value": 5.89,
       "threshold": 0.5,
-      "label": "P/S 105.1x ÷ Growth 18.2% = 5.77"
+      "label": "P/S 107.3x ÷ Growth 18.2% = 5.89"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 107.88,
-    "sectorPe": 32.81,
-    "pb": 60.99,
-    "ps": 105.08,
+    "pe": 105.8,
+    "sectorPe": 32.51,
+    "pb": 62.26,
+    "ps": 107.28,
     "evEbitda": 140.42,
-    "fcfYield": 0.36,
-    "forwardPe": 106.37,
-    "dividendYield": 0.25,
+    "fcfYield": 0.35,
+    "forwardPe": 108.6,
+    "dividendYield": 0.26,
     "revenueGrowth": 18.2,
     "profitMargin": 101.4,
     "operatingMargin": 74.94,

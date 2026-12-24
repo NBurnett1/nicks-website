@@ -1,7 +1,7 @@
 {
   "ticker": "SUL",
   "name": "SUPARETAIL FPO [SUL]",
-  "price": 12.79,
+  "price": 12.75,
   "valuationScore": -6.8,
   "marketCap": "2.9B",
   "sector": "Consumer Discretionary",
@@ -217,18 +217,18 @@
     },
     {
       "date": "2026-12-27",
-      "price": 12.79
+      "price": 12.75
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 6,
+  "grade": "A",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": false,
-      "value": 14.05,
-      "threshold": 14.0,
-      "label": "14.1x vs 14.0x sector"
+      "passed": true,
+      "value": 14.01,
+      "threshold": 14.15,
+      "label": "14.0x vs 14.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 13.75,
+      "value": 13.79,
       "threshold": 5.0,
       "label": "13.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.32,
-      "threshold": 14.05,
-      "label": "Fwd 12.3x vs Trail 14.1x"
+      "value": 12.28,
+      "threshold": 14.01,
+      "label": "Fwd 12.3x vs Trail 14.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 14.05,
-    "sectorPe": 16.47,
+    "pe": 14.01,
+    "sectorPe": 16.64,
     "pb": 2.22,
     "ps": 0.69,
     "evEbitda": 9.23,
-    "fcfYield": 13.75,
-    "forwardPe": 12.32,
-    "dividendYield": 5.2,
+    "fcfYield": 13.79,
+    "forwardPe": 12.28,
+    "dividendYield": 5.12,
     "revenueGrowth": 2.1,
     "profitMargin": 4.9,
     "operatingMargin": 8.51,
