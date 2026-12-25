@@ -2,8 +2,8 @@
   "ticker": "WOW",
   "name": "WOOLWORTHS FPO [WOW]",
   "price": 36.6,
-  "valuationScore": 9.2,
-  "marketCap": "—",
+  "valuationScore": 9.3,
+  "marketCap": "44.7B",
   "sector": "Consumer Staples",
   "domain": "woolworthsgroup.com.au",
   "chartData": [
@@ -220,15 +220,15 @@
       "price": 36.6
     }
   ],
-  "testsPassed": 2,
-  "grade": "D",
+  "testsPassed": 3,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 39.35,
+      "value": 39.78,
       "threshold": 25.49,
-      "label": "39.4x vs 25.5x sector"
+      "label": "39.8x vs 25.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -246,17 +246,17 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": null,
-      "value": null,
+      "passed": false,
+      "value": 4.84,
       "threshold": 5.0,
-      "label": "No FCF data"
+      "label": "4.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
       "value": 23.47,
-      "threshold": 39.35,
-      "label": "Fwd 23.5x vs Trail 39.4x"
+      "threshold": 39.78,
+      "label": "Fwd 23.5x vs Trail 39.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": null,
-      "value": null,
+      "passed": true,
+      "value": 0.16,
       "threshold": 0.5,
-      "label": "No P/S or growth data"
+      "label": "P/S 0.6x ÷ Growth 3.8% = 0.16"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 39.35,
+    "pe": 39.78,
     "sectorPe": 29.99,
     "pb": 9.31,
-    "ps": null,
+    "ps": 0.62,
     "evEbitda": 17.13,
-    "fcfYield": null,
+    "fcfYield": 4.84,
     "forwardPe": 23.47,
-    "dividendYield": 2.66,
+    "dividendYield": 2.65,
     "revenueGrowth": 3.8,
     "profitMargin": 1.59,
     "operatingMargin": 3.02,
