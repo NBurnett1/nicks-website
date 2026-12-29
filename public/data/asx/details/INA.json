@@ -1,7 +1,7 @@
 {
   "ticker": "INA",
   "name": "INGENIA STAPLED [INA]",
-  "price": 3.74,
+  "price": 3.75,
   "valuationScore": -3.4,
   "marketCap": "1.5B",
   "sector": "Real Estate",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 3.74
+      "price": 3.75
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.31,
-      "threshold": 9.0,
-      "label": "8.3x vs 9.0x sector"
+      "value": 8.33,
+      "threshold": 9.07,
+      "label": "8.3x vs 9.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.87,
+      "value": 0.88,
       "threshold": 1.5,
-      "label": "0.87x vs 1.5x"
+      "label": "0.88x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.0,
+      "value": 6.98,
       "threshold": 5.0,
       "label": "7.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 9.2,
-      "threshold": 8.31,
+      "value": 9.22,
+      "threshold": 8.33,
       "label": "Fwd 9.2x vs Trail 8.3x"
     },
     "profitabilityCheck": {
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.2,
       "threshold": 0.5,
-      "label": "P/S 2.6x ÷ Growth 13.3% = 0.20"
+      "label": "P/S 2.7x ÷ Growth 13.3% = 0.20"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.31,
-    "sectorPe": 10.58,
-    "pb": 0.87,
+    "pe": 8.33,
+    "sectorPe": 10.67,
+    "pb": 0.88,
     "ps": 2.65,
     "evEbitda": 14.23,
-    "fcfYield": 7.0,
-    "forwardPe": 9.2,
+    "fcfYield": 6.98,
+    "forwardPe": 9.22,
     "dividendYield": 2.62,
     "revenueGrowth": 13.3,
     "profitMargin": 32.35,
