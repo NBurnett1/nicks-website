@@ -1,16 +1,12 @@
 {
   "ticker": "BXB",
   "name": "BRAMB LTD FPO [BXB]",
-  "price": 24.2,
-  "valuationScore": 7.6,
-  "marketCap": "32.1B",
+  "price": 24.41,
+  "valuationScore": 7.5,
+  "marketCap": "32.4B",
   "sector": "Industrials",
   "domain": "brambles.com",
   "chartData": [
-    {
-      "date": "2025-12-28",
-      "price": 22.17
-    },
     {
       "date": "2026-01-04",
       "price": 22.08
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-27",
       "price": 24.2
+    },
+    {
+      "date": "2027-01-03",
+      "price": 24.42
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 23.5,
-      "threshold": 19.97,
-      "label": "23.5x vs 20.0x sector"
+      "value": 23.7,
+      "threshold": 20.15,
+      "label": "23.7x vs 20.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 7.03,
+      "value": 7.09,
       "threshold": 1.5,
-      "label": "7.03x vs 1.5x"
+      "label": "7.09x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 1.68,
+      "value": 1.67,
       "threshold": 5.0,
       "label": "1.7% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 20.66,
-      "threshold": 23.5,
-      "label": "Fwd 20.7x vs Trail 23.5x"
+      "value": 20.84,
+      "threshold": 23.7,
+      "label": "Fwd 20.8x vs Trail 23.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 23.5,
-    "sectorPe": 23.5,
-    "pb": 7.03,
-    "ps": 4.42,
+    "pe": 23.7,
+    "sectorPe": 23.7,
+    "pb": 7.09,
+    "ps": 4.46,
     "evEbitda": 16.61,
-    "fcfYield": 1.68,
-    "forwardPe": 20.66,
+    "fcfYield": 1.67,
+    "forwardPe": 20.84,
     "dividendYield": 2.71,
     "revenueGrowth": null,
     "profitMargin": 13.15,

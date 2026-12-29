@@ -1,16 +1,12 @@
 {
   "ticker": "ASX",
   "name": "ASX FPO [ASX]",
-  "price": 73.11,
+  "price": 74.31,
   "valuationScore": 7.1,
-  "marketCap": "14.4B",
+  "marketCap": "14.7B",
   "sector": "Financial Services",
   "domain": "asx.com.au",
   "chartData": [
-    {
-      "date": "2025-12-28",
-      "price": 50.37
-    },
     {
       "date": "2026-01-04",
       "price": 49.54
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-27",
       "price": 73.11
+    },
+    {
+      "date": "2027-01-03",
+      "price": 74.31
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 29.36,
-      "threshold": 22.7,
-      "label": "29.4x vs 22.7x sector"
+      "value": 29.84,
+      "threshold": 22.9,
+      "label": "29.8x vs 22.9x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.58,
+      "value": 3.64,
       "threshold": 1.5,
-      "label": "3.58x vs 1.5x"
+      "label": "3.64x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -2.25,
+      "value": -2.21,
       "threshold": 5.0,
       "label": "-2.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 26.91,
-      "threshold": 29.36,
-      "label": "Fwd 26.9x vs Trail 29.4x"
+      "value": 27.35,
+      "threshold": 29.84,
+      "label": "Fwd 27.4x vs Trail 29.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.78,
+      "value": 0.79,
       "threshold": 0.5,
-      "label": "P/S 11.4x ÷ Growth 14.7% = 0.78"
+      "label": "P/S 11.6x ÷ Growth 14.7% = 0.79"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 29.36,
-    "sectorPe": 26.7,
-    "pb": 3.58,
-    "ps": 11.43,
+    "pe": 29.84,
+    "sectorPe": 26.94,
+    "pb": 3.64,
+    "ps": 11.62,
     "evEbitda": 14.98,
-    "fcfYield": -2.25,
-    "forwardPe": 26.91,
+    "fcfYield": -2.21,
+    "forwardPe": 27.35,
     "dividendYield": 2.86,
     "revenueGrowth": 14.7,
     "profitMargin": 38.42,

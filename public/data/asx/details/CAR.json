@@ -1,16 +1,12 @@
 {
   "ticker": "CAR",
   "name": "CAR GROUP FPO [CAR]",
-  "price": 28.49,
-  "valuationScore": -6.9,
+  "price": 28.51,
+  "valuationScore": -7.0,
   "marketCap": "10.8B",
   "sector": "Technology",
   "domain": "cargroup.com",
   "chartData": [
-    {
-      "date": "2025-12-28",
-      "price": 29.44
-    },
     {
       "date": "2026-01-04",
       "price": 29.82
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-27",
       "price": 28.49
+    },
+    {
+      "date": "2027-01-03",
+      "price": 28.51
     }
   ],
   "testsPassed": 4,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 34.33,
-      "threshold": 46.88,
-      "label": "34.3x vs 46.9x sector"
+      "value": 34.35,
+      "threshold": 47.36,
+      "label": "34.3x vs 47.4x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 21.75,
-      "threshold": 34.33,
-      "label": "Fwd 21.7x vs Trail 34.3x"
+      "value": 21.76,
+      "threshold": 34.35,
+      "label": "Fwd 21.8x vs Trail 34.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 34.33,
-    "sectorPe": 55.16,
+    "pe": 34.35,
+    "sectorPe": 55.72,
     "pb": 3.94,
-    "ps": 8.62,
+    "ps": 8.63,
     "evEbitda": 21.14,
     "fcfYield": 3.7,
-    "forwardPe": 21.75,
+    "forwardPe": 21.76,
     "dividendYield": 3.05,
     "revenueGrowth": 3.8,
     "profitMargin": 25.03,

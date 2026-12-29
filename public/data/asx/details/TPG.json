@@ -2,15 +2,11 @@
   "ticker": "TPG",
   "name": "TPGLIMITED FPO [TPG]",
   "price": 4.36,
-  "valuationScore": -15.9,
-  "marketCap": "8.6B",
+  "valuationScore": -16.2,
+  "marketCap": "8.5B",
   "sector": "Telecom",
   "domain": "tpgtelecom.com.au",
   "chartData": [
-    {
-      "date": "2025-12-28",
-      "price": 3.67
-    },
     {
       "date": "2026-01-04",
       "price": 3.69
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-27",
       "price": 4.36
+    },
+    {
+      "date": "2027-01-03",
+      "price": 4.36
     }
   ],
   "testsPassed": 5,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 145.33,
-      "threshold": 17.58,
-      "label": "145.3x vs 17.6x sector"
+      "value": 145.17,
+      "threshold": 17.69,
+      "label": "145.2x vs 17.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 56.11,
+      "value": 56.17,
       "threshold": 5.0,
-      "label": "56.1% vs 5%"
+      "label": "56.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 40.61,
-      "threshold": 145.33,
-      "label": "Fwd 40.6x vs Trail 145.3x"
+      "value": 40.57,
+      "threshold": 145.17,
+      "label": "Fwd 40.6x vs Trail 145.2x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 145.33,
-    "sectorPe": 20.68,
+    "pe": 145.17,
+    "sectorPe": 20.82,
     "pb": 1.0,
     "ps": 1.7,
     "evEbitda": 9.84,
-    "fcfYield": 56.11,
-    "forwardPe": 40.61,
+    "fcfYield": 56.17,
+    "forwardPe": 40.57,
     "dividendYield": 4.59,
     "revenueGrowth": -0.7,
     "profitMargin": 8.64,

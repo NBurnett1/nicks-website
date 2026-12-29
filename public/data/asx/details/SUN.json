@@ -1,16 +1,12 @@
 {
   "ticker": "SUN",
   "name": "SUNCORP FPO [SUN]",
-  "price": 21.65,
-  "valuationScore": 1.6,
-  "marketCap": "23.0B",
+  "price": 21.93,
+  "valuationScore": 1.7,
+  "marketCap": "23.2B",
   "sector": "Financials",
   "domain": "suncorpgroup.com.au",
   "chartData": [
-    {
-      "date": "2025-12-28",
-      "price": 16.95
-    },
     {
       "date": "2026-01-04",
       "price": 17.05
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-27",
       "price": 21.65
+    },
+    {
+      "date": "2027-01-03",
+      "price": 21.93
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 22.79,
-      "threshold": 15.4,
-      "label": "22.8x vs 15.4x sector"
+      "value": 23.08,
+      "threshold": 15.51,
+      "label": "23.1x vs 15.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.21,
+      "value": 2.24,
       "threshold": 1.5,
-      "label": "2.21x vs 1.5x"
+      "label": "2.24x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.31,
+      "value": 7.21,
       "threshold": 5.0,
-      "label": "7.3% vs 5%"
+      "label": "7.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 17.21,
-      "threshold": 22.79,
-      "label": "Fwd 17.2x vs Trail 22.8x"
+      "value": 17.43,
+      "threshold": 23.08,
+      "label": "Fwd 17.4x vs Trail 23.1x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 22.79,
-    "sectorPe": 18.12,
-    "pb": 2.21,
-    "ps": 1.53,
+    "pe": 23.08,
+    "sectorPe": 18.24,
+    "pb": 2.24,
+    "ps": 1.55,
     "evEbitda": 15.12,
-    "fcfYield": 7.31,
-    "forwardPe": 17.21,
+    "fcfYield": 7.21,
+    "forwardPe": 17.43,
     "dividendYield": 3.19,
     "revenueGrowth": -0.5,
     "profitMargin": 6.83,

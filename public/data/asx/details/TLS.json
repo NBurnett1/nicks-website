@@ -3,14 +3,10 @@
   "name": "TELSTRA FPO [TLS]",
   "price": 5.3,
   "valuationScore": 2.8,
-  "marketCap": "58.3B",
+  "marketCap": "58.4B",
   "sector": "Telecom",
   "domain": "telstra.com.au",
   "chartData": [
-    {
-      "date": "2025-12-28",
-      "price": 4.65
-    },
     {
       "date": "2026-01-04",
       "price": 4.67
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-27",
       "price": 5.3
+    },
+    {
+      "date": "2027-01-03",
+      "price": 5.3
     }
   ],
   "testsPassed": 4,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 26.5,
-      "threshold": 17.58,
-      "label": "26.5x vs 17.6x sector"
+      "value": 26.52,
+      "threshold": 17.69,
+      "label": "26.5x vs 17.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 5.9,
+      "value": 5.89,
       "threshold": 5.0,
       "label": "5.9% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 23.18,
-      "threshold": 26.5,
+      "value": 23.2,
+      "threshold": 26.52,
       "label": "Fwd 23.2x vs Trail 26.5x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 26.5,
-    "sectorPe": 20.68,
+    "pe": 26.52,
+    "sectorPe": 20.82,
     "pb": 4.69,
     "ps": 2.54,
     "evEbitda": 11.11,
-    "fcfYield": 5.9,
-    "forwardPe": 23.18,
+    "fcfYield": 5.89,
+    "forwardPe": 23.2,
     "dividendYield": 3.96,
     "revenueGrowth": -2.0,
     "profitMargin": 9.77,

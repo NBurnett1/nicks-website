@@ -1,16 +1,12 @@
 {
   "ticker": "INA",
   "name": "INGENIA STAPLED [INA]",
-  "price": 3.67,
-  "valuationScore": -3.6,
+  "price": 3.74,
+  "valuationScore": -3.4,
   "marketCap": "1.5B",
   "sector": "Real Estate",
   "domain": "ingeniacommunities.com.au",
   "chartData": [
-    {
-      "date": "2025-12-28",
-      "price": 5.14
-    },
     {
       "date": "2026-01-04",
       "price": 5.08
@@ -218,6 +214,10 @@
     {
       "date": "2026-12-27",
       "price": 3.67
+    },
+    {
+      "date": "2027-01-03",
+      "price": 3.74
     }
   ],
   "testsPassed": 6,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.16,
-      "threshold": 8.85,
-      "label": "8.2x vs 8.8x sector"
+      "value": 8.31,
+      "threshold": 9.0,
+      "label": "8.3x vs 9.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.86,
+      "value": 0.87,
       "threshold": 1.5,
-      "label": "0.86x vs 1.5x"
+      "label": "0.87x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.13,
+      "value": 7.0,
       "threshold": 5.0,
-      "label": "7.1% vs 5%"
+      "label": "7.0% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 9.02,
-      "threshold": 8.16,
-      "label": "Fwd 9.0x vs Trail 8.2x"
+      "value": 9.2,
+      "threshold": 8.31,
+      "label": "Fwd 9.2x vs Trail 8.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.16,
-    "sectorPe": 10.42,
-    "pb": 0.86,
-    "ps": 2.6,
+    "pe": 8.31,
+    "sectorPe": 10.58,
+    "pb": 0.87,
+    "ps": 2.65,
     "evEbitda": 14.23,
-    "fcfYield": 7.13,
-    "forwardPe": 9.02,
+    "fcfYield": 7.0,
+    "forwardPe": 9.2,
     "dividendYield": 2.62,
     "revenueGrowth": 13.3,
     "profitMargin": 32.35,
