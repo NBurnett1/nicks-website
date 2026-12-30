@@ -1,9 +1,9 @@
 {
   "ticker": "ALQ",
   "name": "ALS FPO [ALQ]",
-  "price": 16.87,
-  "valuationScore": 1.6,
-  "marketCap": "8.6B",
+  "price": 16.74,
+  "valuationScore": 1.5,
+  "marketCap": "8.5B",
   "sector": "Industrials",
   "domain": "alsglobal.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 16.87
+      "price": 16.74
     }
   ],
   "testsPassed": 4,
@@ -226,37 +226,37 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 17.95,
-      "threshold": 20.18,
-      "label": "17.9x vs 20.2x sector"
+      "value": 17.81,
+      "threshold": 20.1,
+      "label": "17.8x vs 20.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 4.65,
+      "value": 4.61,
       "threshold": 1.5,
-      "label": "4.65x vs 1.5x"
+      "label": "4.61x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 13.22,
+      "value": 13.29,
       "threshold": 10.0,
-      "label": "13.2x vs 10x"
+      "label": "13.3x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.24,
+      "value": 3.27,
       "threshold": 5.0,
-      "label": "3.2% vs 5%"
+      "label": "3.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 17.74,
-      "threshold": 17.95,
-      "label": "Fwd 17.7x vs Trail 17.9x"
+      "value": 17.6,
+      "threshold": 17.81,
+      "label": "Fwd 17.6x vs Trail 17.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.75,
+      "value": 0.74,
       "threshold": 0.5,
-      "label": "P/S 2.5x ÷ Growth 3.4% = 0.75"
+      "label": "P/S 2.5x ÷ Growth 3.4% = 0.74"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 17.95,
-    "sectorPe": 23.74,
-    "pb": 4.65,
-    "ps": 2.54,
-    "evEbitda": 13.22,
-    "fcfYield": 3.24,
-    "forwardPe": 17.74,
+    "pe": 17.81,
+    "sectorPe": 23.65,
+    "pb": 4.61,
+    "ps": 2.52,
+    "evEbitda": 13.29,
+    "fcfYield": 3.27,
+    "forwardPe": 17.6,
     "dividendYield": 2.78,
     "revenueGrowth": 3.4,
     "profitMargin": 14.06,

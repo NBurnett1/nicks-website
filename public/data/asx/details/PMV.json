@@ -1,8 +1,8 @@
 {
   "ticker": "PMV",
   "name": "PREM INV. FPO [PMV]",
-  "price": 11.42,
-  "valuationScore": -7.8,
+  "price": 11.44,
+  "valuationScore": -7.7,
   "marketCap": "1.8B",
   "sector": "Consumer Discretionary",
   "domain": "premierinvestments.com.au",
@@ -217,46 +217,46 @@
     },
     {
       "date": "2027-01-03",
-      "price": 11.42
+      "price": 11.44
     }
   ],
-  "testsPassed": 5,
-  "grade": "B",
+  "testsPassed": 4,
+  "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
-      "value": 14.28,
-      "threshold": 14.42,
-      "label": "14.3x vs 14.4x sector"
+      "passed": false,
+      "value": 14.3,
+      "threshold": 14.29,
+      "label": "14.3x vs 14.3x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.89,
+      "value": 1.9,
       "threshold": 1.5,
-      "label": "1.89x vs 1.5x"
+      "label": "1.90x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": true,
-      "value": 9.04,
+      "value": 9.17,
       "threshold": 10.0,
-      "label": "9.0x vs 10x"
+      "label": "9.2x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 14.64,
+      "value": 14.61,
       "threshold": 5.0,
       "label": "14.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.25,
-      "threshold": 14.28,
-      "label": "Fwd 12.2x vs Trail 14.3x"
+      "value": 12.27,
+      "threshold": 14.3,
+      "label": "Fwd 12.3x vs Trail 14.3x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 14.28,
-    "sectorPe": 16.96,
-    "pb": 1.89,
-    "ps": 2.25,
-    "evEbitda": 9.04,
-    "fcfYield": 14.64,
-    "forwardPe": 12.25,
+    "pe": 14.3,
+    "sectorPe": 16.81,
+    "pb": 1.9,
+    "ps": 2.26,
+    "evEbitda": 9.17,
+    "fcfYield": 14.61,
+    "forwardPe": 12.27,
     "dividendYield": 7.19,
     "revenueGrowth": null,
     "profitMargin": 15.98,

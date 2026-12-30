@@ -1,8 +1,8 @@
 {
   "ticker": "CGF",
   "name": "CHALLENGER FPO [CGF]",
-  "price": 11.91,
-  "valuationScore": 12.3,
+  "price": 11.89,
+  "valuationScore": 15.7,
   "marketCap": "8.0B",
   "sector": "Financial Services",
   "domain": "challenger.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 11.91
+      "price": 11.89
     }
   ],
   "testsPassed": 3,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 20.89,
-      "threshold": 22.9,
-      "label": "20.9x vs 22.9x sector"
+      "value": 20.86,
+      "threshold": 22.71,
+      "label": "20.9x vs 22.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -21.58,
+      "value": -21.62,
       "threshold": 5.0,
       "label": "-21.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 16.02,
-      "threshold": 20.89,
+      "value": 15.99,
+      "threshold": 20.86,
       "label": "Fwd 16.0x vs Trail 20.9x"
     },
     "profitabilityCheck": {
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 20.89,
-    "sectorPe": 26.95,
+    "pe": 20.86,
+    "sectorPe": 26.72,
     "pb": 1.98,
     "ps": 2.79,
     "evEbitda": -8.81,
-    "fcfYield": -21.58,
-    "forwardPe": 16.02,
+    "fcfYield": -21.62,
+    "forwardPe": 15.99,
     "dividendYield": 2.71,
     "revenueGrowth": null,
     "profitMargin": 17.62,

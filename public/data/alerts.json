@@ -1,8 +1,17 @@
 {
-  "lastUpdated": "2026-12-30T02:42:41.070380+11:00",
+  "lastUpdated": "2026-12-30T12:03:20.983187+11:00",
   "stocksScanned": 129,
-  "totalAlerts": 95,
+  "totalAlerts": 87,
   "alerts": [
+    {
+      "type": "PRICE_MOVE",
+      "severity": "critical",
+      "ticker": "ALU",
+      "exchange": "ASX",
+      "headline": "Stock surged 12.3% in one session",
+      "detail": "$0.28 → $0.32",
+      "timestamp": "2026-12-30T01:03:20.530151+00:00"
+    },
     {
       "type": "INSIDER_SELL",
       "severity": "high",
@@ -49,42 +58,6 @@
       "timestamp": "2026-12-22 00:00:00"
     },
     {
-      "type": "EXTREME VOLUME",
-      "severity": "high",
-      "ticker": "PPE",
-      "exchange": "ASX",
-      "headline": "3.0x average volume detected",
-      "detail": "Volume: 233,156 vs 20-day avg: 76,655 | Price up 8.1%",
-      "timestamp": "2026-12-29T15:41:07.263962+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "high",
-      "ticker": "PPE",
-      "exchange": "ASX",
-      "headline": "Stock surged 8.1% in one session",
-      "detail": "$0.37 → $0.40",
-      "timestamp": "2026-12-29T15:41:07.494606+00:00"
-    },
-    {
-      "type": "PRICE_MOVE",
-      "severity": "high",
-      "ticker": "ALU",
-      "exchange": "ASX",
-      "headline": "Stock surged 7.5% in one session",
-      "detail": "$0.26 → $0.28",
-      "timestamp": "2026-12-29T15:42:41.070272+00:00"
-    },
-    {
-      "type": "INSIDER_BUY",
-      "severity": "medium",
-      "ticker": "RHC",
-      "exchange": "ASX",
-      "headline": "Drummond (Craig) (Independent Non-Executive Director) purchased 10,000 shares ($343,081)",
-      "detail": "Purchase at price 34.31 per share.",
-      "timestamp": "2026-11-30 00:00:00"
-    },
-    {
       "type": "INSIDER_BUY",
       "severity": "medium",
       "ticker": "WEB",
@@ -92,17 +65,6 @@
       "headline": "Guscic (John) (Managing Director) purchased 100,000 shares ($173,870)",
       "detail": "Purchase at price 1.74 per share.",
       "timestamp": "2026-12-04 00:00:00"
-    },
-    {
-      "type": "NEWS",
-      "severity": "medium",
-      "ticker": "PDN",
-      "exchange": "ASX",
-      "headline": "Paladin Energy Ltd (ASX:PDN) Announces Canadian Nuclear Safety Commission Hearing Schedule for Patterson Lake South Project",
-      "detail": "Source: CanadianMarkets.news",
-      "sentiment": "negative",
-      "thumbnail": "https://media.zenfs.com/en/canadianmarkets_news_431/6d63abda243bf1dcbeba06939088b2d7.jpg",
-      "timestamp": "2026-12-21T16:00:19Z"
     },
     {
       "type": "NEWS",
@@ -160,13 +122,15 @@
       "timestamp": "2026-12-28T17:08:11Z"
     },
     {
-      "type": "INSIDER_BUY",
-      "severity": "low",
-      "ticker": "SEK",
+      "type": "NEWS",
+      "severity": "medium",
+      "ticker": "LYC",
       "exchange": "ASX",
-      "headline": "Powell (Rachael) (Independent Non-Executive Director) purchased 1,000 shares ($8,499)",
-      "detail": "Purchase at price 8.50 per share.",
-      "timestamp": "2026-11-30 00:00:00"
+      "headline": "Missed Lynas Rare Earths (ASX:LYC)'s Run? Here's What Changed",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "negative",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/b2fc1054c8c4ceaedb1eb91bb340fb9b.jpg",
+      "timestamp": "2026-12-29T17:07:24Z"
     },
     {
       "type": "INSIDER_BUY",
@@ -286,72 +250,6 @@
       "timestamp": "2026-12-21 00:00:00"
     },
     {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "APA",
-      "exchange": "ASX",
-      "headline": "Is APA Group (ASX:APA) Overvalued Even With Its $6b Pipeline?",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/eb6739d6c699e4a0b20a2e093f5d5102.jpg",
-      "timestamp": "2026-12-21T17:10:26Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "PRU",
-      "exchange": "ASX",
-      "headline": "Perseus Mining (ASX:PRU) Shares Look Discounted Despite A 332% Five Year Run",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/458559082245f3e3e142761485ce89d1.jpg",
-      "timestamp": "2026-12-21T17:11:20Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "CPU",
-      "exchange": "ASX",
-      "headline": "Pacific Booker Minerals Inc. (TSXV: BKM) Announces Name Change to Libra Copper Corporation",
-      "detail": "Source: CanadianMarkets.news",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/canadianmarkets_news_431/7be6fcca80a4fb792f8cbc759b826d0a.jpg",
-      "timestamp": "2026-12-21T19:03:24Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "ORI",
-      "exchange": "ASX",
-      "headline": "Orica (ASX:ORI) Shares Look Expensive Against Current Earnings Power",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/64412698a106bf0db28d8c4e0914d553.jpg",
-      "timestamp": "2026-12-21T19:08:57Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "NST",
-      "exchange": "ASX",
-      "headline": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/28a57e585b609c2745fa8d90bec001d1.jpg",
-      "timestamp": "2026-12-21T21:10:08Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "WEB",
-      "exchange": "ASX",
-      "headline": "What Investors Got Wrong About WebBeds Group (ASX:WEB) Before The Drop",
-      "detail": "Source: Simply Wall St.",
-      "sentiment": "neutral",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/8e65b8bd2b9646894260ee6e12a4312e.jpg",
-      "timestamp": "2026-12-21T22:06:31Z"
-    },
-    {
       "type": "INSIDER_BUY",
       "severity": "low",
       "ticker": "ANZ",
@@ -434,17 +332,6 @@
       "sentiment": "positive",
       "thumbnail": "https://media.zenfs.com/en/mining_technology_700/38946320cb21c9ace1e00ac96faefc53.jpg",
       "timestamp": "2026-12-22T13:53:43Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "BHP",
-      "exchange": "ASX",
-      "headline": "TECK vs. BHP: Which Stock Should Value Investors Buy Now?",
-      "detail": "Source: Zacks",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/3d7c5b2146ac04ffd51752e17ff2a619.jpg_up.jpg",
-      "timestamp": "2026-12-22T15:40:04Z"
     },
     {
       "type": "NEWS",
@@ -876,6 +763,17 @@
     {
       "type": "NEWS",
       "severity": "low",
+      "ticker": "INA",
+      "exchange": "ASX",
+      "headline": "Ingenia (ASX:INA) Fell While Profit Rose",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/d845a4347067d8ace5a76bbea9a941f7.jpg",
+      "timestamp": "2026-12-25T17:06:41Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
       "ticker": "WTC",
       "exchange": "ASX",
       "headline": "3 Supply Chain Software Stocks Investors Are Watching After Trade Route Disruptions",
@@ -894,17 +792,6 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/financial_post_articles_610/605cf451dc8c10fe8db3992c2d1b2e75.jpg_up.jpg",
       "timestamp": "2026-12-28T11:00:00Z"
-    },
-    {
-      "type": "NEWS",
-      "severity": "low",
-      "ticker": "LYC",
-      "exchange": "ASX",
-      "headline": "Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?",
-      "detail": "Source: Zacks",
-      "sentiment": "positive",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/0a03ce4508f037a370f4217f0d5fccc1.jpg_up.jpg",
-      "timestamp": "2026-12-28T13:33:00Z"
     },
     {
       "type": "NEWS",
@@ -993,6 +880,39 @@
       "sentiment": "neutral",
       "thumbnail": "https://media.zenfs.com/en/zacks.com/25adf9691f85aa8e87918db72d03984f.jpg_up.jpg",
       "timestamp": "2026-12-29T13:13:00Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "COL",
+      "exchange": "ASX",
+      "headline": "Coles (ASX:COL) Shares Look Reasonably Priced On Future Cash Flow",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/bbe996866b62dfbd79aa39e163df1700.jpg",
+      "timestamp": "2026-12-29T18:05:58Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "BHP",
+      "exchange": "ASX",
+      "headline": "Top Research Reports for Dell, BHP & Boeing",
+      "detail": "Source: Zacks",
+      "sentiment": "neutral",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/c1cd358e97afad5e5afc22d86c6e3093.jpg_up.jpg",
+      "timestamp": "2026-12-29T20:21:00Z"
+    },
+    {
+      "type": "NEWS",
+      "severity": "low",
+      "ticker": "FMG",
+      "exchange": "ASX",
+      "headline": "Australian Stock Market Today: ASX Futures Nudge Higher On Persistent US Inflation Watch",
+      "detail": "Source: Simply Wall St.",
+      "sentiment": "positive",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/ff8a8ed6d509870cfa9395a2a8d9aa6c.jpg",
+      "timestamp": "2026-12-29T21:08:41Z"
     }
   ]
 }

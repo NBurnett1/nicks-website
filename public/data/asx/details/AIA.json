@@ -1,7 +1,7 @@
 {
   "ticker": "AIA",
   "name": "AUCK AIRPT FPO NZX [AIA]",
-  "price": 7.6,
+  "price": 7.63,
   "valuationScore": 11.7,
   "marketCap": "13.0B",
   "sector": "Industrials",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 7.6
+      "price": 7.63
     }
   ],
   "testsPassed": 3,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 44.71,
-      "threshold": 20.18,
-      "label": "44.7x vs 20.2x sector"
+      "value": 44.88,
+      "threshold": 20.1,
+      "label": "44.9x vs 20.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -240,23 +240,23 @@
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
       "passed": false,
-      "value": 22.1,
+      "value": 22.08,
       "threshold": 10.0,
       "label": "22.1x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": -4.49,
+      "value": -4.47,
       "threshold": 5.0,
       "label": "-4.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 42.14,
-      "threshold": 44.71,
-      "label": "Fwd 42.1x vs Trail 44.7x"
+      "value": 42.3,
+      "threshold": 44.88,
+      "label": "Fwd 42.3x vs Trail 44.9x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 4.82,
+      "value": 4.84,
       "threshold": 0.5,
-      "label": "P/S 13.0x ÷ Growth 2.7% = 4.82"
+      "label": "P/S 13.1x ÷ Growth 2.7% = 4.84"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 44.71,
-    "sectorPe": 23.74,
+    "pe": 44.88,
+    "sectorPe": 23.65,
     "pb": 1.47,
-    "ps": 13.02,
-    "evEbitda": 22.1,
-    "fcfYield": -4.49,
-    "forwardPe": 42.14,
+    "ps": 13.07,
+    "evEbitda": 22.08,
+    "fcfYield": -4.47,
+    "forwardPe": 42.3,
     "dividendYield": 1.56,
     "revenueGrowth": 2.7,
     "profitMargin": 33.63,

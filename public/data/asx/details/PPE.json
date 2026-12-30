@@ -1,9 +1,9 @@
 {
   "ticker": "PPE",
   "name": "PEOPLEINFR FPO [PPE]",
-  "price": 0.4,
+  "price": 0.42,
   "valuationScore": -60.0,
-  "marketCap": "40M",
+  "marketCap": "43M",
   "sector": "Industrials",
   "domain": "peoplein.com.au",
   "chartData": [
@@ -217,10 +217,10 @@
     },
     {
       "date": "2027-01-03",
-      "price": 0.4
+      "price": 0.42
     }
   ],
-  "testsPassed": 4,
+  "testsPassed": 3,
   "grade": "C",
   "valuationTests": {
     "peDiscount": {
@@ -233,28 +233,28 @@
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 0.39,
+      "value": 0.41,
       "threshold": 1.5,
-      "label": "0.39x vs 1.5x"
+      "label": "0.41x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
-      "passed": true,
-      "value": 9.95,
+      "passed": false,
+      "value": 10.3,
       "threshold": 10.0,
-      "label": "10.0x vs 10x"
+      "label": "10.3x vs 10x"
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 123.2,
+      "value": 117.34,
       "threshold": 5.0,
-      "label": "123.2% vs 5%"
+      "label": "117.3% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": null,
-      "value": 3.96,
+      "value": 4.16,
       "threshold": null,
       "label": "Insufficient data"
     },
@@ -282,12 +282,12 @@
   },
   "metrics": {
     "pe": null,
-    "sectorPe": 23.74,
-    "pb": 0.39,
+    "sectorPe": 23.65,
+    "pb": 0.41,
     "ps": 0.05,
-    "evEbitda": 9.95,
-    "fcfYield": 123.2,
-    "forwardPe": 3.96,
+    "evEbitda": 10.3,
+    "fcfYield": 117.34,
+    "forwardPe": 4.16,
     "dividendYield": 0.0,
     "revenueGrowth": -0.0,
     "profitMargin": -4.98,

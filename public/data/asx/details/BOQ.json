@@ -1,8 +1,8 @@
 {
   "ticker": "BOQ",
   "name": "BANK QLD FPO [BOQ]",
-  "price": 7.1,
-  "valuationScore": -1.3,
+  "price": 7.08,
+  "valuationScore": -1.6,
   "marketCap": "4.6B",
   "sector": "Financials",
   "domain": "boq.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 7.1
+      "price": 7.08
     }
   ],
   "testsPassed": 2,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 19.19,
-      "threshold": 15.5,
-      "label": "19.2x vs 15.5x sector"
+      "value": 18.63,
+      "threshold": 15.65,
+      "label": "18.6x vs 15.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.49,
-      "threshold": 19.19,
-      "label": "Fwd 12.5x vs Trail 19.2x"
+      "value": 12.45,
+      "threshold": 18.63,
+      "label": "Fwd 12.5x vs Trail 18.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 19.19,
-    "sectorPe": 18.23,
+    "pe": 18.63,
+    "sectorPe": 18.41,
     "pb": 0.81,
-    "ps": 2.97,
+    "ps": 2.96,
     "evEbitda": null,
     "fcfYield": null,
-    "forwardPe": 12.49,
+    "forwardPe": 12.45,
     "dividendYield": 5.68,
     "revenueGrowth": -11.5,
     "profitMargin": 15.96,
