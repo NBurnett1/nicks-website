@@ -1,8 +1,8 @@
 {
   "ticker": "PPT",
   "name": "PERPETUAL FPO [PPT]",
-  "price": 18.05,
-  "valuationScore": -2.0,
+  "price": 18.07,
+  "valuationScore": -2.1,
   "marketCap": "2.1B",
   "sector": "Financial Services",
   "domain": "perpetual.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 18.05
+      "price": 18.07
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 35.39,
-      "threshold": 22.71,
-      "label": "35.4x vs 22.7x sector"
+      "value": 35.43,
+      "threshold": 22.96,
+      "label": "35.4x vs 23.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": true,
-      "value": 1.33,
+      "value": 1.34,
       "threshold": 1.5,
-      "label": "1.33x vs 1.5x"
+      "label": "1.34x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,8 +254,8 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 12.8,
-      "threshold": 35.39,
+      "value": 12.82,
+      "threshold": 35.43,
       "label": "Fwd 12.8x vs Trail 35.4x"
     },
     "profitabilityCheck": {
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 35.39,
-    "sectorPe": 26.72,
-    "pb": 1.33,
+    "pe": 35.43,
+    "sectorPe": 27.01,
+    "pb": 1.34,
     "ps": 1.82,
     "evEbitda": 8.94,
     "fcfYield": 3.46,
-    "forwardPe": 12.8,
-    "dividendYield": 6.92,
+    "forwardPe": 12.82,
+    "dividendYield": 6.94,
     "revenueGrowth": null,
     "profitMargin": 7.69,
     "operatingMargin": 14.53,

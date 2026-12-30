@@ -2,7 +2,7 @@
   "ticker": "A2M",
   "name": "A2 MILK FPO NZ [A2M]",
   "price": 6.0,
-  "valuationScore": -1.4,
+  "valuationScore": -1.3,
   "marketCap": "4.4B",
   "sector": "Consumer Staples",
   "domain": "thea2milkcompany.com",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 5.99
+      "price": 6.0
     }
   ],
   "testsPassed": 6,
@@ -226,9 +226,9 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 23.98,
-      "threshold": 26.02,
-      "label": "24.0x vs 26.0x sector"
+      "value": 24.0,
+      "threshold": 26.13,
+      "label": "24.0x vs 26.1x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -247,15 +247,15 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 7.79,
+      "value": 7.78,
       "threshold": 5.0,
       "label": "7.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 19.8,
-      "threshold": 23.98,
+      "value": 19.82,
+      "threshold": 24.0,
       "label": "Fwd 19.8x vs Trail 24.0x"
     },
     "profitabilityCheck": {
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 23.98,
-    "sectorPe": 30.62,
+    "pe": 24.0,
+    "sectorPe": 30.74,
     "pb": 5.0,
     "ps": 2.21,
     "evEbitda": 11.84,
-    "fcfYield": 7.79,
-    "forwardPe": 19.8,
-    "dividendYield": 2.18,
+    "fcfYield": 7.78,
+    "forwardPe": 19.82,
+    "dividendYield": 2.17,
     "revenueGrowth": 6.5,
     "profitMargin": 5.76,
     "operatingMargin": 14.74,

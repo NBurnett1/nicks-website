@@ -1,9 +1,9 @@
 {
   "ticker": "ANZ",
   "name": "ANZ GROUP FPO [ANZ]",
-  "price": 38.01,
-  "valuationScore": -0.9,
-  "marketCap": "114.4B",
+  "price": 38.34,
+  "valuationScore": -1.0,
+  "marketCap": "115.4B",
   "sector": "Financials",
   "domain": "anz.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 38.01
+      "price": 38.34
     }
   ],
   "testsPassed": 3,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 15.84,
-      "threshold": 15.65,
-      "label": "15.8x vs 15.7x sector"
+      "value": 16.04,
+      "threshold": 15.97,
+      "label": "16.0x vs 16.0x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 1.6,
+      "value": 1.62,
       "threshold": 1.5,
-      "label": "1.60x vs 1.5x"
+      "label": "1.62x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 14.47,
-      "threshold": 15.84,
-      "label": "Fwd 14.5x vs Trail 15.8x"
+      "value": 14.59,
+      "threshold": 16.04,
+      "label": "Fwd 14.6x vs Trail 16.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 26.57,
+      "value": 26.81,
       "threshold": 0.5,
-      "label": "P/S 5.3x ÷ Growth 0.2% = 26.57"
+      "label": "P/S 5.4x ÷ Growth 0.2% = 26.81"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 15.84,
-    "sectorPe": 18.41,
-    "pb": 1.6,
-    "ps": 5.31,
+    "pe": 16.04,
+    "sectorPe": 18.79,
+    "pb": 1.62,
+    "ps": 5.36,
     "evEbitda": null,
     "fcfYield": null,
-    "forwardPe": 14.47,
-    "dividendYield": 4.36,
+    "forwardPe": 14.59,
+    "dividendYield": 4.35,
     "revenueGrowth": 0.2,
     "profitMargin": 33.76,
     "operatingMargin": 49.46,
