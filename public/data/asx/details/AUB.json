@@ -1,8 +1,8 @@
 {
   "ticker": "AUB",
   "name": "AUB GROUP FPO [AUB]",
-  "price": 33.63,
-  "valuationScore": 2.1,
+  "price": 33.19,
+  "valuationScore": 2.5,
   "marketCap": "4.4B",
   "sector": "Financial Services",
   "domain": "aubgroup.com.au",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 33.63
+      "price": 33.19
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 43.12,
-      "threshold": 22.89,
-      "label": "43.1x vs 22.9x sector"
+      "value": 42.55,
+      "threshold": 22.84,
+      "label": "42.6x vs 22.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.33,
+      "value": 2.3,
       "threshold": 1.5,
-      "label": "2.33x vs 1.5x"
+      "label": "2.30x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.54,
+      "value": 3.58,
       "threshold": 5.0,
-      "label": "3.5% vs 5%"
+      "label": "3.6% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 15.71,
-      "threshold": 43.12,
-      "label": "Fwd 15.7x vs Trail 43.1x"
+      "value": 15.51,
+      "threshold": 42.55,
+      "label": "Fwd 15.5x vs Trail 42.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 0.69,
+      "value": 0.68,
       "threshold": 0.5,
-      "label": "P/S 3.6x ÷ Growth 5.2% = 0.69"
+      "label": "P/S 3.5x ÷ Growth 5.2% = 0.68"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 43.12,
-    "sectorPe": 26.93,
-    "pb": 2.33,
-    "ps": 3.57,
+    "pe": 42.55,
+    "sectorPe": 26.87,
+    "pb": 2.3,
+    "ps": 3.52,
     "evEbitda": 14.19,
-    "fcfYield": 3.54,
-    "forwardPe": 15.71,
-    "dividendYield": 2.91,
+    "fcfYield": 3.58,
+    "forwardPe": 15.51,
+    "dividendYield": 2.89,
     "revenueGrowth": 5.2,
     "profitMargin": 7.75,
     "operatingMargin": 26.77,

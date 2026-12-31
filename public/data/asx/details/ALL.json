@@ -1,9 +1,9 @@
 {
   "ticker": "ALL",
   "name": "ARISTOCRAT FPO [ALL]",
-  "price": 70.91,
-  "valuationScore": 12.9,
-  "marketCap": "41.9B",
+  "price": 70.32,
+  "valuationScore": 12.8,
+  "marketCap": "41.6B",
   "sector": "Consumer Discretionary",
   "domain": "aristocrat.com",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 70.91
+      "price": 70.32
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 31.52,
-      "threshold": 14.31,
-      "label": "31.5x vs 14.3x sector"
+      "value": 30.98,
+      "threshold": 14.2,
+      "label": "31.0x vs 14.2x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 7.38,
+      "value": 7.32,
       "threshold": 1.5,
-      "label": "7.38x vs 1.5x"
+      "label": "7.32x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 2.44,
+      "value": 2.46,
       "threshold": 5.0,
-      "label": "2.4% vs 5%"
+      "label": "2.5% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 21.49,
-      "threshold": 31.52,
-      "label": "Fwd 21.5x vs Trail 31.5x"
+      "value": 21.31,
+      "threshold": 30.98,
+      "label": "Fwd 21.3x vs Trail 31.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 31.52,
-    "sectorPe": 16.84,
-    "pb": 7.38,
-    "ps": 6.88,
+    "pe": 30.98,
+    "sectorPe": 16.7,
+    "pb": 7.32,
+    "ps": 6.82,
     "evEbitda": 19.18,
-    "fcfYield": 2.44,
-    "forwardPe": 21.49,
+    "fcfYield": 2.46,
+    "forwardPe": 21.31,
     "dividendYield": 1.42,
     "revenueGrowth": -6.1,
     "profitMargin": 22.51,

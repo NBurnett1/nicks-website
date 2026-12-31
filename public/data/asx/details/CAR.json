@@ -1,8 +1,8 @@
 {
   "ticker": "CAR",
   "name": "CAR GROUP FPO [CAR]",
-  "price": 28.17,
-  "valuationScore": -7.3,
+  "price": 28.21,
+  "valuationScore": -7.4,
   "marketCap": "10.7B",
   "sector": "Technology",
   "domain": "cargroup.com",
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 28.17
+      "price": 28.21
     }
   ],
   "testsPassed": 4,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 34.35,
-      "threshold": 47.75,
-      "label": "34.4x vs 47.8x sector"
+      "value": 33.99,
+      "threshold": 47.77,
+      "label": "34.0x vs 47.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 3.89,
+      "value": 3.9,
       "threshold": 1.5,
-      "label": "3.89x vs 1.5x"
+      "label": "3.90x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -254,9 +254,9 @@
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 21.52,
-      "threshold": 34.35,
-      "label": "Fwd 21.5x vs Trail 34.4x"
+      "value": 21.53,
+      "threshold": 33.99,
+      "label": "Fwd 21.5x vs Trail 34.0x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -268,9 +268,9 @@
     "valueGrowthScore": {
       "name": "Value/Growth Score",
       "passed": false,
-      "value": 2.24,
+      "value": 2.25,
       "threshold": 0.5,
-      "label": "P/S 8.5x ÷ Growth 3.8% = 2.24"
+      "label": "P/S 8.5x ÷ Growth 3.8% = 2.25"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 34.35,
-    "sectorPe": 56.18,
-    "pb": 3.89,
-    "ps": 8.53,
+    "pe": 33.99,
+    "sectorPe": 56.2,
+    "pb": 3.9,
+    "ps": 8.54,
     "evEbitda": 21.13,
     "fcfYield": 3.74,
-    "forwardPe": 21.52,
-    "dividendYield": 3.04,
+    "forwardPe": 21.53,
+    "dividendYield": 3.06,
     "revenueGrowth": 3.8,
     "profitMargin": 25.03,
     "operatingMargin": 38.45,

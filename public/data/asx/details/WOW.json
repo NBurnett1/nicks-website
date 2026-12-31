@@ -1,9 +1,9 @@
 {
   "ticker": "WOW",
   "name": "WOOLWORTHS FPO [WOW]",
-  "price": 37.66,
-  "valuationScore": 9.5,
-  "marketCap": "46.0B",
+  "price": 36.89,
+  "valuationScore": 9.4,
+  "marketCap": "—",
   "sector": "Consumer Staples",
   "domain": "woolworthsgroup.com.au",
   "chartData": [
@@ -217,25 +217,25 @@
     },
     {
       "date": "2027-01-03",
-      "price": 37.66
+      "price": 36.89
     }
   ],
-  "testsPassed": 3,
-  "grade": "C",
+  "testsPassed": 2,
+  "grade": "D",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
       "passed": false,
-      "value": 40.49,
-      "threshold": 26.11,
-      "label": "40.5x vs 26.1x sector"
+      "value": 39.67,
+      "threshold": 25.66,
+      "label": "39.7x vs 25.7x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 9.58,
+      "value": 9.38,
       "threshold": 1.5,
-      "label": "9.58x vs 1.5x"
+      "label": "9.38x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -246,17 +246,17 @@
     },
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
-      "passed": false,
-      "value": 4.7,
+      "passed": null,
+      "value": null,
       "threshold": 5.0,
-      "label": "4.7% vs 5%"
+      "label": "No FCF data"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 24.15,
-      "threshold": 40.49,
-      "label": "Fwd 24.1x vs Trail 40.5x"
+      "value": 23.66,
+      "threshold": 39.67,
+      "label": "Fwd 23.7x vs Trail 39.7x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": true,
-      "value": 0.17,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 0.6x ÷ Growth 3.8% = 0.17"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 40.49,
-    "sectorPe": 30.72,
-    "pb": 9.58,
-    "ps": 0.64,
+    "pe": 39.67,
+    "sectorPe": 30.19,
+    "pb": 9.38,
+    "ps": null,
     "evEbitda": 17.39,
-    "fcfYield": 4.7,
-    "forwardPe": 24.15,
-    "dividendYield": 2.62,
+    "fcfYield": null,
+    "forwardPe": 23.66,
+    "dividendYield": 2.6,
     "revenueGrowth": 3.8,
     "profitMargin": 1.59,
     "operatingMargin": 3.02,

@@ -1,9 +1,9 @@
 {
   "ticker": "ORG",
   "name": "ORIGIN ENE FPO [ORG]",
-  "price": 12.62,
-  "valuationScore": -7.5,
-  "marketCap": "21.7B",
+  "price": 12.55,
+  "valuationScore": 1.2,
+  "marketCap": "21.6B",
   "sector": "Energy",
   "domain": "originenergy.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 12.62
+      "price": 12.55
     }
   ],
   "testsPassed": 2,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 13.87,
-      "threshold": 17.52,
-      "label": "13.9x vs 17.5x sector"
+      "value": 13.79,
+      "threshold": 17.51,
+      "label": "13.8x vs 17.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.14,
+      "value": 2.13,
       "threshold": 1.5,
-      "label": "2.14x vs 1.5x"
+      "label": "2.13x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": false,
-      "value": 3.77,
+      "value": 3.79,
       "threshold": 5.0,
       "label": "3.8% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": false,
-      "value": 20.02,
-      "threshold": 13.87,
-      "label": "Fwd 20.0x vs Trail 13.9x"
+      "value": 19.91,
+      "threshold": 13.79,
+      "label": "Fwd 19.9x vs Trail 13.8x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -281,14 +281,14 @@
     }
   },
   "metrics": {
-    "pe": 13.87,
-    "sectorPe": 20.61,
-    "pb": 2.14,
-    "ps": 1.39,
+    "pe": 13.79,
+    "sectorPe": 20.59,
+    "pb": 2.13,
+    "ps": 1.38,
     "evEbitda": 15.14,
-    "fcfYield": 3.77,
-    "forwardPe": 20.02,
-    "dividendYield": 4.79,
+    "fcfYield": 3.79,
+    "forwardPe": 19.91,
+    "dividendYield": 4.72,
     "revenueGrowth": -10.2,
     "profitMargin": 10.08,
     "operatingMargin": 8.54,

@@ -1,9 +1,9 @@
 {
   "ticker": "RSG",
   "name": "RESOLUTE FPO [RSG]",
-  "price": 1.19,
-  "valuationScore": -14.7,
-  "marketCap": "2.5B",
+  "price": 1.21,
+  "valuationScore": -7.6,
+  "marketCap": "2.6B",
   "sector": "Basic Materials",
   "domain": "rml.com.au",
   "chartData": [
@@ -217,7 +217,7 @@
     },
     {
       "date": "2027-01-03",
-      "price": 1.19
+      "price": 1.21
     }
   ],
   "testsPassed": 7,
@@ -226,16 +226,16 @@
     "peDiscount": {
       "name": "P/E Discount",
       "passed": true,
-      "value": 8.5,
-      "threshold": 15.67,
-      "label": "8.5x vs 15.7x sector"
+      "value": 8.64,
+      "threshold": 15.85,
+      "label": "8.6x vs 15.8x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
       "passed": false,
-      "value": 2.14,
+      "value": 2.18,
       "threshold": 1.5,
-      "label": "2.14x vs 1.5x"
+      "label": "2.18x vs 1.5x"
     },
     "evEbitdaCheap": {
       "name": "EV/EBITDA Cheap",
@@ -247,16 +247,16 @@
     "fcfYieldStrong": {
       "name": "FCF Yield Strong",
       "passed": true,
-      "value": 8.38,
+      "value": 8.24,
       "threshold": 5.0,
-      "label": "8.4% vs 5%"
+      "label": "8.2% vs 5%"
     },
     "forwardPeRerate": {
       "name": "Forward P/E Re-rating",
       "passed": true,
-      "value": 7.78,
-      "threshold": 8.5,
-      "label": "Fwd 7.8x vs Trail 8.5x"
+      "value": 7.91,
+      "threshold": 8.64,
+      "label": "Fwd 7.9x vs Trail 8.6x"
     },
     "profitabilityCheck": {
       "name": "Profitability Check",
@@ -270,7 +270,7 @@
       "passed": true,
       "value": 0.08,
       "threshold": 0.5,
-      "label": "P/S 2.5x ÷ Growth 30.7% = 0.08"
+      "label": "P/S 2.6x ÷ Growth 30.7% = 0.08"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -281,13 +281,13 @@
     }
   },
   "metrics": {
-    "pe": 8.5,
-    "sectorPe": 18.44,
-    "pb": 2.14,
-    "ps": 2.54,
+    "pe": 8.64,
+    "sectorPe": 18.64,
+    "pb": 2.18,
+    "ps": 2.58,
     "evEbitda": 6.34,
-    "fcfYield": 8.38,
-    "forwardPe": 7.78,
+    "fcfYield": 8.24,
+    "forwardPe": 7.91,
     "dividendYield": 0.0,
     "revenueGrowth": 30.7,
     "profitMargin": 19.77,
