@@ -2,8 +2,8 @@
   "ticker": "ANZ",
   "name": "ANZ GROUP FPO [ANZ]",
   "price": 37.75,
-  "valuationScore": -1.0,
-  "marketCap": "113.7B",
+  "valuationScore": -0.8,
+  "marketCap": "—",
   "sector": "Financials",
   "domain": "anz.com.au",
   "chartData": [
@@ -220,15 +220,15 @@
       "price": 37.75
     }
   ],
-  "testsPassed": 4,
+  "testsPassed": 3,
   "grade": "C",
   "valuationTests": {
     "peDiscount": {
       "name": "P/E Discount",
-      "passed": true,
+      "passed": false,
       "value": 15.79,
-      "threshold": 15.97,
-      "label": "15.8x vs 16.0x sector"
+      "threshold": 15.52,
+      "label": "15.8x vs 15.5x sector"
     },
     "pbBelowBook": {
       "name": "P/B Below Book",
@@ -267,10 +267,10 @@
     },
     "valueGrowthScore": {
       "name": "Value/Growth Score",
-      "passed": false,
-      "value": 26.39,
+      "passed": null,
+      "value": null,
       "threshold": 0.5,
-      "label": "P/S 5.3x ÷ Growth 0.2% = 26.39"
+      "label": "No P/S or growth data"
     },
     "revenueTrend": {
       "name": "Revenue Trend",
@@ -282,9 +282,9 @@
   },
   "metrics": {
     "pe": 15.79,
-    "sectorPe": 18.78,
+    "sectorPe": 18.26,
     "pb": 1.59,
-    "ps": 5.28,
+    "ps": null,
     "evEbitda": null,
     "fcfYield": null,
     "forwardPe": 14.37,
